@@ -67,6 +67,12 @@ class Test(unittest.TestCase):
     def test_a_death_is_never_played_but_an_engine_may_die(self):
         self.assertIsNotNone(self.key.dies(4)); self.assertLessEqual({s for s, _ in ls.scenes(self.key, 4)}, ls.GENTLE); self.assertIsNone(self.van.dies(2))
 
+    def test_a_title_or_the_next_words_say_who_is_a_man(self):
+        baker = ls.Story(["Somebody was stealing bread from the bakery.", "Every morning, one loaf was gone.", "So one night, Mr. Bello hid behind the counter and waited.", "At midnight, the door creaked open. In came a dog.", "An old brown dog, dripping with rain.", "It took one loaf and ran.", "Mr. Bello ran after it, past the market,", "past the church, all the way to the bridge.", "Under the bridge were three hungry puppies.", "Mr. Bello sat down in the rain and laughed.", "The next night, he left the door open."], self.nlp, self.wn)
+        baba = ls.Story(["When Baba was seven, he planted a mango seed behind the house.", "Everybody laughed at him.", "So Baba sat beside his tree all night."], self.nlp, self.wn)
+        aunt = ls.Story(["Aunt Bello opened the door.", "Aunt Bello laughed and hugged her dog."], self.nlp, self.wn)
+        self.assertEqual((baker.cast["bello"]["look"], baba.cast["baba"]["look"], aunt.called("bello")), ("man", "man", "woman"))
+
     def test_a_report_is_not_acted_out(self):
         story = ls.Story(REPORT, self.nlp, self.wn); self.assertFalse(story.ordinary); self.assertEqual(ls.told(story), "")
         look = type("L", (), {"story": story}); st = type("S", (), {"look": look}); self.assertIsNone(ls.scene_of(st, 2, 0))

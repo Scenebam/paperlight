@@ -280,7 +280,11 @@ class Story:
         if self.ordinary and (s := self.wn.synsets(own, "n")) and s[0].lexname() == "noun.person" and t.pos_ == "NOUN": return one(own, self.gender(i, t) or self.adult(own)) if t.tag_ == "NN" else None
         return None
 
-    def called(self, name): return "man" if name in MEN else "woman" if name in WOMEN or name.endswith(("a", "ie", "elle", "ette")) else None
+    def called(self, name):
+        n = re.escape(name)
+        if m := re.search(rf"\b(?:(Mr|Sir|Uncle|Grandpa|King|Prince)|Mrs|Ms|Miss|Madam|Aunt|Auntie|Grandma|Queen|Princess)\b\.? (?:[A-Z][\w'-]+ )?{n}\b", self.script, re.I): return "man" if m[1] else "woman"
+        if m := re.search(rf"\b(?:When|While|After|Before|As|Once|Because|If|Although) {n} [^,.!?]*, (he|she)\b", self.script, re.I): return "man" if m[1].lower() == "he" else "woman"   # "When Baba was seven, he planted a seed"
+        return "man" if name in MEN else "woman" if name in WOMEN or name.endswith(("a", "ie", "elle", "ette")) else None
 
     def ground_of(self, words): return next((k for k, p in GROUNDS if p.search(words)), None)
 
