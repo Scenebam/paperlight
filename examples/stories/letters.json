@@ -1,0 +1,411 @@
+{
+  "schema_version": "scene-plan-v1",
+  "title": "Every Friday",
+  "topic_domain": "investigation",
+  "source_type": "plain_script",
+  "beats": [
+    {
+      "id": "b1",
+      "narration": "Every Friday, Rosa wrote a letter to her brother Luis.",
+      "assets": [],
+      "shot": "play",
+      "mood": "warm",
+      "visual_intent": "a letter is written and set aside for the post",
+      "ground": "home",
+      "settings": {
+        "light": "window"
+      },
+      "play": {
+        "cast": [
+          {
+            "name": "Rosa",
+            "look": "woman",
+            "seed": 88,
+            "label": "Rosa"
+          }
+        ],
+        "things": [
+          {
+            "name": "letter",
+            "look": "letter"
+          }
+        ],
+        "acts": [
+          {
+            "who": "Rosa",
+            "do": "write",
+            "cue": "wrote a letter to her",
+            "mood": "happy",
+            "with": "pen"
+          }
+        ]
+      },
+      "data_claims": [],
+      "narrative_role": "opening",
+      "read": "tender"
+    },
+    {
+      "id": "b2",
+      "narration": "He worked on a ship, far away across the sea. He never wrote back.",
+      "assets": [],
+      "shot": "play",
+      "mood": "cold",
+      "visual_intent": "Luis keeps working and no answer is sent back",
+      "ground": "deck",
+      "play": {
+        "cast": [
+          {
+            "name": "Luis",
+            "look": "man",
+            "seed": 85,
+            "wears": "sailor",
+            "label": "Luis"
+          }
+        ],
+        "things": [
+          {
+            "name": "anchor",
+            "look": "anchor"
+          }
+        ],
+        "acts": [
+          {
+            "who": "Luis",
+            "do": "work",
+            "cue": "worked on a ship",
+            "mood": "calm",
+            "with": "rope"
+          },
+          {
+            "who": "Luis",
+            "do": "look_down",
+            "cue": "never wrote back",
+            "mood": "sad"
+          }
+        ]
+      },
+      "transition": "fold",
+      "data_claims": [],
+      "narrative_role": "development",
+      "read": "sad"
+    },
+    {
+      "id": "b3",
+      "narration": "Rosa imagined him lost in a storm.",
+      "assets": [],
+      "shot": "thoughts",
+      "mood": "cold",
+      "visual_intent": "the fear stays in her head and does not leave",
+      "ground": "home",
+      "settings": {
+        "hour": "night"
+      },
+      "thoughts": {
+        "who": {
+          "name": "Rosa",
+          "look": "woman",
+          "seed": 88
+        },
+        "mind": "fear",
+        "things": [
+          {
+            "look": "ship",
+            "cue": "lost in a storm"
+          }
+        ]
+      },
+      "transition": "turn",
+      "data_claims": [],
+      "narrative_role": "development",
+      "read": "worried"
+    },
+    {
+      "id": "b4",
+      "narration": "Still, every Friday, she walked to the post office in the snow.",
+      "assets": [],
+      "shot": "play",
+      "mood": "calm",
+      "visual_intent": "she arrives at the post office with her letter",
+      "ground": "street",
+      "settings": {
+        "weather": "snow"
+      },
+      "play": {
+        "cast": [
+          {
+            "name": "Rosa",
+            "look": "woman",
+            "seed": 88
+          }
+        ],
+        "things": [
+          {
+            "name": "post office",
+            "look": "shop"
+          }
+        ],
+        "acts": [
+          {
+            "who": "Rosa",
+            "do": "walk",
+            "cue": "walked to the post office",
+            "to": "post office",
+            "mood": "calm",
+            "with": "letter"
+          }
+        ]
+      },
+      "transition": "fold",
+      "data_claims": [],
+      "narrative_role": "development",
+      "read": "tender"
+    },
+    {
+      "id": "b5",
+      "narration": "Then one spring morning, a boat came into the harbor.",
+      "assets": [],
+      "shot": "play",
+      "mood": "warm",
+      "visual_intent": "the boat is tied up and Rosa has come down to see it",
+      "ground": "harbor",
+      "play": {
+        "cast": [
+          {
+            "name": "Rosa",
+            "look": "woman",
+            "seed": 88
+          }
+        ],
+        "things": [
+          {
+            "name": "boat",
+            "look": "boat"
+          }
+        ],
+        "acts": [
+          {
+            "who": "Rosa",
+            "do": "look_up",
+            "cue": "one spring morning",
+            "mood": "wonder"
+          },
+          {
+            "who": "boat",
+            "do": "enter",
+            "cue": "a boat came into the"
+          },
+          {
+            "who": "Rosa",
+            "do": "wave",
+            "cue": "into the harbor",
+            "mood": "happy"
+          }
+        ]
+      },
+      "transition": "turn",
+      "data_claims": [],
+      "narrative_role": "development",
+      "settings": {
+        "hour": "dawn",
+        "weather": "clear"
+      },
+      "read": "happy"
+    },
+    {
+      "id": "b6",
+      "narration": "Luis climbed off, carrying a wooden box.",
+      "assets": [],
+      "shot": "play",
+      "mood": "warm",
+      "visual_intent": "Luis stands on the quay with the wooden box",
+      "ground": "harbor",
+      "play": {
+        "cast": [
+          {
+            "name": "Luis",
+            "look": "man",
+            "seed": 85,
+            "wears": "sailor"
+          }
+        ],
+        "things": [
+          {
+            "name": "boat",
+            "look": "boat"
+          }
+        ],
+        "acts": [
+          {
+            "who": "Luis",
+            "do": "walk",
+            "cue": "climbed off",
+            "mood": "happy",
+            "with": "box"
+          }
+        ]
+      },
+      "transition": "fold",
+      "data_claims": [],
+      "narrative_role": "development",
+      "settings": {
+        "hour": "day"
+      },
+      "read": "happy"
+    },
+    {
+      "id": "b7",
+      "narration": "He put it down in front of her, and she opened it.",
+      "assets": [],
+      "shot": "play",
+      "mood": "warm",
+      "visual_intent": "the box is open in Rosa's hands",
+      "ground": "harbor",
+      "play": {
+        "cast": [
+          {
+            "name": "Luis",
+            "look": "man",
+            "seed": 85,
+            "wears": "sailor"
+          },
+          {
+            "name": "Rosa",
+            "look": "woman",
+            "seed": 88
+          }
+        ],
+        "things": [
+          {
+            "name": "chest",
+            "look": "chest"
+          }
+        ],
+        "acts": [
+          {
+            "who": "Luis",
+            "do": "push",
+            "cue": "put it down in front",
+            "to": "chest",
+            "mood": "calm"
+          },
+          {
+            "who": "Rosa",
+            "do": "open",
+            "cue": "opened it",
+            "to": "chest",
+            "mood": "wonder"
+          }
+        ]
+      },
+      "transition": "turn",
+      "data_claims": [],
+      "narrative_role": "development",
+      "settings": {
+        "hour": "day"
+      },
+      "read": "tender"
+    },
+    {
+      "id": "b8",
+      "narration": "Inside was every letter she had ever sent.",
+      "assets": [],
+      "shot": "play",
+      "mood": "warm",
+      "visual_intent": "the letters are revealed to her, all of them",
+      "ground": "harbor",
+      "play": {
+        "cast": [
+          {
+            "name": "Rosa",
+            "look": "woman",
+            "seed": 88
+          }
+        ],
+        "things": [
+          {
+            "name": "letter one",
+            "look": "letter"
+          },
+          {
+            "name": "letter two",
+            "look": "letter"
+          }
+        ],
+        "acts": [
+          {
+            "who": "letter one",
+            "do": "appear",
+            "cue": "every letter"
+          },
+          {
+            "who": "letter two",
+            "do": "appear",
+            "cue": "ever sent"
+          },
+          {
+            "who": "Rosa",
+            "do": "look_down",
+            "cue": "ever sent",
+            "to": "letter one",
+            "mood": "happy"
+          }
+        ]
+      },
+      "transition": "fold",
+      "data_claims": [],
+      "narrative_role": "development",
+      "settings": {
+        "hour": "day"
+      },
+      "read": "happy"
+    },
+    {
+      "id": "b9",
+      "narration": "He had read them all until the paper wore thin.",
+      "assets": [],
+      "shot": "play",
+      "mood": "warm",
+      "visual_intent": "Rosa and Luis hold each other over the worn letters",
+      "ground": "harbor",
+      "settings": {
+        "hour": "dusk"
+      },
+      "play": {
+        "cast": [
+          {
+            "name": "Luis",
+            "look": "man",
+            "seed": 85,
+            "wears": "sailor"
+          },
+          {
+            "name": "Rosa",
+            "look": "woman",
+            "seed": 88
+          }
+        ],
+        "things": [],
+        "acts": [
+          {
+            "who": "Luis",
+            "do": "read",
+            "cue": "read them all",
+            "mood": "sad",
+            "with": "letter"
+          },
+          {
+            "who": "Rosa",
+            "do": "hug",
+            "cue": "until the paper",
+            "to": "Luis",
+            "mood": "happy"
+          }
+        ]
+      },
+      "transition": "turn",
+      "data_claims": [],
+      "narrative_role": "ending",
+      "read": "tender"
+    }
+  ]
+}

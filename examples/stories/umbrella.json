@@ -1,0 +1,389 @@
+{
+  "schema_version": "scene-plan-v1",
+  "title": "Every evening",
+  "topic_domain": "investigation",
+  "source_type": "plain_script",
+  "beats": [
+    {
+      "id": "b1",
+      "narration": "Every evening, Amina waited at the window for her father.",
+      "assets": [],
+      "shot": "play",
+      "mood": "calm",
+      "visual_intent": "she is still at the window; the wait goes on",
+      "ground": "home",
+      "settings": {
+        "light": "window",
+        "hour": "dusk"
+      },
+      "play": {
+        "cast": [
+          {
+            "name": "Amina",
+            "look": "girl",
+            "seed": 80,
+            "label": "Amina"
+          }
+        ],
+        "things": [
+          {
+            "name": "window",
+            "look": "window"
+          }
+        ],
+        "acts": [
+          {
+            "who": "Amina",
+            "do": "wait",
+            "to": "window",
+            "mood": "calm",
+            "cue": "Every evening, Amina waited at"
+          }
+        ]
+      },
+      "data_claims": [],
+      "narrative_role": "opening",
+      "read": "calm"
+    },
+    {
+      "id": "b2",
+      "narration": "He drove a bus across the city, and he always came home after dark.",
+      "assets": [],
+      "shot": "journey",
+      "mood": "calm",
+      "visual_intent": "he has reached home in the dark",
+      "ground": "road",
+      "settings": {
+        "light": "lamp",
+        "hour": "night"
+      },
+      "journey": {
+        "who": {
+          "name": "father",
+          "look": "man",
+          "seed": 13
+        },
+        "by": "bus",
+        "stops": [
+          {
+            "label": "The city",
+            "look": "building",
+            "cue": "across the city"
+          },
+          {
+            "label": "Home",
+            "look": "house",
+            "cue": "came home after dark"
+          }
+        ]
+      },
+      "transition": "fold",
+      "data_claims": [],
+      "narrative_role": "development",
+      "read": "calm"
+    },
+    {
+      "id": "b3",
+      "narration": "One night, the rain poured down and her father did not come.",
+      "assets": [],
+      "shot": "play",
+      "mood": "cold",
+      "visual_intent": "the window still shows an empty street",
+      "ground": "home",
+      "settings": {
+        "light": "window",
+        "hour": "night",
+        "weather": "rain"
+      },
+      "play": {
+        "cast": [
+          {
+            "name": "Amina",
+            "look": "girl",
+            "seed": 80
+          }
+        ],
+        "things": [
+          {
+            "name": "window",
+            "look": "window"
+          }
+        ],
+        "acts": [
+          {
+            "who": "Amina",
+            "do": "wait",
+            "to": "window",
+            "mood": "sad",
+            "cue": "her father did not come"
+          }
+        ]
+      },
+      "transition": "turn",
+      "data_claims": [],
+      "narrative_role": "development",
+      "read": "sad"
+    },
+    {
+      "id": "b4",
+      "narration": "Amina picked up her red umbrella and ran into the street.",
+      "assets": [],
+      "shot": "play",
+      "mood": "tense",
+      "visual_intent": "she is in the street with the umbrella, running",
+      "ground": "street",
+      "play": {
+        "cast": [
+          {
+            "name": "Amina",
+            "look": "girl",
+            "seed": 80
+          }
+        ],
+        "things": [],
+        "acts": [
+          {
+            "who": "Amina",
+            "do": "take",
+            "with": "umbrella",
+            "cue": "picked up her red umbrella"
+          },
+          {
+            "who": "Amina",
+            "do": "run",
+            "with": "umbrella",
+            "cue": "ran into the street"
+          }
+        ]
+      },
+      "transition": "fold",
+      "data_claims": [],
+      "narrative_role": "development",
+      "read": "excited"
+    },
+    {
+      "id": "b5",
+      "narration": "She walked past the market and past the school.",
+      "assets": [],
+      "shot": "play",
+      "mood": "tense",
+      "visual_intent": "she has come past the market and the school, still looking",
+      "ground": "street",
+      "transition": "turn",
+      "data_claims": [],
+      "narrative_role": "development",
+      "play": {
+        "cast": [
+          {
+            "name": "Amina",
+            "look": "girl",
+            "seed": 80
+          }
+        ],
+        "things": [
+          {
+            "name": "the market",
+            "look": "shop"
+          },
+          {
+            "name": "the school",
+            "look": "school"
+          }
+        ],
+        "acts": [
+          {
+            "who": "Amina",
+            "do": "walk",
+            "cue": "walked past the market",
+            "to": "the market",
+            "with": "umbrella"
+          },
+          {
+            "who": "Amina",
+            "do": "walk",
+            "cue": "past the school",
+            "to": "the school",
+            "with": "umbrella"
+          }
+        ]
+      },
+      "read": "worried"
+    },
+    {
+      "id": "b6",
+      "narration": "At the bus stop, her father was sitting on a bench, soaked to the skin.",
+      "assets": [],
+      "shot": "play",
+      "mood": "calm",
+      "visual_intent": "she has reached him at the bus stop",
+      "ground": "street",
+      "play": {
+        "cast": [
+          {
+            "name": "Amina",
+            "look": "girl",
+            "seed": 80
+          },
+          {
+            "name": "father",
+            "look": "man",
+            "seed": 13
+          }
+        ],
+        "things": [
+          {
+            "name": "bench",
+            "look": "bench"
+          }
+        ],
+        "acts": [
+          {
+            "who": "Amina",
+            "do": "appear",
+            "cue": "At the bus stop"
+          },
+          {
+            "who": "father",
+            "do": "sit",
+            "to": "bench",
+            "mood": "sad",
+            "cue": "sitting on a bench, soaked"
+          }
+        ]
+      },
+      "transition": "fold",
+      "data_claims": [],
+      "narrative_role": "development",
+      "read": "worried"
+    },
+    {
+      "id": "b7",
+      "narration": "She held the umbrella over his head.",
+      "assets": [],
+      "shot": "play",
+      "mood": "warm",
+      "visual_intent": "the umbrella is now over his head",
+      "ground": "street",
+      "play": {
+        "cast": [
+          {
+            "name": "Amina",
+            "look": "girl",
+            "seed": 80
+          },
+          {
+            "name": "father",
+            "look": "man",
+            "seed": 13
+          }
+        ],
+        "things": [],
+        "acts": [
+          {
+            "who": "Amina",
+            "do": "hands",
+            "to": "father",
+            "with": "umbrella",
+            "cue": "held the umbrella over his"
+          }
+        ]
+      },
+      "transition": "turn",
+      "data_claims": [],
+      "narrative_role": "development",
+      "read": "tender"
+    },
+    {
+      "id": "b8",
+      "narration": "He laughed, and he hugged her.",
+      "assets": [],
+      "shot": "play",
+      "mood": "warm",
+      "visual_intent": "they hold each other in the rain",
+      "ground": "street",
+      "play": {
+        "cast": [
+          {
+            "name": "Amina",
+            "look": "girl",
+            "seed": 80
+          },
+          {
+            "name": "father",
+            "look": "man",
+            "seed": 13
+          }
+        ],
+        "things": [],
+        "acts": [
+          {
+            "who": "father",
+            "do": "laugh",
+            "mood": "happy",
+            "cue": "He laughed"
+          },
+          {
+            "who": "father",
+            "do": "hug",
+            "to": "Amina",
+            "mood": "happy",
+            "cue": "he hugged her"
+          }
+        ]
+      },
+      "transition": "fold",
+      "data_claims": [],
+      "narrative_role": "development",
+      "read": "happy"
+    },
+    {
+      "id": "b9",
+      "narration": "Then they walked home together under the stars.",
+      "assets": [],
+      "shot": "play",
+      "mood": "warm",
+      "visual_intent": "the rain is gone and they walk home under the stars",
+      "ground": "road",
+      "play": {
+        "cast": [
+          {
+            "name": "Amina",
+            "look": "girl",
+            "seed": 80
+          },
+          {
+            "name": "father",
+            "look": "man",
+            "seed": 13
+          }
+        ],
+        "things": [],
+        "acts": [
+          {
+            "who": "Amina",
+            "do": "walk",
+            "cue": "walked home together",
+            "mood": "happy"
+          },
+          {
+            "who": "father",
+            "do": "walk",
+            "cue": "walked home together",
+            "mood": "happy",
+            "with": "umbrella"
+          },
+          {
+            "who": "Amina",
+            "do": "look_up",
+            "cue": "under the stars",
+            "mood": "happy"
+          }
+        ]
+      },
+      "transition": "turn",
+      "data_claims": [],
+      "narrative_role": "ending",
+      "read": "calm"
+    }
+  ]
+}

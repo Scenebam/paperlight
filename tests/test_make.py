@@ -47,6 +47,11 @@ class Make(unittest.TestCase):
         for voice in cast_voice.cast_voice_ids():
             for feeling in set(v.READ_REFERENCE.values()) - {'neutral'}: self.assertIsNotNone(v.emotional_reference(voice, feeling), (voice, feeling))
 
+    def test_a_plan_is_filmed_as_it_is(self):
+        plan = Path(__file__).parents[1] / 'examples/stories/bread.json'; seen = []
+        with tempfile.TemporaryDirectory() as temp, mock.patch.object(site, 'planned') as planned, mock.patch.object(site, 'filmed', lambda p, voice, *a: seen.append((p, voice)) or (p, {})), mock.patch.object(sys, 'argv', ['paperlight', str(plan), temp + '/out', '--voice', 'tom']):
+            Path(temp, 'out/out').mkdir(parents=True); site.main(); planned.assert_not_called(); self.assertEqual(seen, [(json.loads(plan.read_text()), 'tom')])
+
     def test_a_long_film_is_finished_in_time(self):
         rates = []; clock = [0.0]
         def run(args, env, **k):

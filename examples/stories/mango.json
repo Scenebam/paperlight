@@ -1,0 +1,382 @@
+{
+  "schema_version": "scene-plan-v1",
+  "title": "When Baba was seven",
+  "topic_domain": "investigation",
+  "source_type": "plain_script",
+  "beats": [
+    {
+      "id": "b1",
+      "narration": "When Baba was seven, he planted a mango seed behind the house. Everybody laughed at him.",
+      "assets": [],
+      "shot": "play",
+      "mood": "warm",
+      "visual_intent": "the seed is in the ground and the laughter has begun",
+      "ground": "village",
+      "play": {
+        "cast": [
+          {
+            "name": "Baba",
+            "look": "boy",
+            "seed": 2,
+            "label": "Baba"
+          },
+          {
+            "name": "girl one",
+            "look": "girl",
+            "seed": 4
+          },
+          {
+            "name": "boy two",
+            "look": "boy",
+            "seed": 55
+          }
+        ],
+        "things": [
+          {
+            "name": "house",
+            "look": "house"
+          }
+        ],
+        "acts": [
+          {
+            "who": "Baba",
+            "do": "dig",
+            "cue": "planted a mango seed",
+            "mood": "happy",
+            "with": "shovel"
+          },
+          {
+            "who": "girl one",
+            "do": "laugh",
+            "cue": "Everybody laughed",
+            "mood": "happy"
+          },
+          {
+            "who": "boy two",
+            "do": "laugh",
+            "cue": "Everybody laughed at him",
+            "mood": "happy"
+          }
+        ]
+      },
+      "data_claims": [],
+      "narrative_role": "opening",
+      "read": "happy"
+    },
+    {
+      "id": "b2",
+      "narration": "The seed became a shoot, and the shoot became a thin little tree.",
+      "assets": [],
+      "shot": "play",
+      "mood": "warm",
+      "visual_intent": "the shoot has become a small tree",
+      "ground": "garden",
+      "transition": "fold",
+      "data_claims": [],
+      "narrative_role": "development",
+      "settings": {
+        "hour": "day"
+      },
+      "play": {
+        "cast": [
+          {
+            "name": "Baba",
+            "look": "boy",
+            "seed": 2
+          }
+        ],
+        "things": [
+          {
+            "name": "little tree",
+            "look": "sprout"
+          }
+        ],
+        "acts": [
+          {
+            "who": "little tree",
+            "do": "appear",
+            "cue": "became a shoot"
+          },
+          {
+            "who": "Baba",
+            "do": "kneel",
+            "cue": "the shoot became",
+            "to": "little tree",
+            "mood": "happy"
+          },
+          {
+            "who": "little tree",
+            "do": "grow",
+            "cue": "a thin little tree"
+          },
+          {
+            "who": "Baba",
+            "do": "cheer",
+            "cue": "little tree",
+            "mood": "happy"
+          }
+        ]
+      },
+      "read": "calm"
+    },
+    {
+      "id": "b3",
+      "narration": "Then a goat ate half of it.",
+      "assets": [],
+      "shot": "play",
+      "mood": "cold",
+      "visual_intent": "the tree is half gone",
+      "ground": "garden",
+      "play": {
+        "cast": [
+          {
+            "name": "goat",
+            "look": "goat",
+            "seed": 151
+          },
+          {
+            "name": "Baba",
+            "look": "boy",
+            "seed": 2
+          }
+        ],
+        "things": [
+          {
+            "name": "little tree",
+            "look": "sprout"
+          }
+        ],
+        "acts": [
+          {
+            "who": "goat",
+            "do": "eat",
+            "cue": "a goat ate half",
+            "to": "little tree"
+          },
+          {
+            "who": "Baba",
+            "do": "shout",
+            "cue": "half of it",
+            "mood": "wonder"
+          }
+        ]
+      },
+      "transition": "turn",
+      "data_claims": [],
+      "narrative_role": "development",
+      "read": "sad"
+    },
+    {
+      "id": "b4",
+      "narration": "So Baba sat beside his tree all night with a lantern. The years went by.",
+      "assets": [],
+      "shot": "play",
+      "mood": "calm",
+      "visual_intent": "time has passed and the tree is still standing",
+      "ground": "garden",
+      "settings": {
+        "hour": "night"
+      },
+      "play": {
+        "cast": [
+          {
+            "name": "Baba",
+            "look": "boy",
+            "seed": 2
+          }
+        ],
+        "things": [
+          {
+            "name": "little tree",
+            "look": "sprout"
+          }
+        ],
+        "acts": [
+          {
+            "who": "Baba",
+            "do": "sit",
+            "cue": "sat beside his tree",
+            "mood": "calm",
+            "to": "little tree",
+            "with": "lantern"
+          },
+          {
+            "who": "Baba",
+            "do": "smile",
+            "cue": "The years went by",
+            "mood": "happy"
+          }
+        ]
+      },
+      "transition": "fold",
+      "data_claims": [],
+      "narrative_role": "development",
+      "read": "calm"
+    },
+    {
+      "id": "b5",
+      "narration": "The tree grew taller than the house, and Baba grew old.",
+      "assets": [],
+      "shot": "small",
+      "mood": "calm",
+      "visual_intent": "The tree grew taller than the house, and Baba grew old.",
+      "ground": "village",
+      "small": {
+        "who": {
+          "name": "Baba",
+          "look": "old man",
+          "seed": 2
+        },
+        "against": {
+          "label": "The mango tree",
+          "look": "tree"
+        },
+        "cue": "taller than the house"
+      },
+      "transition": "turn",
+      "data_claims": [],
+      "narrative_role": "development",
+      "settings": {
+        "hour": "day"
+      },
+      "read": "calm"
+    },
+    {
+      "id": "b6",
+      "narration": "Last Sunday, his grandchildren sat under it, eating mangoes.",
+      "assets": [],
+      "shot": "play",
+      "mood": "warm",
+      "visual_intent": "the grandchildren are sitting together under the tree",
+      "ground": "garden",
+      "transition": "fold",
+      "data_claims": [],
+      "narrative_role": "development",
+      "settings": {
+        "hour": "day"
+      },
+      "play": {
+        "cast": [
+          {
+            "name": "girl one",
+            "look": "girl",
+            "seed": 4
+          },
+          {
+            "name": "boy two",
+            "look": "boy",
+            "seed": 55
+          },
+          {
+            "name": "girl two",
+            "look": "girl",
+            "seed": 6
+          }
+        ],
+        "things": [
+          {
+            "name": "tree",
+            "look": "tree"
+          }
+        ],
+        "acts": [
+          {
+            "who": "girl one",
+            "do": "sit",
+            "cue": "his grandchildren",
+            "mood": "happy"
+          },
+          {
+            "who": "boy two",
+            "do": "sit",
+            "cue": "grandchildren sat",
+            "mood": "happy"
+          },
+          {
+            "who": "girl one",
+            "do": "eat",
+            "cue": "eating mangoes",
+            "mood": "happy",
+            "with": "apple"
+          },
+          {
+            "who": "boy two",
+            "do": "eat",
+            "cue": "eating mangoes",
+            "mood": "happy",
+            "with": "apple"
+          },
+          {
+            "who": "girl two",
+            "do": "jump",
+            "cue": "under it",
+            "mood": "happy"
+          }
+        ]
+      },
+      "read": "happy"
+    },
+    {
+      "id": "b7",
+      "narration": "Baba looked up at the branches and smiled. He had told them so.",
+      "assets": [],
+      "shot": "play",
+      "mood": "warm",
+      "visual_intent": "Baba smiles at the tree she promised them",
+      "ground": "garden",
+      "play": {
+        "cast": [
+          {
+            "name": "Baba",
+            "look": "old man",
+            "seed": 2
+          },
+          {
+            "name": "girl one",
+            "look": "girl",
+            "seed": 4
+          },
+          {
+            "name": "girl two",
+            "look": "girl",
+            "seed": 6
+          }
+        ],
+        "things": [
+          {
+            "name": "tree",
+            "look": "tree"
+          }
+        ],
+        "acts": [
+          {
+            "who": "Baba",
+            "do": "look_up",
+            "cue": "looked up at the branches",
+            "mood": "happy"
+          },
+          {
+            "who": "Baba",
+            "do": "smile",
+            "cue": "and smiled",
+            "mood": "happy"
+          },
+          {
+            "who": "girl one",
+            "do": "hug",
+            "cue": "He had told them",
+            "to": "Baba",
+            "mood": "happy"
+          }
+        ]
+      },
+      "transition": "turn",
+      "data_claims": [],
+      "narrative_role": "ending",
+      "settings": {
+        "hour": "day"
+      },
+      "read": "happy"
+    }
+  ]
+}
