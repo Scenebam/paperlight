@@ -1,0 +1,198 @@
+{
+ "schema_version": "scene-plan-v1",
+ "title": "Gravity",
+ "beats": [
+  {
+   "narration": "Drop a ball from ten metres on Earth, and it lands in 1.4 seconds.",
+   "shot": "play",
+   "mood": "warm",
+   "read": "calm",
+   "assets": [],
+   "play": {
+    "cast": [
+     {
+      "name": "person",
+      "look": "woman",
+      "seed": 13
+     }
+    ],
+    "things": [
+     {
+      "name": "ball",
+      "look": "ball"
+     }
+    ],
+    "acts": [
+     {
+      "who": "ball",
+      "do": "drop",
+      "cue": "Drop a ball"
+     },
+     {
+      "who": "person",
+      "do": "look_down",
+      "cue": "it lands",
+      "mood": "wonder"
+     }
+    ]
+   },
+   "ground": "park",
+   "id": "b1"
+  },
+  {
+   "narration": "On Jupiter, it lands in 0.9 seconds. On the Moon, it takes 3.5 seconds.",
+   "shot": "tower",
+   "mood": "cold",
+   "read": "excited",
+   "assets": [],
+   "tower": {
+    "unit": "",
+    "items": [
+     {
+      "label": "Earth",
+      "value": 1.4,
+      "display": "1.4 s"
+     },
+     {
+      "label": "Jupiter",
+      "value": 0.9,
+      "display": "0.9 s",
+      "cue": "On Jupiter"
+     },
+     {
+      "label": "The Moon",
+      "value": 3.5,
+      "display": "3.5 s",
+      "cue": "On the Moon"
+     }
+    ]
+   },
+   "transition": "flip",
+   "settings": {
+    "gravity": "moon"
+   },
+   "id": "b2"
+  },
+  {
+   "narration": "Gravity there is six times weaker.",
+   "shot": "tug",
+   "mood": "tense",
+   "read": "calm",
+   "assets": [],
+   "tug": {
+    "sides": [
+     {
+      "label": "Earth",
+      "display": "6"
+     },
+     {
+      "label": "The Moon",
+      "display": "1"
+     }
+    ],
+    "wins": "Earth",
+    "cue": "six times"
+   },
+   "transition": "cut",
+   "colors": [
+    "navy",
+    "mustard",
+    "bone"
+   ],
+   "id": "b3"
+  },
+  {
+   "narration": "A person who weighs 60 kilos on Earth would read 10 kilos on the Moon, and 150 kilos on Jupiter.",
+   "shot": "needle",
+   "mood": "calm",
+   "read": "surprised",
+   "assets": [],
+   "needle": {
+    "readings": [
+     {
+      "value": 60,
+      "label": "Earth",
+      "display": "60 kg",
+      "cue": "60 kilos"
+     },
+     {
+      "value": 10,
+      "label": "The Moon",
+      "display": "10 kg",
+      "cue": "10 kilos"
+     },
+     {
+      "value": 150,
+      "label": "Jupiter",
+      "display": "150 kg",
+      "cue": "150 kilos"
+     }
+    ]
+   },
+   "transition": "fold",
+   "colors": [
+    "sage",
+    "oxblood",
+    "bone"
+   ],
+   "id": "b4"
+  },
+  {
+   "narration": "In 1971, an astronaut on the Moon dropped a hammer and a feather together. There was no air to slow the feather. They landed at the same time.",
+   "shot": "play",
+   "mood": "cold",
+   "read": "excited",
+   "assets": [],
+   "play": {
+    "cast": [
+     {
+      "name": "astronaut",
+      "look": "man",
+      "wears": "astronaut",
+      "seed": 216
+     }
+    ],
+    "things": [
+     {
+      "name": "hammer",
+      "look": "hammer"
+     },
+     {
+      "name": "feather",
+      "look": "feather"
+     }
+    ],
+    "acts": [
+     {
+      "who": "astronaut",
+      "do": "wave",
+      "cue": "an astronaut",
+      "mood": "happy"
+     },
+     {
+      "who": "hammer",
+      "do": "drop",
+      "cue": "dropped a hammer"
+     },
+     {
+      "who": "feather",
+      "do": "drop",
+      "cue": "dropped a hammer"
+     },
+     {
+      "who": "astronaut",
+      "do": "cheer",
+      "cue": "They landed",
+      "mood": "happy"
+     }
+    ]
+   },
+   "ground": "space",
+   "transition": "tear",
+   "settings": {
+    "gravity": 0.2
+   },
+   "id": "b5"
+  }
+ ]
+}

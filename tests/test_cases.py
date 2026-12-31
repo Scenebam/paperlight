@@ -200,6 +200,13 @@ def test_what_is_picked_up_lay_there_and_ends_in_the_hand():
     assert tr.find("broom") and tr.find("man").holds[-1][1] == "broom" and ("vanish" in [w for _, w in tr.find("broom").does])
 
 
+def test_things_let_go_together_land_together_and_fall_slower_on_the_moon():
+    import life, stage
+    b = plan("play", "space", cast=[{"name": "astronaut", "look": "man", "wears": "astronaut"}], things=[{"name": "hammer", "look": "hammer"}, {"name": "feather", "look": "feather"}], acts=[{"who": "hammer", "do": "drop", "cue": "let go"}, {"who": "feather", "do": "drop", "cue": "let go"}])["beats"][0]; tr, _ = life.staged(b, lambda q: 2, 0)
+    hammer, feather = tr.find("hammer"), tr.find("feather"); assert hammer.does == feather.does and not hammer.table and not feather.table
+    assert stage.plunge(0, 1) == stage.DROP and stage.plunge(.7, 1) < .4 < 2 < stage.plunge(.7, .2) and stage.plunge(9, .2) == 0
+
+
 def test_somebody_who_hides_goes_behind_it():
     import direct, life
     b = plan("play", "kitchen", cast=[{"name": "Bello", "look": "man"}], things=[{"name": "counter", "look": "counter"}, {"name": "bread", "look": "bread"}], acts=[{"who": "Bello", "do": "crouch", "to": "counter"}])["beats"][0]; tr, _ = life.staged(b, lambda q: 0, 0); man, counter = tr.find("Bello"), tr.find("counter")

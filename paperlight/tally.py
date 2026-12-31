@@ -369,7 +369,8 @@ def solids(b):
     if data.get("source"): slip("source", (630, 68), label=f"Source: {data['source']}")
     for i, q in enumerate(rows):
         red = shot == "gauge" and "redline" in data and q["value"] >= data["redline"]
-        slip(f"reading{i}", (420, 118), q.get("label", ""), shown(data, q), red)
+        if fit.upright(b) and shot in ("balance", "tower"): slip(f"reading{i}", (300, 100), "", shown(data, q), red); slip(f"name{i}", (300, 78), value=q.get("label", ""))   # one above the other, large enough to read
+        else: slip(f"reading{i}", (420, 118), q.get("label", ""), shown(data, q), red)
     return jobs
 
 
@@ -509,13 +510,15 @@ def balance(s):
     angle, strikes, _, _ = driven(s.start, min(max(target(base), -stop), stop), changes, 118, 7.8, (-stop, stop), .19)
     for t in strikes:
         s.sounds.append((t, "thud", .91)); s.jolts.append((t, .9))
-    pivot, arm, y = 1.47, 4.17, .25
-    foot = slab(3.0, 2.15, .21); support = prism([(-1.29, .04), (1.29, .04), (0, pivot + .06)], .86)
-    beam = slab(8.99, .53, .29); pan = slab(2.38, 1.67, .19, .15); key = prism(circle(.16, 22), .19)
-    bracket = slab(.82, .83, .24); finish = [slab(1.76, 1.12, h * 1.58) if h else None for h in mass]
+    pivot, arm, y = (2.1, 2.45, .25) if stage.tall else (1.47, 4.17, .25)   # an upright frame has height to use, not width
+    deep = 1.7 if stage.tall else 1.0; foot = slab(3.0, 2.15, .21); support = prism([(-1.29, .04), (1.29, .04), (0, pivot + .06)], .86)
+    beam = slab(2 * arm + .65, .53, .29); pan = slab(2.38, 1.67, .19, .15); key = prism(circle(.16, 22), .19)
+    bracket = slab(.82, .83, .24); finish = [slab(1.76, 1.12, h * 1.58 * deep) if h else None for h in mass]
     if stage.data.get("label"): stage.slip("title", 0, 2.28, 4.6, .64, s.start - 9)
     for i, q in enumerate(rows):
-        stage.slip(f"reading{i}", (2 * i - 1) * 4.18, -1.93, 3.3, .82, min(s.start - .1, landed[i]) if at[i] < s.start else landed[i])
+        due = min(s.start - .1, landed[i]) if at[i] < s.start else landed[i]
+        if stage.tall: stage.slip(f"name{i}", (2 * i - 1) * 1.66, -1.95, 3.0, .78, due); stage.slip(f"reading{i}", (2 * i - 1) * 1.66, -2.90, 3.0, 1.0, due)
+        else: stage.slip(f"reading{i}", (2 * i - 1) * 4.18, -1.93, 3.3, .82, due)
 
     def items(now):
         a = angle(now)
@@ -527,7 +530,7 @@ def balance(s):
             made.extend([stage.prop("frame", bracket, x, y, z + .14), stage.prop("rim", pan, x, y, z + .31)])
             if now >= t and finish[i] is not None:
                 lift = falling(now - t, height) if t >= s.start else 0.
-                made.append(stage.prop(f"weight{i}", finish[i], x, y, z + .405 + .79 * mass[i] + lift))
+                made.append(stage.prop(f"weight{i}", finish[i], x, y, z + .405 + .79 * mass[i] * deep + lift))
         return made
     s.extra.append(items)
 
@@ -561,15 +564,16 @@ def tumble(elapsed, level, thick, depth):
 def tower(s):
     stage = Tabletop(s, 15.5, .57, 1.22); rows = entries(s.b); at = times(s.b, s.when, s.start)
     drops = topples(rows, at, s.when, s.start); largest = max(q["value"] for q in rows) or 1
-    spacing = min(3.3, 10.25 / (len(rows) - 1)); y = -.76; depth = 1.29
+    spacing = min(2.9, 5.6 / (len(rows) - 1)) if stage.tall else min(3.3, 10.25 / (len(rows) - 1)); y = -.76; depth = 1.29; high = 5.6 if stage.tall else 3.48
     if stage.data.get("label"): stage.slip("title", 0, 3.3, 4.9, .67, s.start - 9)
     for i, (q, t, crash) in enumerate(zip(rows, at, drops)):
         x = (i - (len(rows) - 1) / 2) * spacing; rel = q["value"] / largest
         n = max(1, math.ceil(rel * SLABS)) if rel else 0
-        thick = 3.48 * rel / n if n else 0.
+        thick = high * rel / n if n else 0.
         mats = [slab(1.45 - .035 * j, depth, thick, .09) for j in range(n)]
         plinth = slab(1.82, 1.71, .09, .09)
-        stage.slip(f"reading{i}", x, -2.4, min(2.35, spacing - .11), .68, t)
+        if stage.tall: wide = min(2.75, spacing - .1); stage.slip(f"name{i}", x, -2.45, wide, wide * .26, t); stage.slip(f"reading{i}", x, -2.45 - wide * .31, wide, wide / 3, t)
+        else: stage.slip(f"reading{i}", x, -2.4, min(2.35, spacing - .11), .68, t)
         if t >= s.start:
             for j in range(n): s.sounds.append((t + j * LAYER_DELAY + impact(LAYER_DROP), "thud", .45 + .19 * rel))
         if crash is not None:

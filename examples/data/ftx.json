@@ -1,0 +1,126 @@
+{
+ "schema_version": "scene-plan-v1",
+ "title": "Ftx",
+ "beats": [
+  {
+   "narration": "In January 2022, the crypto exchange FTX was worth $32 billion.",
+   "shot": "counter",
+   "mood": "warm",
+   "read": "excited",
+   "assets": [],
+   "counter": {
+    "unit": "$",
+    "steps": [
+     {
+      "value": 32000000000.0,
+      "cue": "$32 billion"
+     }
+    ],
+    "label": "FTX"
+   },
+   "colors": [
+    "mustard",
+    "navy",
+    "bone"
+   ],
+   "id": "b1"
+  },
+  {
+   "narration": "In November, customers asked for their money back. They pulled out $6 billion in 72 hours.",
+   "shot": "burst",
+   "mood": "tense",
+   "read": "worried",
+   "assets": [],
+   "burst": {
+    "from": {
+     "label": "FTX",
+     "display": "$6 billion"
+    },
+    "to": "hours",
+    "count": 72,
+    "by": "bundle",
+    "way": "ring",
+    "cue": "They pulled out"
+   },
+   "transition": "tear",
+   "id": "b2"
+  },
+  {
+   "narration": "Then the vault was empty. About $8 billion was missing.",
+   "shot": "rug",
+   "mood": "cold",
+   "read": "worried",
+   "assets": [],
+   "rug": {
+    "on": {
+     "label": "FTX"
+    },
+    "taken": {
+     "label": "Missing",
+     "display": "$8 billion"
+    },
+    "people": 14,
+    "cue": "was empty"
+   },
+   "transition": "fold",
+   "id": "b3"
+  },
+  {
+   "narration": "FTX fell first, then BlockFi, then Genesis.",
+   "shot": "dominoes",
+   "mood": "tense",
+   "read": "surprised",
+   "assets": [],
+   "dominoes": {
+    "items": [
+     {
+      "label": "FTX"
+     },
+     {
+      "label": "BlockFi"
+     },
+     {
+      "label": "Genesis"
+     }
+    ],
+    "push_cue": "fell first"
+   },
+   "transition": "cut",
+   "colors": [
+    "kraft",
+    "oxblood",
+    "charcoal"
+   ],
+   "settings": {
+    "pace": "slow"
+   },
+   "id": "b4"
+  },
+  {
+   "narration": "In ten months, $32 billion had become zero.",
+   "shot": "balloon",
+   "mood": "cold",
+   "read": "sad",
+   "assets": [],
+   "balloon": {
+    "steps": [
+     {
+      "value": 32000000000.0,
+      "display": "$32 billion",
+      "cue": "$32 billion"
+     }
+    ],
+    "ends": "pop",
+    "end_cue": "become zero",
+    "after": {
+     "value": 0,
+     "display": "$0",
+     "label": "November 2022",
+     "cue": "zero"
+    }
+   },
+   "transition": "shatter",
+   "id": "b5"
+  }
+ ]
+}

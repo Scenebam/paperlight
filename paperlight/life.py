@@ -41,7 +41,7 @@ class Troupe:
         for i, k in enumerate(order): first.setdefault(k, i)
         folk = any(a["look"] in BUILD for a in lot)
         for i, a in enumerate(lot):
-            small = folk and a["look"] in SMALL and a["look"] in stage.INHAND; table = small and a["look"] not in FLOORED and (getattr(s, "b", None) or {}).get("ground") not in weather.OUTSIDE; p = Player(s, f"p{i}", a, k=stage.INHAND[a["look"]] * (1.7 if table else 1.5) / size_of(a["look"])[1] if small else 1.0)
+            small = folk and a["look"] in SMALL and a["look"] in stage.INHAND; table = small and a["look"] not in FLOORED and not any(q.get("do") == "drop" and str(q.get("who")).lower() == str(a.get("name") or a["look"]).lower() for q in ((getattr(s, "b", None) or {}).get("play") or {}).get("acts", ())) and (getattr(s, "b", None) or {}).get("ground") not in weather.OUTSIDE; p = Player(s, f"p{i}", a, k=stage.INHAND[a["look"]] * (1.7 if table else 1.5) / size_of(a["look"])[1] if small else 1.0)
             if table: p.high = p.table = 1.12; p.r = max(p.r, .72)
             if i < len(rows) and a.get("label"): p.card = 1.1
             p.name = (a.get("name") or a["look"]).lower(); p.row = i; self.all.append(p)
@@ -141,7 +141,7 @@ class Troupe:
             elif do == "pet": p.pose(t, "crouch" if q.H < 1.8 else "work"); q.pose(t + .4, "sit" if q.look in BEASTS and q.H < 1.8 else "stand")
             else: p.pose(t, do)
             if do == "hands" and q.person: q.pose(t, "hands")
-        elif do in ("open", "break", "burn", "glow", "shake", "grow", "shrink", "appear", "vanish", "rise", "set", "fall", "jump", "spin", "turn", "push", "pull"):
+        elif do in ("open", "break", "burn", "glow", "shake", "grow", "shrink", "appear", "vanish", "rise", "set", "fall", "drop", "jump", "spin", "turn", "push", "pull"):
             what = q if q and do in ("open", "break", "burn", "shake", "push", "pull", "fall") else p
             if what is not p and p.alive: t = self.reach(t, p, q); p.pose(t, do if do in ("push", "pull") else "reach"); t += .35; p.pose(t + 1.0, "look_up" if do == "open" and q.H > 2.2 else "wait") if do not in ("push", "pull") else None; p.mood(t + .3, "wonder" if do == "open" else mood)
             if do in ("push", "pull"):
@@ -150,7 +150,7 @@ class Troupe:
             elif do == "turn": p.turn(t, -p.faces[-1][1])
             elif do == "fall" and what.person: what.pose(t, "drop"); what.pose(t + .42, "lie"); say(t + .5, "thud", .9)
             elif do == "jump" and p.person: p.pose(t, "leap"); p.does.append((t + .1, "jump")); p.pose(t + .75, "stand"); say(t + .85, "thud", .5)
-            else: what.does.append((t, do)); say(t + (.8 if do == "fall" else .05), {"open": "flap", "break": "rip", "burn": "unroll", "shake": "clack", "fall": "thud", "appear": "slap", "vanish": "slide", "grow": "unroll"}.get(do, "whoosh"), .8)
+            else: what.does.append((t, do)); say(t + (.8 if do == "fall" else math.sqrt(2 * stage.DROP / (20 * (self.s.b.get("set") or {}).get("gravity", 1.0))) if do == "drop" else .05), {"drop": "thud", "open": "flap", "break": "rip", "burn": "unroll", "shake": "clack", "fall": "thud", "appear": "slap", "vanish": "slide", "grow": "unroll"}.get(do, "whoosh"), .8)
             what.free = t + .6
         else:   # something done where one is
             seat = q if q and q.look in SEATS else None; name = AS.get(do, do)
@@ -252,6 +252,7 @@ def staged(b, said, start, s=None):
         if was and p.alive: p.poses = [(-99, "stand", None), (-9, was, None)]; p.moods.append((-9, "shut" if was == "sleep" else "calm"))
     first = set()
     for n, (a, t) in enumerate(zip(acts, at)):
+        if n and a["do"] == "drop" == acts[n - 1]["do"] and a.get("cue") == acts[n - 1].get("cue"): t = at[n] = at[n - 1]   # let go in the same moment
         k = (a["who"] or "").lower(); beats.append((*tr.act({**a, "n": n}, t, k not in first), a)); first.add(k)
         if a.get("to"): first.add(a["to"].lower())
     for q in (b.get("set") or {}).get("feels") or ():   # a face changes on the word that changes everything
@@ -282,7 +283,8 @@ def play(s):
     for i, (who, t0, t1, a) in enumerate(beats):
         go = a["do"] in ("enter", "walk", "run", "drive", "follow", "leave", "chase", "ride", "fly"); near = not go and who[0].person and a["do"] not in ("sit", "sleep", "lie", "fall", "jump", "dance", "dig", "crouch", "pet", "kneel", "open", "push", "pull"); at = max(t0 + (.5 if go else .1), last + 1.0)
         if at > s.end - 1.6: break
-        boxes = whole(t1) if go else [tr.box(p, t1, near) for p in who if abs(p.at(t1)[0][0]) < tr.half + 1.5] or whole(t1); boxes = [*boxes, *tr.balloons(s, t1)] if a.get("says") else boxes; veiled = [p for p in who if p.veil and p.veil > at]
+        if a["do"] == "drop": t0 = max(t0 - .8, s.start); at = max(t0, last + .4)
+        boxes = [*whole(t1), *((*tr.box(p, t1)[:5], stage.DROP + p.H) for p in who)] if a["do"] == "drop" else whole(t1) if go else [tr.box(p, t1, near) for p in who if abs(p.at(t1)[0][0]) < tr.half + 1.5] or whole(t1); boxes = [*boxes, *tr.balloons(s, t1)] if a.get("says") else boxes; veiled = [p for p in who if p.veil and p.veil > at]
         desk.look(at, boxes, 1.13, .20 * way * (-1) ** i, 1.6, min(5.6 if near and not tall else 7.2, near_by), .74, top=1.30); last = at
         if veiled and veiled[0].veil < s.end - 1.4: desk.look(max(veiled[0].veil - .1, last + .5), [tr.box(veiled[0], veiled[0].veil, True)], 1.13, .1 * way, 1.6, 5.0, .7, top=1.30); last = s.shots[-1][0]
     if d.get("label"): desk.tag("title", 0, -2.35, 5.2 if not tall else 4.2, high=.95, tilt=.0)

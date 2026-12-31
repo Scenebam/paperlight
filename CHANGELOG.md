@@ -2,6 +2,9 @@
 
 ## Unreleased
 
+- `drop` lets a thing fall in a `play` scene, as fast as the scene's `gravity` makes it. Things dropped on the same words land together.
+- Balances and towers fill an upright frame, with labels large enough to read on a phone.
+- Five plans built from figures and physics, in `examples/data`.
 - Somebody can hide: `crouch` with a `to` ducks behind a counter or a table.
 - A room at night with the `noir` light is dark.
 

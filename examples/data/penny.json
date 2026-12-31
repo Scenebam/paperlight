@@ -1,0 +1,183 @@
+{
+ "schema_version": "scene-plan-v1",
+ "title": "Penny",
+ "beats": [
+  {
+   "narration": "You can have $1 million today, or one penny that doubles every day for 30 days.",
+   "shot": "balance",
+   "mood": "warm",
+   "read": "excited",
+   "assets": [],
+   "balance": {
+    "left": {
+     "label": "Today",
+     "value": 1000000.0,
+     "display": "$1 million",
+     "cue": "$1 million"
+    },
+    "right": {
+     "label": "One penny",
+     "value": 0.01,
+     "display": "1\u00a2",
+     "cue": "one penny"
+    }
+   },
+   "colors": [
+    "bone",
+    "teal",
+    "mustard"
+   ],
+   "settings": {
+    "bounce": "lively"
+   },
+   "id": "b1"
+  },
+  {
+   "narration": "On day 10, the penny is worth just $5.12. On day 20, it is worth $5,243. On day 25, it is worth $167,772.",
+   "shot": "snowball",
+   "mood": "cold",
+   "read": "calm",
+   "assets": [],
+   "snowball": {
+    "steps": [
+     {
+      "value": 5.12,
+      "display": "$5.12",
+      "cue": "$5.12"
+     },
+     {
+      "value": 5243,
+      "display": "$5,243",
+      "cue": "$5,243"
+     },
+     {
+      "value": 167772,
+      "display": "$167,772",
+      "cue": "$167,772"
+     }
+    ]
+   },
+   "transition": "fold",
+   "id": "b2"
+  },
+  {
+   "narration": "On day 28, it passes the million, at $1,342,177.",
+   "shot": "needle",
+   "mood": "tense",
+   "read": "surprised",
+   "assets": [],
+   "needle": {
+    "readings": [
+     {
+      "value": 167772,
+      "display": "$167,772"
+     },
+     {
+      "value": 1342177,
+      "display": "$1,342,177",
+      "cue": "$1,342,177"
+     }
+    ],
+    "limit": {
+     "value": 1000000.0,
+     "label": "$1 million"
+    }
+   },
+   "transition": "flip",
+   "colors": [
+    "kraft",
+    "oxblood",
+    "charcoal"
+   ],
+   "id": "b3"
+  },
+  {
+   "narration": "On day 30, it is worth $5,368,709.",
+   "shot": "counter",
+   "mood": "warm",
+   "read": "excited",
+   "assets": [],
+   "counter": {
+    "unit": "$",
+    "start": 1342177,
+    "steps": [
+     {
+      "value": 5368709,
+      "cue": "it is worth"
+     }
+    ]
+   },
+   "transition": "cut",
+   "colors": [
+    "mustard",
+    "teal",
+    "bone"
+   ],
+   "id": "b4"
+  },
+  {
+   "narration": "Put them on a scale. The penny wins by more than $4 million.",
+   "shot": "balance",
+   "mood": "warm",
+   "read": "happy",
+   "assets": [],
+   "balance": {
+    "left": {
+     "label": "The million",
+     "value": 1000000.0,
+     "display": "$1,000,000",
+     "cue": "Put them"
+    },
+    "right": {
+     "label": "The penny",
+     "value": 5368709,
+     "display": "$5,368,709",
+     "cue": "The penny wins"
+    }
+   },
+   "transition": "shatter",
+   "colors": [
+    "bone",
+    "teal",
+    "mustard"
+   ],
+   "settings": {
+    "bounce": "lively"
+   },
+   "id": "b5"
+  },
+  {
+   "narration": "And half of it arrived on the last day.",
+   "shot": "share",
+   "mood": "calm",
+   "read": "surprised",
+   "assets": [],
+   "share": {
+    "unit": "$",
+    "label": "$5,368,709",
+    "parts": [
+     {
+      "label": "Days 1 to 29",
+      "value": 2684354,
+      "display": "$2,684,354",
+      "cue": "half of it"
+     },
+     {
+      "label": "Day 30",
+      "value": 2684355,
+      "display": "$2,684,355",
+      "cue": "the last day",
+      "highlight": true
+     }
+    ]
+   },
+   "transition": "turn",
+   "colors": [
+    "cream",
+    "navy",
+    "mustard"
+   ],
+   "id": "b6"
+  }
+ ]
+}

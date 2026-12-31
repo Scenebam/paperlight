@@ -1,0 +1,174 @@
+{
+ "schema_version": "scene-plan-v1",
+ "title": "Titanic",
+ "beats": [
+  {
+   "narration": "The Titanic had 16 watertight compartments. It could float with 4 of them flooded.",
+   "shot": "ratio",
+   "mood": "calm",
+   "read": "calm",
+   "assets": [],
+   "ratio": {
+    "hit": 4,
+    "total": 16,
+    "label": "Compartments",
+    "display": "4 of 16",
+    "cue": "4 of them"
+   },
+   "colors": [
+    "cream",
+    "navy",
+    "teal"
+   ],
+   "id": "b1"
+  },
+  {
+   "narration": "The iceberg opened 6.",
+   "shot": "needle",
+   "mood": "tense",
+   "read": "worried",
+   "assets": [],
+   "needle": {
+    "readings": [
+     {
+      "value": 4,
+      "label": "Safe"
+     },
+     {
+      "value": 6,
+      "label": "Flooded",
+      "display": "6",
+      "cue": "opened 6"
+     }
+    ],
+    "limit": {
+     "value": 4,
+     "label": "The limit"
+    }
+   },
+   "transition": "tear",
+   "colors": [
+    "newsprint",
+    "oxblood",
+    "navy"
+   ],
+   "id": "b2"
+  },
+  {
+   "narration": "Water poured in, and one compartment spilled into the next, like dominoes.",
+   "shot": "dominoes",
+   "mood": "cold",
+   "read": "worried",
+   "assets": [],
+   "dominoes": {
+    "items": [
+     {
+      "label": "No. 1"
+     },
+     {
+      "label": "No. 2"
+     },
+     {
+      "label": "No. 3"
+     },
+     {
+      "label": "No. 4"
+     },
+     {
+      "label": "No. 5"
+     },
+     {
+      "label": "No. 6"
+     }
+    ],
+    "push_cue": "spilled"
+   },
+   "transition": "fold",
+   "colors": [
+    "teal",
+    "navy",
+    "bone"
+   ],
+   "id": "b3"
+  },
+  {
+   "narration": "There were about 2,200 people on board. The lifeboats had room for 1,178.",
+   "shot": "tank",
+   "mood": "cold",
+   "read": "sad",
+   "assets": [],
+   "tank": {
+    "goal": 2200,
+    "steps": [
+     {
+      "value": 1178,
+      "display": "1,178",
+      "cue": "1,178"
+     }
+    ],
+    "label": "Room in the lifeboats"
+   },
+   "transition": "cut",
+   "id": "b4"
+  },
+  {
+   "narration": "Only about 700 people lived.",
+   "shot": "sift",
+   "mood": "cold",
+   "read": "sad",
+   "assets": [],
+   "sift": {
+    "stages": [
+     {
+      "label": "On board",
+      "value": 2200,
+      "display": "2,200"
+     },
+     {
+      "label": "Room in the boats",
+      "value": 1178,
+      "display": "1,178",
+      "cue": "Only"
+     },
+     {
+      "label": "Lived",
+      "value": 700,
+      "display": "about 700",
+      "cue": "700 people"
+     }
+    ]
+   },
+   "transition": "turn",
+   "id": "b5"
+  },
+  {
+   "narration": "The ship that could not sink was gone in 2 hours and 40 minutes.",
+   "shot": "play",
+   "mood": "cold",
+   "read": "sad",
+   "assets": [],
+   "play": {
+    "cast": [
+     {
+      "name": "ship",
+      "look": "ship"
+     }
+    ],
+    "things": [],
+    "acts": [
+     {
+      "who": "ship",
+      "do": "set",
+      "cue": "was gone"
+     }
+    ]
+   },
+   "ground": "sea",
+   "transition": "tear",
+   "settings": {
+    "hour": "night"
+   },
+   "id": "b6"
+  }
+ ]
+}

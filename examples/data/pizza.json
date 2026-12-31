@@ -1,0 +1,170 @@
+{
+ "schema_version": "scene-plan-v1",
+ "title": "Pizza",
+ "beats": [
+  {
+   "narration": "In May 2010, a programmer paid 10,000 bitcoin for two pizzas.",
+   "shot": "trail",
+   "mood": "warm",
+   "read": "happy",
+   "assets": [],
+   "trail": {
+    "by": "coin",
+    "way": "stairs",
+    "stops": [
+     {
+      "label": "The programmer",
+      "cue": "a programmer"
+     },
+     {
+      "label": "Two pizzas",
+      "display": "10,000 bitcoin",
+      "cue": "10,000 bitcoin"
+     }
+    ]
+   },
+   "id": "b1"
+  },
+  {
+   "narration": "The coins were worth about $41.",
+   "shot": "counter",
+   "mood": "calm",
+   "read": "calm",
+   "assets": [],
+   "counter": {
+    "unit": "$",
+    "steps": [
+     {
+      "value": 41,
+      "cue": "$41"
+     }
+    ]
+   },
+   "transition": "flip",
+   "colors": [
+    "sage",
+    "mustard",
+    "bone"
+   ],
+   "id": "b2"
+  },
+  {
+   "narration": "In February 2011, one bitcoin was worth $1. In December 2017, it was worth $19,000. In November 2021, it was worth $69,000.",
+   "shot": "trend",
+   "mood": "warm",
+   "read": "excited",
+   "assets": [],
+   "trend": {
+    "unit": "$",
+    "points": [
+     {
+      "when": "Feb 2011",
+      "value": 1,
+      "display": "$1",
+      "cue": "$1"
+     },
+     {
+      "when": "Dec 2017",
+      "value": 19000,
+      "display": "$19,000",
+      "cue": "$19,000"
+     },
+     {
+      "when": "Nov 2021",
+      "value": 69000,
+      "display": "$69,000",
+      "cue": "$69,000"
+     }
+    ]
+   },
+   "transition": "cut",
+   "id": "b3"
+  },
+  {
+   "narration": "Those two pizzas had cost $690 million.",
+   "shot": "tower",
+   "mood": "warm",
+   "read": "surprised",
+   "assets": [],
+   "tower": {
+    "unit": "$",
+    "items": [
+     {
+      "label": "In 2010",
+      "value": 41,
+      "display": "$41",
+      "cue": "Those two"
+     },
+     {
+      "label": "In 2021",
+      "value": 690000000.0,
+      "display": "$690 million",
+      "cue": "had cost"
+     }
+    ]
+   },
+   "transition": "fold",
+   "colors": [
+    "kraft",
+    "oxblood",
+    "mustard"
+   ],
+   "settings": {
+    "bounce": "lively"
+   },
+   "id": "b4"
+  },
+  {
+   "narration": "Then the price burst like a balloon. A year later, one bitcoin was worth $16,000.",
+   "shot": "balloon",
+   "mood": "cold",
+   "read": "surprised",
+   "assets": [],
+   "balloon": {
+    "steps": [
+     {
+      "value": 69000,
+      "display": "$69,000"
+     }
+    ],
+    "ends": "pop",
+    "end_cue": "burst",
+    "after": {
+     "value": 16000,
+     "display": "$16,000",
+     "label": "A year later",
+     "cue": "$16,000"
+    }
+   },
+   "transition": "tear",
+   "id": "b5"
+  },
+  {
+   "narration": "The pizzas still cost $160 million.",
+   "shot": "claim",
+   "mood": "tense",
+   "read": "happy",
+   "assets": [],
+   "claim": {
+    "said": {
+     "value": 690,
+     "display": "$690 million",
+     "label": "At the top"
+    },
+    "real": {
+     "value": 160,
+     "display": "$160 million",
+     "label": "A year later",
+     "cue": "$160 million"
+    }
+   },
+   "transition": "turn",
+   "colors": [
+    "bone",
+    "rose",
+    "teal"
+   ],
+   "id": "b6"
+  }
+ ]
+}

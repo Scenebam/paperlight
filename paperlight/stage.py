@@ -16,7 +16,7 @@ LIVING = (*BUILD, *BEASTS, *WINGS, *FINS); LOOKS = (*LIVING, *THINGS)
 GOES = {"enter": 0, "leave": 0, "walk": 0, "run": 1, "chase": 1, "follow": 0, "drive": .5, "fly": 0, "swim": 0}
 STILL = tuple(q for q in puppets.POSES if q not in ("leap", "drop", "hands")) + ("dance", "wait", "eat", "listen", "smile", "laugh", "sing", "wonder", "sulk")
 MEETS = ("hug", "give", "hands", "talk", "take", "pet")   # done beside somebody
-MAKES = ("open", "break", "burn", "glow", "grow", "shrink", "appear", "vanish", "rise", "set", "shake", "fall", "jump", "spin", "turn")
+MAKES = ("open", "break", "burn", "glow", "grow", "shrink", "appear", "vanish", "rise", "set", "shake", "fall", "drop", "jump", "spin", "turn")
 DOES = tuple(dict.fromkeys((*GOES, *STILL, *MEETS, *MAKES, "ride")))
 MOODS = {"cry": "sad", "sulk": "sad", "smile": "happy", "laugh": "happy", "sing": "happy", "hug": "happy", "dance": "happy", "cheer": "happy", "wave": "happy", "play": "happy", "sleep": "shut", "pray": "shut", "tremble": "wonder", "shout": "wonder", "wonder": "wonder", "look_up": "wonder", "fall": "wonder", "drop": "wonder"}
 AS = {"wait": "stand", "listen": "stand", "smile": "stand", "laugh": "cheer", "sing": "wave", "wonder": "think", "sulk": "cry", "talk": "stand", "pet": "work", "take": "give", "hands": "hands"}
@@ -37,6 +37,21 @@ def run_of(u, soft):
 
 
 def fits(look): return size_of(look)[0] / 2 if look not in BUILD else BUILD[look][0] * .27
+
+
+DROP = 3.5   # how high a thing hangs before it is let go
+
+
+def plunge(u, gravity):
+    """Free fall from there, as long as this gravity makes it, and two small bounces."""
+    g = 20 * gravity; land = math.sqrt(2 * DROP / g)
+    if u < land: return DROP - g * u * u / 2
+    u -= land; v = g * land
+    for _ in range(2):
+        v *= .3; long = 2 * v / g
+        if u < long: return v * u - g * u * u / 2
+        u -= long
+    return 0.0
 
 
 class Player:
@@ -116,7 +131,9 @@ class Player:
             elif what == "spin" and u < 1.6: f = f * math.cos(math.tau * 2 * ease(u / 1.6)) or .04
             elif what == "rise": z += -4.5 * (1 - ease(u / 2.4)) if u < 2.4 else 0
             elif what == "set": z -= 4.5 * ease(u / 2.4)
+            elif what == "drop" and not self.person: z += plunge(u, (self.s.b.get("set") or {}).get("gravity", 1.0))
             elif what == "fall" and not self.person: rz += -math.pi / 2 * (min(1.45 * u * u, 1) if u < .83 else 1 - .10 * abs(math.sin((u - .83) * 9)) * math.exp(-4 * (u - .83))) * (1 if f >= 0 else -1)
+        if not self.person and any(w == "drop" and t < q for q, w in self.does): z += DROP   # held up until it is let go
         if any(w == "rise" for _, w in self.does) and t < min(q for q, w in self.does if w == "rise"): self.where_ = None; return []
         m = upright(x, y, z, .06, k=self.k * k); key = f"{key}:dark" if dark else key; a = self.a
         if self.look in RIDES and go: m = held(m, y=.03 * abs(math.sin(far * 5)) if self.look not in ("boat", "ship") else 0, rz=(.02 * math.sin(far * 6) if self.look not in ("boat", "ship") else .05 * math.sin(t * 1.8)))
