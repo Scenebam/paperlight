@@ -19,7 +19,7 @@ class Test(unittest.TestCase):
     def test_an_everyday_phone_is_the_clean_one_on_the_shelf(self):
         import script_plan as sp
         look = sp.Pictures(sp.Reader(), None, 2020, json.loads(sp.LIBRARY.read_text())); say = lambda **s: look.meant_by({"words": "1,900 phones", "sort": "object", **s}, "", "Thieves took 1,900 phones.")
-        for s in ({"object": "a stack of mobile phones", "article": "Mobile phone"}, {"object": "", "article": "Mobile phone"}, {"object": "cell phones"}): self.assertEqual(say(**s)["library"], "03054f8b66", s)
+        for s in ({"object": "a stack of mobile phones", "article": "Mobile phone"}, {"object": "", "article": "Mobile phone"}, {"object": "cell phones"}): self.assertEqual(say(**s)["library"], "drawn-ringing-phone", s)
         self.assertIn("box", say(object="a box of mobile phones")["subject"])
         self.assertTrue(sp.MANY.search("File:Mobile Phone Evolution 1992 - 2014.jpg")); self.assertFalse(sp.MANY.search("File:WalletMpegMan.jpg"))
 

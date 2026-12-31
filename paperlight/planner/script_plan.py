@@ -354,7 +354,7 @@ class Pictures:
         if t.dep_ != "nsubj" or v.lemma_.lower() not in MOVES or not self.r.wn.synsets(thing["head"], "n") or self.r.wn.synsets(thing["head"], "n")[0].lexname() != "noun.person": return
         for k, e in self.library.items():
             head, all_ = self.nouns[k]
-            if head in ("man", "woman", "person") and self.fits(e["era"]) and k not in self.seen and any(self.same(g, w) for g in goods for w in all_) and not re.search(r"\b(?:cuff\w*|police|alarm|grief)\b", e["subject"], re.I): return {"library": k, "subject": e["subject"], "medium": e["medium"], "kind": "cutout"}
+            if head in ("man", "woman", "person") and self.fits(e["era"]) and {thing["head"], "person"} & set(e.get("who") or [thing["head"]]) and k not in self.seen and any(self.same(g, w) for g in goods for w in all_) and not re.search(r"\b(?:cuff\w*|police|alarm|grief)\b", e["subject"], re.I): return {"library": k, "subject": e["subject"], "medium": e["medium"], "kind": "cutout"}
 
     def doing(self, doc, named):
         """Somebody unnamed doing what the words say is done, with the thing they say it is done with."""

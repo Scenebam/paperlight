@@ -10,7 +10,7 @@ DOLLARS = ("", "$", "USD", "US$")
 CASH = ("£", "€", "¥", "₦", "₹", "GBP", "EUR", "JPY", "NGN", "INR")
 METAL = {"BTC": (214, 142, 48), "ETH": (128, 140, 160), "USDC": (62, 112, 164), "USDT": (58, 138, 112), "SOL": (126, 92, 164), "BNB": (212, 170, 52), "FTT": (74, 158, 172), "XRP": (92, 100, 110)}
 OTHERS = ((196, 158, 72), (172, 108, 66), (150, 154, 156), (128, 146, 88))
-KINDS = {"vault": "commons-new-hampshire-vault-door", "contract": "drawn-self-running-contract", "pool": "drawn-coin-tank", "bridge": "e5d6debc9d", "mixer": "drawn-coin-drum", "exchange": "drawn-trading-screen", "wallet": "dpla-leather-strap-wallet", "bank": "8e8198c525"}
+KINDS = {"vault": "commons-new-hampshire-vault-door", "contract": "drawn-self-running-contract", "pool": "drawn-coin-tank", "bridge": "drawn-bridge", "mixer": "drawn-coin-drum", "exchange": "drawn-trading-screen", "wallet": "dpla-leather-strap-wallet", "bank": "drawn-bank"}
 
 DENS = ("vault", "contract", "pool", "mixer")   # money is seen to go into these and to come out of them
 

@@ -23,7 +23,6 @@ SHOTS = {"hero", "collage", "reveal", "document", "flow", "route", "scale", "tre
 LAID = number_stage.SHOTS | case_stage.SHOTS | life_stage.SHOTS   # these fill the table themselves
 KINDS = {"vault", "contract", "pool", "bridge", "mixer", "exchange", "wallet", "bank"}
 GROUNDS = {"sea-chart", "case-file", "newsprint", "ledger", "blueprint", "field-notes", "plain", "sky", "night", "sea", "hills", "forest", "city"} | number_stage.PLACES | case_stage.TABLES | life_stage.PLACES
-FAINT = {"40f69f8e42", "d4a537e8b6", "d515e64bca", "3eac4966e7", "d2f982b9eb", "831ac9baed"}   # their drawn positions are too alike to be seen moving
 MOODS = {"calm", "tense", "warm", "cold"}
 
 # part of a film that worked, asked for and answered in the same shape. Its pictures are numbered apart from the real ones, so none can be borrowed
@@ -106,7 +105,7 @@ def catalogue(library, props, fits, year, real):
     """Every picture there is for these years, one line each: people and hands first, since they can act."""
     out = {}; rows = []
     for k, e in library.items():
-        if fits(e["era"]): rows.append((not e.get("who"), not e.get("moves") or k in FAINT, e["subject"], (f" | can be: {', '.join(e['who'])}" if e.get("who") else "") + (f" | gesture: {'; '.join(e['moves'])}" if e.get("moves") and not e.get("outcomes") and k not in FAINT else "") + (f" | outcomes: {', '.join(e['outcomes'])}" if e.get("outcomes") else ""), {"who": bool(e.get("who")), "art": {"library": k, "subject": e["subject"], "medium": e["medium"], "kind": "cutout"}, "entry": e}))
+        if fits(e["era"]): rows.append((not e.get("who"), not e.get("moves"), e["subject"], (f" | can be: {', '.join(e['who'])}" if e.get("who") else "") + (f" | gesture: {'; '.join(e['moves'])}" if e.get("moves") and not e.get("outcomes") else "") + (f" | outcomes: {', '.join(e['outcomes'])}" if e.get("outcomes") else ""), {"who": bool(e.get("who")), "art": {"library": k, "subject": e["subject"], "medium": e["medium"], "kind": "cutout"}, "entry": e}))
     for a, b, subject, more, item in sorted(rows, key=lambda x: x[:2]): k = slug(subject, out); out[k] = {"line": f"{k}: {subject}{more}", **item}
     for art in real: k = slug("photo " + art["of"], out); out[k] = {"line": f"{k}: real photo of {art['of']}" + (" (flat photo)" if art["art"].get("kind") == "print" else ""), "who": False, "real": art["of"], "art": art["art"], "entry": {}}
     for p in props:

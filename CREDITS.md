@@ -9,7 +9,6 @@ Apache License 2.0. See `LICENSE`.
 ## Pictures in `library/`
 
 - People drawn with FLUX.2 klein 4B (Apache 2.0), run locally: 81 entries, marked `drawn_with` in `library/index.json`.
-- Pictures made by an image model through `art.py`: 40 entries, marked the same way.
 
 | Picture | Source | Licence | Changes |
 | --- | --- | --- | --- |
@@ -21,6 +20,7 @@ Apache License 2.0. See `LICENSE`.
 | `drawn-self-running-contract` | drawn by code for this library | original work, no third-party material |  |
 | `drawn-trading-screen` | drawn by code for this library; its figures are not real prices | original work, no third-party material |  |
 | `drawn-coin-tank` | drawn by code for this library | original work, no third-party material |  |
+| `drawn-bank`, `drawn-bridge`, `drawn-ringing-phone` | drawn by code for this library | original work, no third-party material |  |
 | `drawn-coin-drum` | drawn by code for this library | original work, no third-party material |  |
 | `hands-counting-cash` | https://commons.wikimedia.org/wiki/File:USMC-051205-M-9499D-009.jpg | Public domain |  |
 | `hand-holding-out-cash` | https://commons.wikimedia.org/wiki/File:American_Cash.JPG | Public domain |  |

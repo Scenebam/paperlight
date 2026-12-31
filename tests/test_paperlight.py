@@ -618,9 +618,9 @@ def test_a_green_button_stays_green_and_a_hole_stays_a_hole(tmp_path):
 
 def test_a_person_moves_without_a_new_picture_and_a_thing_does_not():
     import move
-    lib = ENGINE / "library"; q = stock.lift(lib / "2c7b3ad7a4.jpg", 700); made = move.stirred(q)
+    lib = ENGINE / "library"; q = stock.lift(lib / "crypto-trader.jpg", 700); made = move.stirred(q)
     assert len(made) == 2 and all(m.shape == q.shape and .002 < (np.abs(m - q).max(2) > .15).mean() < .3 for m in made)
-    assert np.allclose(made[1][-20:, :60], q[-20:, :60], atol=.05) and move.stirred(stock.lift(lib / "88fc3491a3.jpg", 700)) == []
+    assert np.allclose(made[1][-20:, :60], q[-20:, :60], atol=.05) and move.stirred(stock.lift(lib / "drawn-coin-tank.jpg", 700)) == []
 
 
 def shelf(art, **entry):

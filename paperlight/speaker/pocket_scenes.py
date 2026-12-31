@@ -90,7 +90,8 @@ def render(actor, text, read, model_path, model_sha, pocket, reference, cache):
     wav = recording(actor)
     # The model copies how a recording is spoken, not only who speaks it, so a
     # sad line is given this voice sounding sad.
-    feeling = performance_for(actor, read).reference_path
+    own = Path(os.environ.get('POCKET_CAST_DIR') or ROOT) / (actor + '.wav')
+    feeling = None if own.parent != ROOT and own.exists() else performance_for(actor, read).reference_path  # somebody's own recording is used for every read
     if feeling:
         wav = feeling.read_bytes()
     sections = list(beats(text))

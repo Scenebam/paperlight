@@ -367,10 +367,13 @@ class Test(unittest.TestCase):
         self.assertEqual(rise_sense.standing("Police say he stole phones worth 5,000 pounds."), "alleged")
 
     def test_the_phone_story_has_its_people(self):
-        import pathlib
         text = "Thieves on bikes snatched the phones. A buyer collected them from across London. Three men are now in prison."; library = sp.json.loads(sp.LIBRARY.read_text()) if sp.LIBRARY.exists() else None
-        if not library or not any("cuffed" in e["subject"] for e in library.values()): self.skipTest("the picture library is not in this checkout")
-        self.assertIn("three men", str(sp.plan(text, self.reader, NoWiki(), library)[0]))
+        if not library: self.skipTest("the picture library is not in this checkout")
+        shown = [a.get("library") for b in sp.plan(text, self.reader, NoWiki(), library)[0]["beats"] for a in b["assets"]]
+        self.assertTrue(any(k and "phone" in library[k]["subject"] for k in shown), shown)
+        for k in ("crypto-influencer", "crypto-scam-victim"): self.assertNotIn(k, shown)   # holding a phone does not make somebody a thief or a buyer
+        men = {**library, "three-men": {"subject": "three men seen from behind walking away with their hands cuffed", "medium": "engraving", "era": "today", "files": [], "who": ["prisoner"], "does": []}}
+        self.assertIn("three-men", str(sp.plan(text, self.reader, NoWiki(), men)[0]))
 
     def test_a_likeness_is_not_a_thing(self):
         self.assertEqual([t["head"] for t in self.reader.things(self.reader.nlp("The tank was as tall as a five-storey building."))], ["tank"])

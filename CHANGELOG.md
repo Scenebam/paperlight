@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.2.1
+
+- Removed 40 library pictures because we could not say which image model made them. The bank, the bridge and the phone are redrawn by code.
+- The planner no longer casts anybody holding a phone as the thief who stole it.
+- If you give a voice your own recording, it is used for every line.
+
 ## 0.2.0
 
 - Narration has feeling. Each voice now has recordings of itself happy, sad, worried, angry and so on, and a line is spoken from the one that fits it.
