@@ -122,11 +122,14 @@ def synth_cast_voice(
     *,
     live: bool = False,
     live_read: str | None = None,
+    read: str | None = None,
 ) -> float:
     """Synthesize a licensed cast voice. Live intent is metadata, never spoken."""
     actor = canonical_voice(voice)
     if live_read is None:
         chunks, reads = narration_plan(text)
+        if read in _soundtrack().PERFORMANCE_READS:  # the plan says how; otherwise the words decide
+            reads = [read] * len(chunks)
     else:
         if not live or not isinstance(live_read, str) or live_read not in BAM_LIVE_READS:
             raise ValueError("Unsupported BAM Live delivery read")

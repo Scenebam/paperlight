@@ -13,6 +13,8 @@ Add `--still 3.5,12` to look at single moments. `python paperlight/moves.py` pri
 Each beat has `narration`, a `shot`, a `mood` (`calm`, `tense`, `warm`, `cold`), `assets`, and an optional `headline`.
 Every `cue` is words copied from the narration; the thing arrives as they are spoken.
 
+`read` is optional and says how the line is spoken: `happy`, `sad`, `worried`, `excited`, `angry`, `calm` and so on. Without it, the words decide.
+
 | Shot | Shows | Extra field |
 | --- | --- | --- |
 | `hero`, `collage` | one main thing, or several together | |

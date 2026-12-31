@@ -61,12 +61,12 @@ def narrate(plan, voice, speed, folder, env):
     sys.path.insert(0, str(HERE / "speaker"))
     import cast_voice
     folder.mkdir(parents=True, exist_ok=True)
-    for line in lines(plan, env):
+    for beat, line in zip(plan["beats"], lines(plan, env)):
         kept = folder / ("say-" + hashlib.sha1((voice + "|2|" + line).encode()).hexdigest()[:16] + ".npy")
         if kept.exists(): continue
         wav = folder / "line.wav"
         for reader in (voice, voice, STAND_IN):
-            try: cast_voice.synth_cast_voice(line, wav, reader, speed=speed); break
+            try: cast_voice.synth_cast_voice(line, wav, reader, speed=speed, read=beat.get("read")); break
             except Exception as error: say(f"{reader} did not speak:", str(error)[:300]); failed = error
         else: raise failed
         raw = subprocess.run(["ffmpeg", "-v", "error", "-i", str(wav), "-ar", str(RATE), "-ac", "1", "-f", "f32le", "-"], stdout=subprocess.PIPE, check=True).stdout

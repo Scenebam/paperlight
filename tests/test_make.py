@@ -10,6 +10,7 @@ from unittest import mock
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "paperlight"))
 import make as site
+import numpy  # kept loaded: the tests below put back sys.modules, and numpy loads only once
 
 KEYS = {'NEON_AI_GATEWAY_TOKEN': 't', 'NEON_AI_GATEWAY_BASE_URL': 'https://example.test'}
 CHECK = {'title': 'Check', 'beats': [{'id': 's1', 'shot': 'tank', 'narration': 'The company promised $500,000, but by March it had paid only $120,000.', 'tank': {'unit': '$', 'goal': 500000, 'steps': [{'value': 120000, 'display': '$120,000', 'cue': '$120,000'}]}}]}
@@ -26,12 +27,25 @@ class Make(unittest.TestCase):
     def test_another_voice_reads_when_the_ordered_one_will_not(self):
         import numpy as np
         heard = []
-        def speak(text, wav, voice, speed):
+        def speak(text, wav, voice, speed, read=None):
             heard.append(voice)
             if voice != site.STAND_IN: raise RuntimeError('no such voice')
             subprocess.run(['ffmpeg', '-y', '-v', 'error', '-f', 'lavfi', '-i', 'sine=d=1', str(wav)], check=True)
         with tempfile.TemporaryDirectory() as temp, mock.patch.dict(sys.modules, {'cast_voice': mock.Mock(synth_cast_voice=speak)}), mock.patch.object(site, 'lines', lambda *a: ['One line.']):
             site.narrate(CHECK, 'ruth', 1.0, Path(temp), {}); self.assertEqual(heard, ['ruth', 'ruth', site.STAND_IN]); self.assertEqual(len(list(Path(temp).glob('say-*.npy'))), 1)
+
+    def test_a_scene_is_read_the_way_the_plan_says(self):
+        reads = []
+        def speak(text, wav, voice, speed, read=None):
+            reads.append(read); subprocess.run(['ffmpeg', '-y', '-v', 'error', '-f', 'lavfi', '-i', 'sine=d=1', str(wav)], check=True)
+        plan = {'beats': [{'narration': 'One.', 'read': 'sad'}, {'narration': 'Two.'}]}
+        with tempfile.TemporaryDirectory() as temp, mock.patch.dict(sys.modules, {'cast_voice': mock.Mock(synth_cast_voice=speak)}), mock.patch.object(site, 'lines', lambda *a: ['One.', 'Two.']):
+            site.narrate(plan, 'ruth', 1.0, Path(temp), {}); self.assertEqual(reads, ['sad', None])
+
+    def test_every_voice_can_sound_every_way(self):
+        speaker = Path(site.__file__).parent / 'speaker'; sys.path.insert(0, str(speaker)); import cast_voice, voice_performance as v
+        for voice in cast_voice.cast_voice_ids():
+            for feeling in set(v.READ_REFERENCE.values()) - {'neutral'}: self.assertIsNotNone(v.emotional_reference(voice, feeling), (voice, feeling))
 
     def test_a_long_film_is_finished_in_time(self):
         rates = []; clock = [0.0]
@@ -71,7 +85,7 @@ class Make(unittest.TestCase):
 
     def test_the_narration_is_stored_where_the_engine_looks(self):
         import numpy as np
-        def speak(text, wav, voice, speed):
+        def speak(text, wav, voice, speed, read=None):
             subprocess.run(['ffmpeg', '-y', '-v', 'error', '-f', 'lavfi', '-i', 'sine=d=1', str(wav)], check=True)
         with tempfile.TemporaryDirectory() as temp, mock.patch.dict(sys.modules, {'cast_voice': mock.Mock(synth_cast_voice=speak)}):
             site.narrate(CHECK, 'daniel', 1.0, Path(temp), dict(os.environ))

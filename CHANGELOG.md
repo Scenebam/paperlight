@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.2.0
+
+- Narration has feeling. Each voice now has recordings of itself happy, sad, worried, angry and so on, and a line is spoken from the one that fits it.
+- A scene can say how it is read: `"read": "sad"`.
+- Two people who hug no longer pass through each other.
+- The install line in the README was missing `libgles2`.
+
 ## 0.1.0
 
 First public version.

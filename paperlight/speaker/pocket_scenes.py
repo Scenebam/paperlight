@@ -9,9 +9,11 @@ import tempfile
 
 import numpy as np
 
+from voice_performance import performance_for
+
 RATE = 24000
 ROOT = Path(__file__).with_name('cast-voices')
-VERSION = 'pocket-scenes-1'
+VERSION = 'pocket-scenes-2'
 TEMPS = {
     'warm': .42, 'neutral': .42, 'playful': .51, 'amused': .49, 'excited': .53,
     'question': .49, 'curious': .49, 'confident': .42, 'sad': .35, 'tender': .36,
@@ -86,6 +88,11 @@ def take(model, speaker, text, temperature, seed):
 
 def render(actor, text, read, model_path, model_sha, pocket, reference, cache):
     wav = recording(actor)
+    # The model copies how a recording is spoken, not only who speaks it, so a
+    # sad line is given this voice sounding sad.
+    feeling = performance_for(actor, read).reference_path
+    if feeling:
+        wav = feeling.read_bytes()
     sections = list(beats(text))
     if not sections:
         raise ValueError('Empty Pocket dialogue')
@@ -100,7 +107,7 @@ def render(actor, text, read, model_path, model_sha, pocket, reference, cache):
     for i, line in enumerate(sections):
         if i:
             pieces.append(np.zeros(round(RATE * (.4 if sections[i-1].endswith('?') else .28)), 'f'))
-        temperature = TEMPS.get(read, .42)
+        temperature = .7 if feeling else TEMPS.get(read, .42)
         if read == 'neutral' and line.endswith(('?', '!')):
             temperature = .49
         pieces.append(take(model, speaker, line, temperature, 42155 + 131*i))

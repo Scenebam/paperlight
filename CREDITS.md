@@ -54,5 +54,5 @@ Apache License 2.0. See `LICENSE`.
 - `models/modnet_fp16.onnx`, `models/u2netp.onnx`: Apache 2.0, see `models/LICENSES.md`.
 - `person.task`: MediaPipe pose model, Google, Apache 2.0.
 - `planner/maps`: Natural Earth (public domain).
-- `speaker/cast-voices`: short recordings the voices are modelled on. Daniel is Alba MacKenna, Casual, via Kyutai (CC BY 4.0). The other 31 are excerpts from Voice-Zero (CC0); each speaker and source is in `voice-sources.json`. All narration is synthetic and nobody named endorses it.
+- `speaker/cast-voices`: short recordings the voices are modelled on. Daniel is Alba MacKenna, Casual, via Kyutai (CC BY 4.0). The other 31 are excerpts from Voice-Zero (CC0); each speaker and source is in `voice-sources.json`. The recordings in `speaker/cast-voices/emotional` are synthetic: we made them from the ones above with [Chatterbox](https://github.com/resemble-ai/chatterbox) by Resemble AI (MIT), and they carry its inaudible watermark. All narration is synthetic and nobody named endorses it.
 - Downloaded by `setup.sh`, not included: WordNet, spaCy `en_core_web_sm`, and the Pocket TTS model by Kyutai (CC BY 4.0) in the export by thewh1teagle.
