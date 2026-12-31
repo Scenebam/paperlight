@@ -1,0 +1,253 @@
+{
+ "schema_version": "scene-plan-v1",
+ "title": "The man who jumped",
+ "music": "cold-vault",
+ "beats": [
+  {
+   "id": "b1",
+   "ground": "sky",
+   "shot": "hero",
+   "mood": "warm",
+   "narration": "It's the day before Thanksgiving, 1971. A Boeing 727 climbs out of Portland, on a short hop to Seattle.",
+   "assets": [
+    {
+     "id": "jet",
+     "cue": "A Boeing",
+     "archive": "File:Boeing 727-200 Demonstrator.jpg",
+     "subject": "a Boeing 727 in flight",
+     "medium": "photo",
+     "kind": "cutout",
+     "role": "hero"
+    }
+   ],
+   "act": {
+    "verb": "fly",
+    "from": "jet",
+    "cue": "A Boeing"
+   }
+  },
+  {
+   "id": "b2",
+   "ground": "case-file",
+   "transition": "tear",
+   "colors": [
+    "kraft",
+    "oxblood",
+    "bone"
+   ],
+   "shot": "collage",
+   "mood": "tense",
+   "narration": "In the last row sits a man in a dark suit. His ticket says Dan Cooper. He paid in cash.",
+   "assets": [
+    {
+     "id": "face",
+     "cue": "sits a man",
+     "archive": "File:CompositeB-FBI-1973.jpg",
+     "subject": "FBI artist's sketch of the hijacker",
+     "medium": "photo",
+     "kind": "print",
+     "role": "hero"
+    },
+    {
+     "id": "ticket",
+     "cue": "His ticket",
+     "archive": "File:July 2016 D.B. Cooper Plane Ticket (28379315406).jpg",
+     "subject": "the real ticket of Dan Cooper",
+     "medium": "photo",
+     "kind": "print"
+    }
+   ]
+  },
+  {
+   "id": "b3",
+   "ground": "plain",
+   "transition": "carry",
+   "colors": [
+    "oxblood",
+    "charcoal",
+    "mustard"
+   ],
+   "shot": "document",
+   "mood": "tense",
+   "narration": "He says he has a bomb. And he wants two hundred thousand dollars, in cash, and four parachutes.",
+   "assets": [
+    {
+     "id": "list",
+     "kind": "document",
+     "cue": "And he wants",
+     "document": {
+      "title": "The demands",
+      "lines": [
+       "$200,000 in cash",
+       "Four parachutes"
+      ],
+      "key_line": "$200,000 in cash",
+      "key_cue": "two hundred"
+     }
+    },
+    {
+     "id": "face",
+     "cue": "He says",
+     "same_as": "b2/face"
+    }
+   ]
+  },
+  {
+   "id": "b4",
+   "ground": "city",
+   "transition": "cut",
+   "shot": "collage",
+   "mood": "cold",
+   "narration": "In Seattle, he gets it. The money goes aboard. The passengers walk free. They were told it was a minor mechanical problem.",
+   "assets": [
+    {
+     "id": "plane",
+     "cue": "In Seattle",
+     "archive": "File:Northwest Boeing 727 airstair (1975).jpg",
+     "subject": "a Northwest Boeing 727 with its rear stairs down",
+     "medium": "photo",
+     "kind": "print"
+    },
+    {
+     "id": "face",
+     "cue": "he gets",
+     "same_as": "b2/face"
+    }
+   ],
+   "act": {
+    "verb": "pass",
+    "from": "plane",
+    "to": "face",
+    "what": "money",
+    "cue": "The money"
+   }
+  },
+  {
+   "id": "b5",
+   "ground": "night",
+   "transition": "turn",
+   "shot": "hero",
+   "mood": "cold",
+   "narration": "Then he orders the crew back into the air. South, towards Mexico, in the dark.",
+   "assets": [
+    {
+     "id": "jet",
+     "cue": "back into",
+     "same_as": "b1/jet",
+     "role": "hero"
+    }
+   ],
+   "act": {
+    "verb": "fly",
+    "from": "jet",
+    "cue": "back into"
+   }
+  },
+  {
+   "id": "b6",
+   "ground": "night",
+   "transition": "carry",
+   "shot": "collage",
+   "mood": "cold",
+   "narration": "Somewhere over Washington State, he lowers the stairs at the back of the plane. And he jumps.",
+   "assets": [
+    {
+     "id": "jet",
+     "cue": "Somewhere",
+     "same_as": "b5/jet"
+    },
+    {
+     "id": "chute",
+     "cue": "And he jumps",
+     "archive": "File:A U.S. Army paratrooper with the 173rd Airborne Brigade Combat Team descends over the 7th Army Joint Multinational Training Command's Grafenwoehr Training Area, Germany, using a T-11 parachute after jumping from 130801-A-BS310-562.jpg",
+     "subject": "a parachute",
+     "medium": "photo",
+     "kind": "cutout"
+    }
+   ],
+   "act": {
+    "verb": "fall",
+    "from": "chute",
+    "cue": "And he jumps"
+   }
+  },
+  {
+   "id": "b7",
+   "ground": "forest",
+   "transition": "cut",
+   "shot": "collage",
+   "mood": "calm",
+   "narration": "Soldiers and agents search the woods, for weeks. They find no body. And no parachute.",
+   "assets": [
+    {
+     "id": "poster",
+     "cue": "Soldiers and",
+     "archive": "File:DB Cooper Wanted Poster.jpg",
+     "subject": "the FBI's wanted bulletin",
+     "medium": "photo",
+     "kind": "print"
+    },
+    {
+     "id": "chute",
+     "cue": "And no",
+     "same_as": "b6/chute"
+    }
+   ],
+   "act": {
+    "verb": "cross_out",
+    "from": "chute",
+    "cue": "parachute"
+   }
+  },
+  {
+   "id": "b8",
+   "ground": "sea",
+   "transition": "later",
+   "shot": "hero",
+   "mood": "warm",
+   "narration": "Then, in 1980, an eight-year-old boy, by the Columbia River, finds this. Some of the cash, rotting away.",
+   "assets": [
+    {
+     "id": "cash",
+     "cue": "finds this",
+     "archive": "File:Money stolen by D. B. Cooper.jpg",
+     "subject": "the ransom notes found in 1980",
+     "medium": "photo",
+     "kind": "print",
+     "role": "hero"
+    }
+   ],
+   "act": {
+    "verb": "rise",
+    "from": "cash",
+    "cue": "finds this"
+   }
+  },
+  {
+   "id": "b9",
+   "ground": "newsprint",
+   "transition": "return",
+   "colors": [
+    "newsprint",
+    "charcoal",
+    "oxblood"
+   ],
+   "shot": "hero",
+   "mood": "tense",
+   "narration": "In 2016, the FBI stopped looking. And to this day, nobody knows who he really was.",
+   "assets": [
+    {
+     "id": "face",
+     "cue": "In 2016",
+     "same_as": "b2/face",
+     "role": "hero"
+    }
+   ],
+   "act": {
+    "verb": "break",
+    "from": "face",
+    "cue": "nobody knows"
+   }
+  }
+ ]
+}

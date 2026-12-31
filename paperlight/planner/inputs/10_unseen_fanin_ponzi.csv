@@ -1,0 +1,7 @@
+from,to,amount_usd,timestamp,label
+Market trader,Promoter account,2500,2025-06-10T08:00:00Z,Fictional retail subscription receipt
+Bike mechanic,Promoter account,3200,2025-06-10T10:00:00Z,Retail subscription receipt
+Care assistant,Promoter account,5500,2025-06-11T08:00:00Z,Retail subscription receipt
+Music teacher,Promoter account,4400,2025-06-11T12:00:00Z,Retail subscription receipt
+Promoter account,Marina broker,11800,2025-06-12T09:00:00Z,Boat berth reservation payment
+Promoter account,Earlier subscriber,3000,2025-06-12T12:00:00Z,Payment marked monthly return with no earnings statement provided

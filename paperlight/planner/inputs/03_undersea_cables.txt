@@ -1,0 +1,5 @@
+When you send a photo across an ocean, its first long journey is usually under water. More than 500 undersea cable systems connect continents. They carry an estimated 98 percent of international internet traffic, not 98 percent of all traffic.
+
+Specialized ships spool fiber-optic cable onto the seabed. Near shore, where anchors can catch it, a plow cuts a trench and buries the cable. In deeper water the cable can rest on the bottom.
+
+Like pipelines, these routes need protection. If a cable breaks, a repair ship retrieves the damaged ends and joins them so the link can carry traffic again.

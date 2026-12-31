@@ -1,0 +1,6 @@
+from,to,amount_usd,timestamp,label
+Municipal lighting agency,Signal contractor,480000,2025-03-04T08:00:00Z,Fictional streetlight maintenance disbursement
+Signal contractor,Cable wholesaler,300000,2025-03-04T09:00:00Z,Replacement cable invoice
+Signal contractor,Inspection consultant,180000,2025-03-04T09:15:00Z,Site inspection invoice
+Inspection consultant,Property holding company,150000,2025-03-06T12:00:00Z,Service payment
+Property holding company,Municipal lighting agency,120000,2025-03-11T14:00:00Z,Return to the exact originating account recorded as a facility refund

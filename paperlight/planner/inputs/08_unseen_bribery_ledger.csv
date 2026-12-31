@@ -1,0 +1,11 @@
+from,to,amount_usd,timestamp,label
+Freight broker fund,Port services account,6200000,2025-05-12T07:00:00Z,Fictional port-customs bribery investigation - fund disbursement
+Port services account,Bayline Advisory,3600000,2025-05-12T08:00:00Z,Offshore consultant invoice
+Port services account,Quaybridge Consulting,2420000,2025-05-12T08:17:00Z,Second offshore consultant invoice
+Port services account,Cash-out A,75000,2025-05-12T08:29:00Z,Small cash-out transfer
+Port services account,Cash-out B,57000,2025-05-12T08:32:00Z,Small cash-out transfer
+Port services account,Cash-out C,48000,2025-05-12T08:34:00Z,Small cash-out transfer
+Bayline Advisory,Shell holding company,3600000,2025-05-13T09:00:00Z,Consultant payment forwarded
+Quaybridge Consulting,Shell holding company,2420000,2025-05-13T09:13:00Z,Second consultant payment forwarded
+Shell holding company,Escrow agent client account,6020000,2025-05-14T10:00:00Z,Consolidated escrow funding
+Escrow agent client account,Zurich real-estate escrow,6020000,2025-05-14T15:00:00Z,Escrow receipt - release and property purchase not shown

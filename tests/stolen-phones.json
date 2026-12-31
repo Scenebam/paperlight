@@ -1,0 +1,364 @@
+{
+ "schema_version": "scene-plan-v1",
+ "title": "The phone that kept ringing",
+ "music": "cold-vault",
+ "beats": [
+  {
+   "id": "b1",
+   "shot": "hero",
+   "mood": "tense",
+   "narration": "Just before Christmas, a stolen iPhone started ringing, inside a sealed parcel, in a warehouse near Heathrow.",
+   "assets": [
+    {
+     "id": "phone",
+     "kind": "cutout",
+     "medium": "photo",
+     "role": "hero",
+     "cue": "a stolen iPhone",
+     "motion": "buzz",
+     "subject": "one unbranded black smartphone seen straight on, upright, screen glowing blue with a green and a red call button"
+    },
+    {
+     "id": "parcel",
+     "kind": "cutout",
+     "medium": "photo",
+     "cue": "a sealed parcel",
+     "subject": "a sealed brown cardboard parcel wound with packing tape, scuffed corners, high three-quarter angle"
+    },
+    {
+     "id": "warehouse",
+     "kind": "cutout",
+     "medium": "engraving",
+     "cue": "in a warehouse",
+     "subject": "a large present-day airport cargo warehouse with loading bays and a parked lorry, three-quarter view"
+    }
+   ]
+  },
+  {
+   "id": "b2",
+   "shot": "collage",
+   "mood": "warm",
+   "narration": "Its owner had tracked it there. Police opened nine boxes, and found more than eight hundred phones. Every one of them, stolen.",
+   "headline": {
+    "text": "STOLEN",
+    "cue": "stolen",
+    "style": "stamp"
+   },
+   "assets": [
+    {
+     "id": "victim",
+     "kind": "cutout",
+     "medium": "engraving",
+     "cue": "Its owner",
+     "subject": "a young woman in a winter coat and knitted scarf looking down in alarm at an open laptop, waist up",
+     "poses": [
+      "her head has turned slightly and her hand has risen to cover her mouth",
+      "her eyes have closed and her head has dropped a little lower"
+     ]
+    },
+    {
+     "id": "box",
+     "kind": "cutout",
+     "medium": "photo",
+     "cue": "nine boxes",
+     "subject": "an open cardboard shipping box packed with rows of used smartphones standing on edge, high three-quarter angle"
+    },
+    {
+     "id": "detective",
+     "kind": "cutout",
+     "medium": "engraving",
+     "cue": "Police",
+     "subject": "a present-day police detective in a long overcoat studying a smartphone in a gloved hand, waist up, facing left",
+     "poses": [
+      "his gloved hand has turned the smartphone to look at its other side",
+      "his head has tilted down closer to the smartphone"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "b3",
+   "shot": "flow",
+   "mood": "cold",
+   "narration": "The trade worked like a relay. Thieves on bikes snatched the phones. A buyer collected them from across London. Then they were packed, and shipped out.",
+   "assets": [
+    {
+     "id": "thief",
+     "kind": "cutout",
+     "medium": "engraving",
+     "cue": "Thieves",
+     "motion": "ride",
+     "subject": "a hooded thief riding an electric bicycle at speed, one arm stretched out holding a smartphone, side view facing right",
+     "poses": [
+      "the bicycle wheels and pedals have turned a quarter turn and his legs have moved with them",
+      "the bicycle wheels and pedals have turned half a turn and his legs have swapped places"
+     ]
+    },
+    {
+     "id": "handler",
+     "kind": "cutout",
+     "medium": "engraving",
+     "cue": "A buyer",
+     "subject": "a man in a puffer jacket and beanie sitting behind a folding table covered with dozens of smartphones, seen from the front",
+     "poses": [
+      "his right hand has lifted one smartphone up off the table",
+      "his right hand has moved across to the left side of the table"
+     ]
+    },
+    {
+     "id": "warehouse",
+     "kind": "cutout",
+     "medium": "engraving",
+     "cue": "packed",
+     "subject": "a large present-day airport cargo warehouse with loading bays and a parked lorry, three-quarter view"
+    },
+    {
+     "id": "phone",
+     "kind": "cutout",
+     "medium": "photo",
+     "cue": "the phones",
+     "subject": "one unbranded black smartphone seen straight on, upright, screen glowing blue with a green and a red call button"
+    }
+   ],
+   "flow": {
+    "nodes": [
+     {
+      "id": "n1",
+      "asset": "thief",
+      "cue": "Thieves"
+     },
+     {
+      "id": "n2",
+      "asset": "handler",
+      "cue": "A buyer"
+     },
+     {
+      "id": "n3",
+      "asset": "warehouse",
+      "cue": "packed"
+     }
+    ],
+    "edges": [
+     {
+      "from": "n1",
+      "to": "n2",
+      "value": 3,
+      "carrier": "phone",
+      "cue": "collected them"
+     },
+     {
+      "from": "n2",
+      "to": "n3",
+      "value": 3,
+      "carrier": "phone",
+      "cue": "packed"
+     }
+    ]
+   }
+  },
+  {
+   "id": "b4",
+   "shot": "reveal",
+   "mood": "tense",
+   "narration": "To stop anyone tracking them, the gang wrapped the phones in kitchen foil. No signal. No trail.",
+   "assets": [
+    {
+     "id": "foil",
+     "kind": "cutout",
+     "medium": "photo",
+     "role": "hero",
+     "cue": "wrapped the phones",
+     "subject": "a smartphone wrapped in crinkled aluminium foil, one corner torn open to show black glass, seen from above"
+    },
+    {
+     "id": "roll",
+     "kind": "cutout",
+     "medium": "photo",
+     "cue": "kitchen foil",
+     "subject": "a roll of kitchen aluminium foil with a crinkled sheet pulled out, seen from above at an angle"
+    }
+   ]
+  },
+  {
+   "id": "b5",
+   "shot": "document",
+   "mood": "warm",
+   "narration": "Under one shop in east London, police found a trapdoor. The boxes in the basement said dried goods. Inside, were phones.",
+   "assets": [
+    {
+     "id": "trapdoor",
+     "kind": "cutout",
+     "medium": "engraving",
+     "cue": "a trapdoor",
+     "subject": "an open wooden trapdoor in floorboards with a ladder leading down to a basement stacked with cartons, high angle"
+    },
+    {
+     "id": "label",
+     "kind": "document",
+     "cue": "The boxes",
+     "document": {
+      "title": "Contents",
+      "lines": [
+       "Dried goods"
+      ],
+      "key_line": "Dried goods",
+      "key_cue": "dried goods"
+     }
+    },
+    {
+     "id": "phones",
+     "kind": "cutout",
+     "medium": "photo",
+     "cue": "Inside",
+     "subject": "a wide heaped pile of hundreds of used smartphones of different colours, many cracked, slightly high front view"
+    }
+   ]
+  },
+  {
+   "id": "b6",
+   "shot": "route",
+   "mood": "cold",
+   "narration": "From London, the parcels were bound for Hong Kong, more than nine thousand kilometres away.",
+   "assets": [
+    {
+     "id": "plane",
+     "kind": "cutout",
+     "medium": "photo",
+     "cue": "the parcels",
+     "subject": "a plain white four-engine cargo jet in flight seen from the side, nose pointing right, landing gear up"
+    }
+   ],
+   "route": {
+    "carrier": "plane",
+    "stops": [
+     {
+      "place": "London",
+      "lat": 51.47,
+      "lon": -0.45,
+      "cue": "London"
+     },
+     {
+      "place": "Hong Kong",
+      "lat": 22.31,
+      "lon": 113.92,
+      "cue": "Hong Kong"
+     }
+    ]
+   }
+  },
+  {
+   "id": "b7",
+   "shot": "scale",
+   "mood": "warm",
+   "narration": "A thief might get five hundred pounds for a new phone. In China, police say it could fetch five thousand.",
+   "assets": [
+    {
+     "id": "thief",
+     "kind": "cutout",
+     "medium": "engraving",
+     "cue": "A thief",
+     "subject": "a hooded thief riding an electric bicycle at speed, one arm stretched out holding a smartphone, side view facing right"
+    },
+    {
+     "id": "trader",
+     "kind": "cutout",
+     "medium": "engraving",
+     "cue": "In China",
+     "subject": "a present-day electronics market trader in a polo shirt inspecting the back of a smartphone under a lamp, waist up, facing left",
+     "poses": [
+      "he has turned the smartphone over in his fingers",
+      "his head has bent closer to the smartphone"
+     ]
+    }
+   ],
+   "scale": {
+    "items": [
+     {
+      "label": "Thief",
+      "value": 500,
+      "display": "£500",
+      "cue": "five hundred",
+      "asset_id": "thief"
+     },
+     {
+      "label": "Buyer",
+      "value": 5000,
+      "display": "£5,000",
+      "cue": "five thousand",
+      "asset_id": "trader"
+     }
+    ]
+   }
+  },
+  {
+   "id": "b8",
+   "shot": "multiply",
+   "mood": "tense",
+   "narration": "Detectives suspect this one network moved up to forty thousand phones, in just two years.",
+   "headline": {
+    "text": "40,000",
+    "cue": "forty thousand"
+   },
+   "assets": [
+    {
+     "id": "phone",
+     "kind": "cutout",
+     "medium": "photo",
+     "cue": "this one network",
+     "subject": "one unbranded black smartphone seen straight on, upright, screen glowing blue with a green and a red call button"
+    },
+    {
+     "id": "foil",
+     "kind": "cutout",
+     "medium": "photo",
+     "subject": "a smartphone wrapped in crinkled aluminium foil, one corner torn open to show black glass, seen from above"
+    },
+    {
+     "id": "phone2",
+     "kind": "cutout",
+     "medium": "photo",
+     "subject": "the plain back of one unbranded silver smartphone with two camera lenses, upright, seen straight on from above"
+    }
+   ]
+  },
+  {
+   "id": "b9",
+   "shot": "hero",
+   "mood": "calm",
+   "narration": "Three men are now in prison. And it all came apart, because one phone was still ringing.",
+   "assets": [
+    {
+     "id": "men",
+     "kind": "cutout",
+     "medium": "engraving",
+     "cue": "Three men",
+     "subject": "three men in present-day jackets seen from behind walking away with hands cuffed behind their backs, full figures",
+     "poses": [
+      "each man has taken half a step forward with his left leg",
+      "each man has taken half a step forward with his right leg"
+     ]
+    },
+    {
+     "id": "phone",
+     "kind": "cutout",
+     "medium": "photo",
+     "role": "hero",
+     "cue": "one phone",
+     "motion": "buzz",
+     "subject": "one unbranded black smartphone seen straight on, upright, screen glowing blue with a green and a red call button"
+    },
+    {
+     "id": "cuffs",
+     "kind": "cutout",
+     "medium": "photo",
+     "cue": "in prison",
+     "subject": "a pair of worn steel police handcuffs, open, chain linked, seen from directly above"
+    }
+   ]
+  }
+ ],
+ "sources": [
+  "https://www.bbc.co.uk/news/articles/cjepekz5dvko",
+  "https://www.bbc.co.uk/news/articles/c20vlpwrzwdo"
+ ]
+}

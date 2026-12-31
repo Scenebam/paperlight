@@ -1,0 +1,86 @@
+{
+ "schema_version": "scene-plan-v1",
+ "title": "Real people, real papers",
+ "music": "cold-vault",
+ "beats": [
+  {
+   "id": "p1",
+   "shot": "hero",
+   "mood": "tense",
+   "narration": "In 1920, Charles Ponzi promised investors fifty percent profit in forty-five days.",
+   "assets": [
+    {
+     "id": "ponzi",
+     "cue": "Charles Ponzi",
+     "medium": "engraving",
+     "kind": "cutout",
+     "person": "Charles Ponzi",
+     "role": "hero",
+     "subject": "Charles Ponzi"
+    }
+   ]
+  },
+  {
+   "id": "p2",
+   "shot": "document",
+   "mood": "cold",
+   "narration": "He had already been in prison twice, and the police had his photograph.",
+   "assets": [
+    {
+     "id": "mug",
+     "kind": "print",
+     "cue": "already been",
+     "archive": "File:Charles Ponzi mug shot.jpg",
+     "subject": "police photograph of Charles Ponzi"
+    }
+   ]
+  },
+  {
+   "id": "p3",
+   "shot": "document",
+   "mood": "calm",
+   "narration": "Before long, one bank was telling its customers: don't be Ponzied.",
+   "assets": [
+    {
+     "id": "ad",
+     "kind": "print",
+     "cue": "one bank",
+     "archive": "File:Don't Be Ponzied.jpg",
+     "subject": "bank advertisement"
+    },
+    {
+     "id": "ponzi",
+     "cue": "Before long",
+     "medium": "engraving",
+     "kind": "cutout",
+     "person": "Charles Ponzi",
+     "archive": "File:Chas. Ponzi LCCN2014711137.jpg",
+     "subject": "Charles Ponzi, bareheaded"
+    }
+   ]
+  },
+  {
+   "id": "s1",
+   "shot": "document",
+   "mood": "warm",
+   "narration": "In 1854, the physician John Snow marked every cholera death on a plan of Soho.",
+   "assets": [
+    {
+     "id": "plan",
+     "kind": "print",
+     "cue": "every cholera death",
+     "archive": "File:Snow-cholera-map-1.jpg",
+     "subject": "printed plan of Soho deaths"
+    },
+    {
+     "id": "snow",
+     "cue": "the physician",
+     "medium": "engraving",
+     "kind": "cutout",
+     "person": "John Snow",
+     "subject": "John Snow"
+    }
+   ]
+  }
+ ]
+}

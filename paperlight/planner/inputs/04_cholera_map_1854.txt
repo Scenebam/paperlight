@@ -1,0 +1,7 @@
+In 1854, cholera tore through Soho, London. The physician John Snow suspected the water, not the foul air that many people blamed.
+
+Snow mapped deaths by address. The marks clustered around the public pump on Broad Street. The pattern was a clue, not proof by itself: some neighbors who drank elsewhere escaped illness.
+
+Snow took his evidence to local officials. They removed the pump handle so residents could no longer draw water there. The outbreak was already waning, so the timing alone did not prove the handle ended it.
+
+The lasting insight was the method: put each recorded death where it happened, then ask what the people there shared.

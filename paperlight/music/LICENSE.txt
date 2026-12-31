@@ -1,0 +1,6 @@
+SceneBam Original Music
+
+Every track in this folder was composed for SceneBam by tools/compose_music.py. No melody, song or recording by anyone else is quoted.
+The notes are played on single-note instrument recordings from VSCO 2 Community Edition and the Versilian Community Sample Library,
+both by Versilian Studios LLC and both CC0 1.0 (commercial use, no credit, no royalties). INSTRUMENTS.txt lists every recording and its version.
+Customers may publish and monetise videos that contain this music on any platform, with no credit needed.

@@ -1,0 +1,11 @@
+from,to,amount_usd,timestamp,label
+Relief grant fund,NGO relief account,9500000,2025-02-03T08:00:00Z,Fictional emergency relief disbursement
+NGO relief account,Northern regional vendor,5600000,2025-02-03T09:00:00Z,Regional supply payment
+NGO relief account,Southern regional vendor,3760000,2025-02-03T09:15:00Z,Regional supply payment
+NGO relief account,Local payee A,50000,2025-02-03T09:30:00Z,Small side payment
+NGO relief account,Local payee B,46000,2025-02-03T09:45:00Z,Small side payment
+NGO relief account,Local payee C,44000,2025-02-03T10:00:00Z,Small side payment
+Northern regional vendor,Offshore shell company,5600000,2025-02-05T08:00:00Z,Payment forwarded offshore
+Southern regional vendor,Offshore shell company,3760000,2025-02-05T08:30:00Z,Payment forwarded offshore
+Offshore shell company,Vehicle broker,9360000,2025-02-06T08:00:00Z,Payment to vehicle broker
+Vehicle broker,Luxury car dealership,9360000,2025-02-06T15:00:00Z,Payment received by dealership - vehicles and final buyers not identified

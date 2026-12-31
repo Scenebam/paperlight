@@ -1,0 +1,294 @@
+sgossner/VCSL@7f9e4b50cf/Chordophones/Composite Chordophones/Concert Harp/KSHarp_A2_mf1.wav
+sgossner/VCSL@7f9e4b50cf/Chordophones/Composite Chordophones/Concert Harp/KSHarp_A4_mf1.wav
+sgossner/VCSL@7f9e4b50cf/Chordophones/Composite Chordophones/Concert Harp/KSHarp_A6_mf1.wav
+sgossner/VCSL@7f9e4b50cf/Chordophones/Composite Chordophones/Concert Harp/KSHarp_B1_mf1.wav
+sgossner/VCSL@7f9e4b50cf/Chordophones/Composite Chordophones/Concert Harp/KSHarp_B3_mf1.wav
+sgossner/VCSL@7f9e4b50cf/Chordophones/Composite Chordophones/Concert Harp/KSHarp_B5_mf1.wav
+sgossner/VCSL@7f9e4b50cf/Chordophones/Composite Chordophones/Concert Harp/KSHarp_B6_mf1.wav
+sgossner/VCSL@7f9e4b50cf/Chordophones/Composite Chordophones/Concert Harp/KSHarp_C5_mf1.wav
+sgossner/VCSL@7f9e4b50cf/Chordophones/Composite Chordophones/Concert Harp/KSHarp_D2_mf1.wav
+sgossner/VCSL@7f9e4b50cf/Chordophones/Composite Chordophones/Concert Harp/KSHarp_D4_mf1.wav
+sgossner/VCSL@7f9e4b50cf/Chordophones/Composite Chordophones/Concert Harp/KSHarp_D6_mf1.wav
+sgossner/VCSL@7f9e4b50cf/Chordophones/Composite Chordophones/Concert Harp/KSHarp_E3_mf1.wav
+sgossner/VCSL@7f9e4b50cf/Chordophones/Composite Chordophones/Concert Harp/KSHarp_E5_mf1.wav
+sgossner/VCSL@7f9e4b50cf/Chordophones/Composite Chordophones/Concert Harp/KSHarp_F2_mf1.wav
+sgossner/VCSL@7f9e4b50cf/Chordophones/Composite Chordophones/Concert Harp/KSHarp_F4_mf1.wav
+sgossner/VCSL@7f9e4b50cf/Chordophones/Composite Chordophones/Concert Harp/KSHarp_F6_mf1.wav
+sgossner/VCSL@7f9e4b50cf/Chordophones/Composite Chordophones/Concert Harp/KSHarp_G3_mf1.wav
+sgossner/VCSL@7f9e4b50cf/Chordophones/Composite Chordophones/Concert Harp/KSHarp_G5_mf1.wav
+sgossner/VCSL@7f9e4b50cf/Chordophones/Zithers/Grand Piano, Steinway B/Sus/JHPiano_Sus_Close_A#0_vl3_rr1.wav
+sgossner/VCSL@7f9e4b50cf/Chordophones/Zithers/Grand Piano, Steinway B/Sus/JHPiano_Sus_Close_A#1_vl3_rr1.wav
+sgossner/VCSL@7f9e4b50cf/Chordophones/Zithers/Grand Piano, Steinway B/Sus/JHPiano_Sus_Close_A#2_vl3_rr1.wav
+sgossner/VCSL@7f9e4b50cf/Chordophones/Zithers/Grand Piano, Steinway B/Sus/JHPiano_Sus_Close_A#3_vl3_rr1.wav
+sgossner/VCSL@7f9e4b50cf/Chordophones/Zithers/Grand Piano, Steinway B/Sus/JHPiano_Sus_Close_A#4_vl3_rr1.wav
+sgossner/VCSL@7f9e4b50cf/Chordophones/Zithers/Grand Piano, Steinway B/Sus/JHPiano_Sus_Close_A#5_vl3_rr1.wav
+sgossner/VCSL@7f9e4b50cf/Chordophones/Zithers/Grand Piano, Steinway B/Sus/JHPiano_Sus_Close_A#6_vl3_rr1.wav
+sgossner/VCSL@7f9e4b50cf/Chordophones/Zithers/Grand Piano, Steinway B/Sus/JHPiano_Sus_Close_C1_vl3_rr1.wav
+sgossner/VCSL@7f9e4b50cf/Chordophones/Zithers/Grand Piano, Steinway B/Sus/JHPiano_Sus_Close_C2_vl3_rr1.wav
+sgossner/VCSL@7f9e4b50cf/Chordophones/Zithers/Grand Piano, Steinway B/Sus/JHPiano_Sus_Close_C3_vl3_rr1.wav
+sgossner/VCSL@7f9e4b50cf/Chordophones/Zithers/Grand Piano, Steinway B/Sus/JHPiano_Sus_Close_C4_vl3_rr1.wav
+sgossner/VCSL@7f9e4b50cf/Chordophones/Zithers/Grand Piano, Steinway B/Sus/JHPiano_Sus_Close_C5_vl3_rr1.wav
+sgossner/VCSL@7f9e4b50cf/Chordophones/Zithers/Grand Piano, Steinway B/Sus/JHPiano_Sus_Close_C6_vl3_rr1.wav
+sgossner/VCSL@7f9e4b50cf/Chordophones/Zithers/Grand Piano, Steinway B/Sus/JHPiano_Sus_Close_C7_vl3_rr1.wav
+sgossner/VCSL@7f9e4b50cf/Chordophones/Zithers/Grand Piano, Steinway B/Sus/JHPiano_Sus_Close_D1_vl3_rr1.wav
+sgossner/VCSL@7f9e4b50cf/Chordophones/Zithers/Grand Piano, Steinway B/Sus/JHPiano_Sus_Close_D2_vl3_rr1.wav
+sgossner/VCSL@7f9e4b50cf/Chordophones/Zithers/Grand Piano, Steinway B/Sus/JHPiano_Sus_Close_D3_vl3_rr1.wav
+sgossner/VCSL@7f9e4b50cf/Chordophones/Zithers/Grand Piano, Steinway B/Sus/JHPiano_Sus_Close_D4_vl3_rr1.wav
+sgossner/VCSL@7f9e4b50cf/Chordophones/Zithers/Grand Piano, Steinway B/Sus/JHPiano_Sus_Close_D5_vl3_rr1.wav
+sgossner/VCSL@7f9e4b50cf/Chordophones/Zithers/Grand Piano, Steinway B/Sus/JHPiano_Sus_Close_D6_vl3_rr1.wav
+sgossner/VCSL@7f9e4b50cf/Chordophones/Zithers/Grand Piano, Steinway B/Sus/JHPiano_Sus_Close_D7_vl3_rr1.wav
+sgossner/VCSL@7f9e4b50cf/Chordophones/Zithers/Grand Piano, Steinway B/Sus/JHPiano_Sus_Close_E1_vl3_rr1.wav
+sgossner/VCSL@7f9e4b50cf/Chordophones/Zithers/Grand Piano, Steinway B/Sus/JHPiano_Sus_Close_E2_vl3_rr1.wav
+sgossner/VCSL@7f9e4b50cf/Chordophones/Zithers/Grand Piano, Steinway B/Sus/JHPiano_Sus_Close_E3_vl3_rr1.wav
+sgossner/VCSL@7f9e4b50cf/Chordophones/Zithers/Grand Piano, Steinway B/Sus/JHPiano_Sus_Close_E4_vl3_rr1.wav
+sgossner/VCSL@7f9e4b50cf/Chordophones/Zithers/Grand Piano, Steinway B/Sus/JHPiano_Sus_Close_E5_vl3_rr1.wav
+sgossner/VCSL@7f9e4b50cf/Chordophones/Zithers/Grand Piano, Steinway B/Sus/JHPiano_Sus_Close_E6_vl3_rr1.wav
+sgossner/VCSL@7f9e4b50cf/Chordophones/Zithers/Grand Piano, Steinway B/Sus/JHPiano_Sus_Close_E7_vl3_rr1.wav
+sgossner/VCSL@7f9e4b50cf/Chordophones/Zithers/Grand Piano, Steinway B/Sus/JHPiano_Sus_Close_F#1_vl3_rr1.wav
+sgossner/VCSL@7f9e4b50cf/Chordophones/Zithers/Grand Piano, Steinway B/Sus/JHPiano_Sus_Close_F#2_vl3_rr1.wav
+sgossner/VCSL@7f9e4b50cf/Chordophones/Zithers/Grand Piano, Steinway B/Sus/JHPiano_Sus_Close_F#3_vl3_rr1.wav
+sgossner/VCSL@7f9e4b50cf/Chordophones/Zithers/Grand Piano, Steinway B/Sus/JHPiano_Sus_Close_F#4_vl3_rr1.wav
+sgossner/VCSL@7f9e4b50cf/Chordophones/Zithers/Grand Piano, Steinway B/Sus/JHPiano_Sus_Close_F#5_vl3_rr1.wav
+sgossner/VCSL@7f9e4b50cf/Chordophones/Zithers/Grand Piano, Steinway B/Sus/JHPiano_Sus_Close_F#6_vl3_rr1.wav
+sgossner/VCSL@7f9e4b50cf/Chordophones/Zithers/Grand Piano, Steinway B/Sus/JHPiano_Sus_Close_F#7_vl3_rr1.wav
+sgossner/VCSL@7f9e4b50cf/Chordophones/Zithers/Grand Piano, Steinway B/Sus/JHPiano_Sus_Close_G#1_vl3_rr1.wav
+sgossner/VCSL@7f9e4b50cf/Chordophones/Zithers/Grand Piano, Steinway B/Sus/JHPiano_Sus_Close_G#2_vl3_rr1.wav
+sgossner/VCSL@7f9e4b50cf/Chordophones/Zithers/Grand Piano, Steinway B/Sus/JHPiano_Sus_Close_G#3_vl3_rr1.wav
+sgossner/VCSL@7f9e4b50cf/Chordophones/Zithers/Grand Piano, Steinway B/Sus/JHPiano_Sus_Close_G#4_vl3_rr1.wav
+sgossner/VCSL@7f9e4b50cf/Chordophones/Zithers/Grand Piano, Steinway B/Sus/JHPiano_Sus_Close_G#5_vl3_rr1.wav
+sgossner/VCSL@7f9e4b50cf/Chordophones/Zithers/Grand Piano, Steinway B/Sus/JHPiano_Sus_Close_G#6_vl3_rr1.wav
+sgossner/VCSL@7f9e4b50cf/Chordophones/Zithers/Grand Piano, Steinway B/Sus/JHPiano_Sus_Close_G#7_vl3_rr1.wav
+sgossner/VCSL@7f9e4b50cf/Chordophones/Zithers/Upright Piano, Knight/Sustains/Player_vl2_rr1_A-1.wav
+sgossner/VCSL@7f9e4b50cf/Chordophones/Zithers/Upright Piano, Knight/Sustains/Player_vl2_rr1_A0.wav
+sgossner/VCSL@7f9e4b50cf/Chordophones/Zithers/Upright Piano, Knight/Sustains/Player_vl2_rr1_A1.wav
+sgossner/VCSL@7f9e4b50cf/Chordophones/Zithers/Upright Piano, Knight/Sustains/Player_vl2_rr1_A2.wav
+sgossner/VCSL@7f9e4b50cf/Chordophones/Zithers/Upright Piano, Knight/Sustains/Player_vl2_rr1_A3.wav
+sgossner/VCSL@7f9e4b50cf/Chordophones/Zithers/Upright Piano, Knight/Sustains/Player_vl2_rr1_A4.wav
+sgossner/VCSL@7f9e4b50cf/Chordophones/Zithers/Upright Piano, Knight/Sustains/Player_vl2_rr1_A5.wav
+sgossner/VCSL@7f9e4b50cf/Chordophones/Zithers/Upright Piano, Knight/Sustains/Player_vl2_rr1_A6.wav
+sgossner/VCSL@7f9e4b50cf/Chordophones/Zithers/Upright Piano, Knight/Sustains/Player_vl2_rr1_B-1.wav
+sgossner/VCSL@7f9e4b50cf/Chordophones/Zithers/Upright Piano, Knight/Sustains/Player_vl2_rr1_B0.wav
+sgossner/VCSL@7f9e4b50cf/Chordophones/Zithers/Upright Piano, Knight/Sustains/Player_vl2_rr1_B1.wav
+sgossner/VCSL@7f9e4b50cf/Chordophones/Zithers/Upright Piano, Knight/Sustains/Player_vl2_rr1_B2.wav
+sgossner/VCSL@7f9e4b50cf/Chordophones/Zithers/Upright Piano, Knight/Sustains/Player_vl2_rr1_B3.wav
+sgossner/VCSL@7f9e4b50cf/Chordophones/Zithers/Upright Piano, Knight/Sustains/Player_vl2_rr1_B4.wav
+sgossner/VCSL@7f9e4b50cf/Chordophones/Zithers/Upright Piano, Knight/Sustains/Player_vl2_rr1_B5.wav
+sgossner/VCSL@7f9e4b50cf/Chordophones/Zithers/Upright Piano, Knight/Sustains/Player_vl2_rr1_B6.wav
+sgossner/VCSL@7f9e4b50cf/Chordophones/Zithers/Upright Piano, Knight/Sustains/Player_vl2_rr1_C#0.wav
+sgossner/VCSL@7f9e4b50cf/Chordophones/Zithers/Upright Piano, Knight/Sustains/Player_vl2_rr1_C#1.wav
+sgossner/VCSL@7f9e4b50cf/Chordophones/Zithers/Upright Piano, Knight/Sustains/Player_vl2_rr1_C#2.wav
+sgossner/VCSL@7f9e4b50cf/Chordophones/Zithers/Upright Piano, Knight/Sustains/Player_vl2_rr1_C#3.wav
+sgossner/VCSL@7f9e4b50cf/Chordophones/Zithers/Upright Piano, Knight/Sustains/Player_vl2_rr1_C#4.wav
+sgossner/VCSL@7f9e4b50cf/Chordophones/Zithers/Upright Piano, Knight/Sustains/Player_vl2_rr1_C#5.wav
+sgossner/VCSL@7f9e4b50cf/Chordophones/Zithers/Upright Piano, Knight/Sustains/Player_vl2_rr1_C#6.wav
+sgossner/VCSL@7f9e4b50cf/Chordophones/Zithers/Upright Piano, Knight/Sustains/Player_vl2_rr1_C7.wav
+sgossner/VCSL@7f9e4b50cf/Chordophones/Zithers/Upright Piano, Knight/Sustains/Player_vl2_rr1_D#0.wav
+sgossner/VCSL@7f9e4b50cf/Chordophones/Zithers/Upright Piano, Knight/Sustains/Player_vl2_rr1_D#1.wav
+sgossner/VCSL@7f9e4b50cf/Chordophones/Zithers/Upright Piano, Knight/Sustains/Player_vl2_rr1_D#2.wav
+sgossner/VCSL@7f9e4b50cf/Chordophones/Zithers/Upright Piano, Knight/Sustains/Player_vl2_rr1_D#3.wav
+sgossner/VCSL@7f9e4b50cf/Chordophones/Zithers/Upright Piano, Knight/Sustains/Player_vl2_rr1_D#4.wav
+sgossner/VCSL@7f9e4b50cf/Chordophones/Zithers/Upright Piano, Knight/Sustains/Player_vl2_rr1_D#5.wav
+sgossner/VCSL@7f9e4b50cf/Chordophones/Zithers/Upright Piano, Knight/Sustains/Player_vl2_rr1_D#6.wav
+sgossner/VCSL@7f9e4b50cf/Chordophones/Zithers/Upright Piano, Knight/Sustains/Player_vl2_rr1_F0.wav
+sgossner/VCSL@7f9e4b50cf/Chordophones/Zithers/Upright Piano, Knight/Sustains/Player_vl2_rr1_F1.wav
+sgossner/VCSL@7f9e4b50cf/Chordophones/Zithers/Upright Piano, Knight/Sustains/Player_vl2_rr1_F2.wav
+sgossner/VCSL@7f9e4b50cf/Chordophones/Zithers/Upright Piano, Knight/Sustains/Player_vl2_rr1_F3.wav
+sgossner/VCSL@7f9e4b50cf/Chordophones/Zithers/Upright Piano, Knight/Sustains/Player_vl2_rr1_F4.wav
+sgossner/VCSL@7f9e4b50cf/Chordophones/Zithers/Upright Piano, Knight/Sustains/Player_vl2_rr1_F5.wav
+sgossner/VCSL@7f9e4b50cf/Chordophones/Zithers/Upright Piano, Knight/Sustains/Player_vl2_rr1_F6.wav
+sgossner/VCSL@7f9e4b50cf/Chordophones/Zithers/Upright Piano, Knight/Sustains/Player_vl2_rr1_G0.wav
+sgossner/VCSL@7f9e4b50cf/Chordophones/Zithers/Upright Piano, Knight/Sustains/Player_vl2_rr1_G1.wav
+sgossner/VCSL@7f9e4b50cf/Chordophones/Zithers/Upright Piano, Knight/Sustains/Player_vl2_rr1_G2.wav
+sgossner/VCSL@7f9e4b50cf/Chordophones/Zithers/Upright Piano, Knight/Sustains/Player_vl2_rr1_G3.wav
+sgossner/VCSL@7f9e4b50cf/Chordophones/Zithers/Upright Piano, Knight/Sustains/Player_vl2_rr1_G4.wav
+sgossner/VCSL@7f9e4b50cf/Chordophones/Zithers/Upright Piano, Knight/Sustains/Player_vl2_rr1_G5.wav
+sgossner/VCSL@7f9e4b50cf/Chordophones/Zithers/Upright Piano, Knight/Sustains/Player_vl2_rr1_G6.wav
+sgossner/VCSL@7f9e4b50cf/Idiophones/Plucked Idiophones/Kalimba, Kenya/Mbira6_Normal_MainSpirit_A4_k1_vl3_rr2.wav
+sgossner/VCSL@7f9e4b50cf/Idiophones/Plucked Idiophones/Kalimba, Kenya/Mbira6_Normal_MainSpirit_B2_k8_vl3_rr2.wav
+sgossner/VCSL@7f9e4b50cf/Idiophones/Plucked Idiophones/Kalimba, Kenya/Mbira6_Normal_MainSpirit_B3_k12_vl3_rr2.wav
+sgossner/VCSL@7f9e4b50cf/Idiophones/Plucked Idiophones/Kalimba, Kenya/Mbira6_Normal_MainSpirit_B3_k3_vl3_rr2.wav
+sgossner/VCSL@7f9e4b50cf/Idiophones/Plucked Idiophones/Kalimba, Kenya/Mbira6_Normal_MainSpirit_B4_k15_vl3_rr2.wav
+sgossner/VCSL@7f9e4b50cf/Idiophones/Plucked Idiophones/Kalimba, Kenya/Mbira6_Normal_MainSpirit_C#3_k7_vl3_rr2.wav
+sgossner/VCSL@7f9e4b50cf/Idiophones/Plucked Idiophones/Kalimba, Kenya/Mbira6_Normal_MainSpirit_C#4_k2_vl3_rr2.wav
+sgossner/VCSL@7f9e4b50cf/Idiophones/Plucked Idiophones/Kalimba, Kenya/Mbira6_Normal_MainSpirit_D#3_k6_vl3_rr2.wav
+sgossner/VCSL@7f9e4b50cf/Idiophones/Plucked Idiophones/Kalimba, Kenya/Mbira6_Normal_MainSpirit_D#3_k9_vl3_rr2.wav
+sgossner/VCSL@7f9e4b50cf/Idiophones/Plucked Idiophones/Kalimba, Kenya/Mbira6_Normal_MainSpirit_D#4_k13_vl3_rr2.wav
+sgossner/VCSL@7f9e4b50cf/Idiophones/Plucked Idiophones/Kalimba, Kenya/Mbira6_Normal_MainSpirit_F#3_k10_vl3_rr2.wav
+sgossner/VCSL@7f9e4b50cf/Idiophones/Plucked Idiophones/Kalimba, Kenya/Mbira6_Normal_MainSpirit_F#3_k5_vl3_rr2.wav
+sgossner/VCSL@7f9e4b50cf/Idiophones/Plucked Idiophones/Kalimba, Kenya/Mbira6_Normal_MainSpirit_F#4_k14_vl3_rr2.wav
+sgossner/VCSL@7f9e4b50cf/Idiophones/Plucked Idiophones/Kalimba, Kenya/Mbira6_Normal_MainSpirit_G#3_k11_vl3_rr2.wav
+sgossner/VCSL@7f9e4b50cf/Idiophones/Plucked Idiophones/Kalimba, Kenya/Mbira6_Normal_MainSpirit_G#3_k4_vl3_rr2.wav
+sgossner/VCSL@7f9e4b50cf/Idiophones/Struck Idiophones/Glockenspiel/glock_medium_C5_01.wav
+sgossner/VCSL@7f9e4b50cf/Idiophones/Struck Idiophones/Glockenspiel/glock_medium_C6_01.wav
+sgossner/VCSL@7f9e4b50cf/Idiophones/Struck Idiophones/Glockenspiel/glock_medium_C7_01.wav
+sgossner/VCSL@7f9e4b50cf/Idiophones/Struck Idiophones/Glockenspiel/glock_medium_G4_01.wav
+sgossner/VCSL@7f9e4b50cf/Idiophones/Struck Idiophones/Glockenspiel/glock_medium_G5_01.wav
+sgossner/VCSL@7f9e4b50cf/Idiophones/Struck Idiophones/Glockenspiel/glock_medium_G6_01.wav
+sgossner/VCSL@7f9e4b50cf/Idiophones/Struck Idiophones/Hi-Hat Cymbal/HiHat_HitC_v1_rr1_Mid.wav
+sgossner/VCSL@7f9e4b50cf/Idiophones/Struck Idiophones/Hi-Hat Cymbal/HiHat_HitC_v1_rr2_Mid.wav
+sgossner/VCSL@7f9e4b50cf/Idiophones/Struck Idiophones/Hi-Hat Cymbal/HiHat_HitC_v2_rr1_Mid.wav
+sgossner/VCSL@7f9e4b50cf/Idiophones/Struck Idiophones/Hi-Hat Cymbal/HiHat_HitC_v2_rr2_Mid.wav
+sgossner/VCSL@7f9e4b50cf/Idiophones/Struck Idiophones/Marimba/Marimba_hit_Outrigger_B2_med_01.wav
+sgossner/VCSL@7f9e4b50cf/Idiophones/Struck Idiophones/Marimba/Marimba_hit_Outrigger_B4_med_01.wav
+sgossner/VCSL@7f9e4b50cf/Idiophones/Struck Idiophones/Marimba/Marimba_hit_Outrigger_C2_med_01.wav
+sgossner/VCSL@7f9e4b50cf/Idiophones/Struck Idiophones/Marimba/Marimba_hit_Outrigger_C4_med_01.wav
+sgossner/VCSL@7f9e4b50cf/Idiophones/Struck Idiophones/Marimba/Marimba_hit_Outrigger_C6_med_01.wav
+sgossner/VCSL@7f9e4b50cf/Idiophones/Struck Idiophones/Marimba/Marimba_hit_Outrigger_F1_med_01.wav
+sgossner/VCSL@7f9e4b50cf/Idiophones/Struck Idiophones/Marimba/Marimba_hit_Outrigger_F3_med_01.wav
+sgossner/VCSL@7f9e4b50cf/Idiophones/Struck Idiophones/Marimba/Marimba_hit_Outrigger_F5_med_01.wav
+sgossner/VCSL@7f9e4b50cf/Idiophones/Struck Idiophones/Marimba/Marimba_hit_Outrigger_G2_med_01.wav
+sgossner/VCSL@7f9e4b50cf/Idiophones/Struck Idiophones/Marimba/Marimba_hit_Outrigger_G4_med_01.wav
+sgossner/VCSL@7f9e4b50cf/Idiophones/Struck Idiophones/Shaker, Small/Mid_ShakerHighFaster_Down_rr1.wav
+sgossner/VCSL@7f9e4b50cf/Idiophones/Struck Idiophones/Shaker, Small/Mid_ShakerHighFaster_Down_rr2.wav
+sgossner/VCSL@7f9e4b50cf/Idiophones/Struck Idiophones/Shaker, Small/Mid_ShakerHighFaster_Up_rr1.wav
+sgossner/VCSL@7f9e4b50cf/Idiophones/Struck Idiophones/Shaker, Small/Mid_ShakerHighFaster_Up_rr2.wav
+sgossner/VCSL@7f9e4b50cf/Idiophones/Struck Idiophones/Shaker, Small/Mid_ShakerLowFaster_Down_rr1.wav
+sgossner/VCSL@7f9e4b50cf/Idiophones/Struck Idiophones/Shaker, Small/Mid_ShakerLowFaster_Down_rr2.wav
+sgossner/VCSL@7f9e4b50cf/Idiophones/Struck Idiophones/Shaker, Small/Mid_ShakerLowFaster_Up_rr1.wav
+sgossner/VCSL@7f9e4b50cf/Idiophones/Struck Idiophones/Shaker, Small/Mid_ShakerLowFaster_Up_rr2.wav
+sgossner/VCSL@7f9e4b50cf/Idiophones/Struck Idiophones/Tambourine 1/Tamb1_Hit_v1_rr1_Mid.wav
+sgossner/VCSL@7f9e4b50cf/Idiophones/Struck Idiophones/Tambourine 1/Tamb1_Shake_rr1_Mid.wav
+sgossner/VCSL@7f9e4b50cf/Idiophones/Struck Idiophones/Tambourine 1/Tamb1_Shake_rr2_Mid.wav
+sgossner/VCSL@7f9e4b50cf/Idiophones/Struck Idiophones/Vibraphone/Soft Mallets/Vibes_soft_A2_v1_rr1_Main.wav
+sgossner/VCSL@7f9e4b50cf/Idiophones/Struck Idiophones/Vibraphone/Soft Mallets/Vibes_soft_A4_v1_rr1_Main.wav
+sgossner/VCSL@7f9e4b50cf/Idiophones/Struck Idiophones/Vibraphone/Soft Mallets/Vibes_soft_B3_v1_rr1_Main.wav
+sgossner/VCSL@7f9e4b50cf/Idiophones/Struck Idiophones/Vibraphone/Soft Mallets/Vibes_soft_C3_v1_rr2_Main.wav
+sgossner/VCSL@7f9e4b50cf/Idiophones/Struck Idiophones/Vibraphone/Soft Mallets/Vibes_soft_C5_v1_rr1_Main.wav
+sgossner/VCSL@7f9e4b50cf/Idiophones/Struck Idiophones/Vibraphone/Soft Mallets/Vibes_soft_D4_v1_rr1_Main.wav
+sgossner/VCSL@7f9e4b50cf/Idiophones/Struck Idiophones/Vibraphone/Soft Mallets/Vibes_soft_E3_v1_rr2_Main.wav
+sgossner/VCSL@7f9e4b50cf/Idiophones/Struck Idiophones/Vibraphone/Soft Mallets/Vibes_soft_E5_v1_rr1_Main.wav
+sgossner/VCSL@7f9e4b50cf/Idiophones/Struck Idiophones/Vibraphone/Soft Mallets/Vibes_soft_F2_v1_rr1_Main.wav
+sgossner/VCSL@7f9e4b50cf/Idiophones/Struck Idiophones/Vibraphone/Soft Mallets/Vibes_soft_F4_v1_rr1_Main.wav
+sgossner/VCSL@7f9e4b50cf/Idiophones/Struck Idiophones/Vibraphone/Soft Mallets/Vibes_soft_G3_v1_rr1_Main.wav
+sgossner/VCSL@7f9e4b50cf/Membranophones/Struck Membranophones/Bass Drum 1/BDrumNew_hit_v2_rr1_Sum.wav
+sgossner/VCSL@7f9e4b50cf/Membranophones/Struck Membranophones/Bass Drum 1/BDrumNew_hit_v2_rr2_Sum.wav
+sgossner/VCSL@7f9e4b50cf/Membranophones/Struck Membranophones/Bass Drum 1/BDrumNew_hit_v3_rr1_Sum.wav
+sgossner/VCSL@7f9e4b50cf/Membranophones/Struck Membranophones/Bass Drum 1/BDrumNew_hit_v3_rr2_Sum.wav
+sgossner/VCSL@7f9e4b50cf/Membranophones/Struck Membranophones/Frame Drum/HDrumL_HitMuted_v2_rr1_Sum.wav
+sgossner/VCSL@7f9e4b50cf/Membranophones/Struck Membranophones/Frame Drum/HDrumL_HitMuted_v2_rr2_Sum.wav
+sgossner/VCSL@7f9e4b50cf/Membranophones/Struck Membranophones/Frame Drum/HDrumL_Hit_v2_rr1_Sum.wav
+sgossner/VCSL@7f9e4b50cf/Membranophones/Struck Membranophones/Frame Drum/HDrumL_Hit_v2_rr2_Sum.wav
+sgossner/VCSL@7f9e4b50cf/Membranophones/Struck Membranophones/Frame Drum/HDrumS_HitMuted_v2_rr1_Sum.wav
+sgossner/VCSL@7f9e4b50cf/Membranophones/Struck Membranophones/Frame Drum/HDrumS_HitMuted_v2_rr2_Sum.wav
+sgossner/VCSL@7f9e4b50cf/Membranophones/Struck Membranophones/Frame Drum/HDrumS_Hit_v2_rr1_Sum.wav
+sgossner/VCSL@7f9e4b50cf/Membranophones/Struck Membranophones/Frame Drum/HDrumS_Hit_v2_rr2_Sum.wav
+sgossner/VCSL@7f9e4b50cf/Membranophones/Struck Membranophones/Legacy Snares/drum1/snare1_mp_rr1.wav
+sgossner/VCSL@7f9e4b50cf/Membranophones/Struck Membranophones/Legacy Snares/drum1/snare1_mp_rr2.wav
+sgossner/VCSL@7f9e4b50cf/Membranophones/Struck Membranophones/Legacy Snares/drum1/snare1_mp_snare.wav
+sgossner/VCSL@7f9e4b50cf/Membranophones/Struck Membranophones/Legacy Snares/drum1/snare1_mp_snare2.wav
+sgossner/VCSL@7f9e4b50cf/Membranophones/Struck Membranophones/Legacy Snares/drum1/snare1_p_rr1.wav
+sgossner/VCSL@7f9e4b50cf/Membranophones/Struck Membranophones/Legacy Snares/drum1/snare1_pp_rr1.wav
+sgossner/VCSL@7f9e4b50cf/Membranophones/Struck Membranophones/Legacy Snares/drum1/snare1_ppp_rr1.wav
+sgossner/VCSL@7f9e4b50cf/Membranophones/Struck Membranophones/Legacy Snares/drum1/snare1_ppp_rr2.wav
+sgossner/VCSL@7f9e4b50cf/Membranophones/Struck Membranophones/Legacy Snares/drum1/snare1_ppp_rr3.wav
+sgossner/VCSL@7f9e4b50cf/Membranophones/Struck Membranophones/Legacy Snares/drum1/snare1_pppp_rr1.wav
+sgossner/VCSL@7f9e4b50cf/Membranophones/Struck Membranophones/Legacy Snares/drum1/snare1_pppp_rr2.wav
+sgossner/VSCO-2-CE@52ceb82320/Strings/Cello Section/pizzT/pizzT_A2_v1_RR1.wav
+sgossner/VSCO-2-CE@52ceb82320/Strings/Cello Section/pizzT/pizzT_B1_v1_RR1.wav
+sgossner/VSCO-2-CE@52ceb82320/Strings/Cello Section/pizzT/pizzT_B3_v1_RR1.wav
+sgossner/VSCO-2-CE@52ceb82320/Strings/Cello Section/pizzT/pizzT_C1_v1_RR1.wav
+sgossner/VSCO-2-CE@52ceb82320/Strings/Cello Section/pizzT/pizzT_C3_v1_RR1.wav
+sgossner/VSCO-2-CE@52ceb82320/Strings/Cello Section/pizzT/pizzT_D2_v1_RR1.wav
+sgossner/VSCO-2-CE@52ceb82320/Strings/Cello Section/pizzT/pizzT_D4_v1_RR1.wav
+sgossner/VSCO-2-CE@52ceb82320/Strings/Cello Section/pizzT/pizzT_E1_v1_RR1.wav
+sgossner/VSCO-2-CE@52ceb82320/Strings/Cello Section/pizzT/pizzT_E3_v1_RR1.wav
+sgossner/VSCO-2-CE@52ceb82320/Strings/Cello Section/pizzT/pizzT_F2_v1_RR1.wav
+sgossner/VSCO-2-CE@52ceb82320/Strings/Cello Section/pizzT/pizzT_F4_v1_RR1.wav
+sgossner/VSCO-2-CE@52ceb82320/Strings/Cello Section/pizzT/pizzT_G1_v1_RR1.wav
+sgossner/VSCO-2-CE@52ceb82320/Strings/Cello Section/pizzT/pizzT_G3_v1_RR1.wav
+sgossner/VSCO-2-CE@52ceb82320/Strings/Cello Section/susvib/susvib_A2_v1_1.wav
+sgossner/VSCO-2-CE@52ceb82320/Strings/Cello Section/susvib/susvib_B1_v1_1.wav
+sgossner/VSCO-2-CE@52ceb82320/Strings/Cello Section/susvib/susvib_B3_v1_1.wav
+sgossner/VSCO-2-CE@52ceb82320/Strings/Cello Section/susvib/susvib_C1_v1_1.wav
+sgossner/VSCO-2-CE@52ceb82320/Strings/Cello Section/susvib/susvib_C3_v1_1.wav
+sgossner/VSCO-2-CE@52ceb82320/Strings/Cello Section/susvib/susvib_D2_v1_1.wav
+sgossner/VSCO-2-CE@52ceb82320/Strings/Cello Section/susvib/susvib_D4_v1_1.wav
+sgossner/VSCO-2-CE@52ceb82320/Strings/Cello Section/susvib/susvib_E1_v1_1.wav
+sgossner/VSCO-2-CE@52ceb82320/Strings/Cello Section/susvib/susvib_E3_v1_1.wav
+sgossner/VSCO-2-CE@52ceb82320/Strings/Cello Section/susvib/susvib_F2_v1_1.wav
+sgossner/VSCO-2-CE@52ceb82320/Strings/Cello Section/susvib/susvib_F4_v1_1.wav
+sgossner/VSCO-2-CE@52ceb82320/Strings/Cello Section/susvib/susvib_G1_v1_1.wav
+sgossner/VSCO-2-CE@52ceb82320/Strings/Cello Section/susvib/susvib_G3_v1_1.wav
+sgossner/VSCO-2-CE@52ceb82320/Strings/Solo Contrabass/Pizz/BKCtbss_Pizz_A#0_v1_rr1.wav
+sgossner/VSCO-2-CE@52ceb82320/Strings/Solo Contrabass/Pizz/BKCtbss_Pizz_A1_v1_rr1.wav
+sgossner/VSCO-2-CE@52ceb82320/Strings/Solo Contrabass/Pizz/BKCtbss_Pizz_B2_v1_rr1.wav
+sgossner/VSCO-2-CE@52ceb82320/Strings/Solo Contrabass/Pizz/BKCtbss_Pizz_C#2_v1_rr1.wav
+sgossner/VSCO-2-CE@52ceb82320/Strings/Solo Contrabass/Pizz/BKCtbss_Pizz_C1_v1_rr1.wav
+sgossner/VSCO-2-CE@52ceb82320/Strings/Solo Contrabass/Pizz/BKCtbss_Pizz_D1_v1_rr1.wav
+sgossner/VSCO-2-CE@52ceb82320/Strings/Solo Contrabass/Pizz/BKCtbss_Pizz_E0_v1_rr1.wav
+sgossner/VSCO-2-CE@52ceb82320/Strings/Solo Contrabass/Pizz/BKCtbss_Pizz_E1_v1_rr1.wav
+sgossner/VSCO-2-CE@52ceb82320/Strings/Solo Contrabass/Pizz/BKCtbss_Pizz_E2_v1_rr1.wav
+sgossner/VSCO-2-CE@52ceb82320/Strings/Solo Contrabass/Pizz/BKCtbss_Pizz_F#0_v1_rr1.wav
+sgossner/VSCO-2-CE@52ceb82320/Strings/Solo Contrabass/Pizz/BKCtbss_Pizz_F#1_v1_rr1.wav
+sgossner/VSCO-2-CE@52ceb82320/Strings/Solo Contrabass/Pizz/BKCtbss_Pizz_G#1_v1_rr1.wav
+sgossner/VSCO-2-CE@52ceb82320/Strings/Solo Contrabass/Pizz/BKCtbss_Pizz_G#2_v1_rr1.wav
+sgossner/VSCO-2-CE@52ceb82320/Strings/Solo Contrabass/Pizz/BKCtbss_Pizz_G0_v1_rr1.wav
+sgossner/VSCO-2-CE@52ceb82320/Strings/Viola Section/spic/Violas_spic_A3_v1_rr1.wav
+sgossner/VSCO-2-CE@52ceb82320/Strings/Viola Section/spic/Violas_spic_A3_v1_rr2.wav
+sgossner/VSCO-2-CE@52ceb82320/Strings/Viola Section/spic/Violas_spic_B2_v1_rr1.wav
+sgossner/VSCO-2-CE@52ceb82320/Strings/Viola Section/spic/Violas_spic_B2_v1_rr2.wav
+sgossner/VSCO-2-CE@52ceb82320/Strings/Viola Section/spic/Violas_spic_B4_v1_rr1.wav
+sgossner/VSCO-2-CE@52ceb82320/Strings/Viola Section/spic/Violas_spic_B4_v1_rr2.wav
+sgossner/VSCO-2-CE@52ceb82320/Strings/Viola Section/spic/Violas_spic_C2_v1_rr1.wav
+sgossner/VSCO-2-CE@52ceb82320/Strings/Viola Section/spic/Violas_spic_C2_v1_rr2.wav
+sgossner/VSCO-2-CE@52ceb82320/Strings/Viola Section/spic/Violas_spic_C4_v1_rr1.wav
+sgossner/VSCO-2-CE@52ceb82320/Strings/Viola Section/spic/Violas_spic_C4_v1_rr2.wav
+sgossner/VSCO-2-CE@52ceb82320/Strings/Viola Section/spic/Violas_spic_D3_v1_rr1.wav
+sgossner/VSCO-2-CE@52ceb82320/Strings/Viola Section/spic/Violas_spic_D3_v1_rr2.wav
+sgossner/VSCO-2-CE@52ceb82320/Strings/Viola Section/spic/Violas_spic_D5_v1_rr1.wav
+sgossner/VSCO-2-CE@52ceb82320/Strings/Viola Section/spic/Violas_spic_D5_v1_rr2.wav
+sgossner/VSCO-2-CE@52ceb82320/Strings/Viola Section/spic/Violas_spic_E2_v1_rr1.wav
+sgossner/VSCO-2-CE@52ceb82320/Strings/Viola Section/spic/Violas_spic_E2_v1_rr2.wav
+sgossner/VSCO-2-CE@52ceb82320/Strings/Viola Section/spic/Violas_spic_E4_v1_rr1.wav
+sgossner/VSCO-2-CE@52ceb82320/Strings/Viola Section/spic/Violas_spic_E4_v1_rr2.wav
+sgossner/VSCO-2-CE@52ceb82320/Strings/Viola Section/spic/Violas_spic_F3_v1_rr1.wav
+sgossner/VSCO-2-CE@52ceb82320/Strings/Viola Section/spic/Violas_spic_F3_v1_rr2.wav
+sgossner/VSCO-2-CE@52ceb82320/Strings/Viola Section/spic/Violas_spic_G2_v1_rr1.wav
+sgossner/VSCO-2-CE@52ceb82320/Strings/Viola Section/spic/Violas_spic_G2_v1_rr2.wav
+sgossner/VSCO-2-CE@52ceb82320/Strings/Viola Section/spic/Violas_spic_G4_v1_rr1.wav
+sgossner/VSCO-2-CE@52ceb82320/Strings/Viola Section/spic/Violas_spic_G4_v1_rr2.wav
+sgossner/VSCO-2-CE@52ceb82320/Strings/Viola Section/susvib/ViolaEns_susvib_A3_v1_1.wav
+sgossner/VSCO-2-CE@52ceb82320/Strings/Viola Section/susvib/ViolaEns_susvib_B2_v1_1.wav
+sgossner/VSCO-2-CE@52ceb82320/Strings/Viola Section/susvib/ViolaEns_susvib_B4_v1_1.wav
+sgossner/VSCO-2-CE@52ceb82320/Strings/Viola Section/susvib/ViolaEns_susvib_C2_v1_1.wav
+sgossner/VSCO-2-CE@52ceb82320/Strings/Viola Section/susvib/ViolaEns_susvib_C4_v1_1.wav
+sgossner/VSCO-2-CE@52ceb82320/Strings/Viola Section/susvib/ViolaEns_susvib_D2_v1_1.wav
+sgossner/VSCO-2-CE@52ceb82320/Strings/Viola Section/susvib/ViolaEns_susvib_D3_v1_1.wav
+sgossner/VSCO-2-CE@52ceb82320/Strings/Viola Section/susvib/ViolaEns_susvib_D5_v1_1.wav
+sgossner/VSCO-2-CE@52ceb82320/Strings/Viola Section/susvib/ViolaEns_susvib_E2_v1_1.wav
+sgossner/VSCO-2-CE@52ceb82320/Strings/Viola Section/susvib/ViolaEns_susvib_E4_v1_1.wav
+sgossner/VSCO-2-CE@52ceb82320/Strings/Viola Section/susvib/ViolaEns_susvib_F3_v1_1.wav
+sgossner/VSCO-2-CE@52ceb82320/Strings/Viola Section/susvib/ViolaEns_susvib_G2_v1_1.wav
+sgossner/VSCO-2-CE@52ceb82320/Strings/Viola Section/susvib/ViolaEns_susvib_G4_v1_1.wav
+sgossner/VSCO-2-CE@52ceb82320/Strings/Violin Section/Pizz/VlnEns_Pizz_A2_v1_rr1.wav
+sgossner/VSCO-2-CE@52ceb82320/Strings/Violin Section/Pizz/VlnEns_Pizz_A3_v1_rr1.wav
+sgossner/VSCO-2-CE@52ceb82320/Strings/Violin Section/Pizz/VlnEns_Pizz_B2_v1_rr1.wav
+sgossner/VSCO-2-CE@52ceb82320/Strings/Violin Section/Pizz/VlnEns_Pizz_B4_v1_rr1.wav
+sgossner/VSCO-2-CE@52ceb82320/Strings/Violin Section/Pizz/VlnEns_Pizz_C4_v1_rr1.wav
+sgossner/VSCO-2-CE@52ceb82320/Strings/Violin Section/Pizz/VlnEns_Pizz_D3_v1_rr1.wav
+sgossner/VSCO-2-CE@52ceb82320/Strings/Violin Section/Pizz/VlnEns_Pizz_D5_v1_rr1.wav
+sgossner/VSCO-2-CE@52ceb82320/Strings/Violin Section/Pizz/VlnEns_Pizz_E4_v1_rr1.wav
+sgossner/VSCO-2-CE@52ceb82320/Strings/Violin Section/Pizz/VlnEns_Pizz_F#3_v1_rr1.wav
+sgossner/VSCO-2-CE@52ceb82320/Strings/Violin Section/Pizz/VlnEns_Pizz_G2_v1_rr1.wav
+sgossner/VSCO-2-CE@52ceb82320/Strings/Violin Section/Pizz/VlnEns_Pizz_G4_v1_rr1.wav
+sgossner/VSCO-2-CE@52ceb82320/Strings/Violin Section/susVib/VlnEns_susVib_A2_v1.wav
+sgossner/VSCO-2-CE@52ceb82320/Strings/Violin Section/susVib/VlnEns_susVib_A3_v1.wav
+sgossner/VSCO-2-CE@52ceb82320/Strings/Violin Section/susVib/VlnEns_susVib_B2_v1.wav
+sgossner/VSCO-2-CE@52ceb82320/Strings/Violin Section/susVib/VlnEns_susVib_B4_v1.wav
+sgossner/VSCO-2-CE@52ceb82320/Strings/Violin Section/susVib/VlnEns_susVib_C4_v1.wav
+sgossner/VSCO-2-CE@52ceb82320/Strings/Violin Section/susVib/VlnEns_susVib_D3_v1.wav
+sgossner/VSCO-2-CE@52ceb82320/Strings/Violin Section/susVib/VlnEns_susVib_D5_v1.wav
+sgossner/VSCO-2-CE@52ceb82320/Strings/Violin Section/susVib/VlnEns_susVib_E4_v1.wav
+sgossner/VSCO-2-CE@52ceb82320/Strings/Violin Section/susVib/VlnEns_susVib_F#3_v1.wav
+sgossner/VSCO-2-CE@52ceb82320/Strings/Violin Section/susVib/VlnEns_susVib_G2_v1.wav
+sgossner/VSCO-2-CE@52ceb82320/Strings/Violin Section/susVib/VlnEns_susVib_G4_v1.wav
+sgossner/VSCO-2-CE@52ceb82320/Woodwinds/Flute/susvib/LDFlute_susvib_A3_v1_1.wav
+sgossner/VSCO-2-CE@52ceb82320/Woodwinds/Flute/susvib/LDFlute_susvib_A4_v1_1.wav
+sgossner/VSCO-2-CE@52ceb82320/Woodwinds/Flute/susvib/LDFlute_susvib_A5_v1_1.wav
+sgossner/VSCO-2-CE@52ceb82320/Woodwinds/Flute/susvib/LDFlute_susvib_C3_v1_1.wav
+sgossner/VSCO-2-CE@52ceb82320/Woodwinds/Flute/susvib/LDFlute_susvib_C4_v1_1.wav
+sgossner/VSCO-2-CE@52ceb82320/Woodwinds/Flute/susvib/LDFlute_susvib_C5_v1_1.wav
+sgossner/VSCO-2-CE@52ceb82320/Woodwinds/Flute/susvib/LDFlute_susvib_C6_v1_1.wav
+sgossner/VSCO-2-CE@52ceb82320/Woodwinds/Flute/susvib/LDFlute_susvib_E3_v1_1.wav
+sgossner/VSCO-2-CE@52ceb82320/Woodwinds/Flute/susvib/LDFlute_susvib_E4_v1_1.wav
+sgossner/VSCO-2-CE@52ceb82320/Woodwinds/Flute/susvib/LDFlute_susvib_E5_v1_1.wav

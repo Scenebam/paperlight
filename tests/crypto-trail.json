@@ -1,0 +1,592 @@
+{
+ "schema_version": "scene-plan-v1",
+ "source_type": "structured_data",
+ "title": "The Pool Between the Splits",
+ "topic_domain": "Tracing a fictional $18,400,000 reserve transfer through splits, a pooled service, a bridge and two exchange deposits",
+ "beats": [
+  {
+   "id": "opening",
+   "shot": "hero",
+   "assets": [
+    {
+     "id": "asset_1",
+     "subject": "Heavy iron vault door with scratched bolts and worn stone frame, seen from the front, slightly ajar",
+     "medium": "engraving",
+     "kind": "cutout",
+     "role": "hero",
+     "cue": "$18,400,000 left a reserve",
+     "poses": [
+      "The vault door has swung wider open"
+     ],
+     "poses_play": "once"
+    },
+    {
+     "id": "asset_2",
+     "subject": "Open ledger book with creased pages and a brass clasp, seen from above on a dark desk",
+     "medium": "engraving",
+     "kind": "cutout",
+     "role": "support",
+     "cue": "read further down"
+    }
+   ],
+   "narration": "In this fictional case, $18,400,000 left a reserve without authorization. But read further down the ledger and one theft becomes several trails.",
+   "mood": "tense",
+   "narrative_role": "Open on the stakes.",
+   "visual_intent": "A vault door in heavy shadow.",
+   "data_claims": [
+    "The principal was $18,400,000."
+   ]
+  },
+  {
+   "id": "flow_1",
+   "shot": "flow",
+   "assets": [
+    {
+     "id": "node_n1",
+     "subject": "Stone reserve vault building with heavy iron doors, weathered facade, seen from the front at street level",
+     "medium": "engraving",
+     "kind": "cutout",
+     "role": "hero",
+     "cue": "The $18,400,000"
+    },
+    {
+     "id": "node_n2",
+     "subject": "Courier in a worn coat holding a sealed satchel, seen from the front, standing mid-stride",
+     "medium": "engraving",
+     "kind": "cutout",
+     "role": "support",
+     "cue": "The $18,400,000",
+     "poses": [
+      "The satchel arm has swung forward"
+     ]
+    },
+    {
+     "id": "node_n3",
+     "subject": "Courier carrying a large leather case, worn straps, seen from the side, walking left",
+     "medium": "engraving",
+     "kind": "cutout",
+     "role": "support",
+     "cue": "first branch",
+     "poses": [
+      "The case arm has moved forward"
+     ]
+    },
+    {
+     "id": "node_n10",
+     "subject": "Small cluster of cloth pouches with frayed ties, seen from above on a wooden table",
+     "medium": "engraving",
+     "kind": "cutout",
+     "role": "support",
+     "cue": "another $260,000"
+    }
+   ],
+   "narration": "The $18,400,000 landed in one wallet. The first branch took $11,200,000, and another $260,000 went out in small payments.",
+   "mood": "tense",
+   "narrative_role": "Show the first split.",
+   "visual_intent": "Flow from reserve to origin wallet and splits.",
+   "data_claims": [
+    "tx-1 moved $18,400,000.",
+    "tx-2 sent $11,200,000.",
+    "$260,000 went out in small transfers."
+   ],
+   "money_flow": {
+    "currency": "USD",
+    "nodes": [
+     {
+      "id": "n1",
+      "label": "Reserve",
+      "value": 18400000,
+      "display": "$18,400,000",
+      "role": "source",
+      "asset": "node_n1",
+      "plain_explanation": "The reserve held the funds before the unauthorized transfer."
+     },
+     {
+      "id": "n2",
+      "label": "Origin wallet",
+      "value": 18400000,
+      "display": "$18,400,000",
+      "role": "intermediary",
+      "asset": "node_n2",
+      "plain_explanation": "The origin wallet received the transfer and sent it onward."
+     },
+     {
+      "id": "n3",
+      "label": "Split wallet A",
+      "value": 11200000,
+      "display": "$11,200,000",
+      "role": "destination",
+      "asset": "node_n3",
+      "plain_explanation": "The first branch carried the larger split."
+     },
+     {
+      "id": "n10",
+      "label": "Other small transfers",
+      "value": 260000,
+      "display": "$260,000",
+      "role": "destination",
+      "asset": "node_n10",
+      "plain_explanation": "Small payments left the origin wallet separately."
+     }
+    ],
+    "edges": [
+     {
+      "from": "n1",
+      "to": "n2",
+      "value": 18400000,
+      "display": "$18,400,000",
+      "carrier": "ledger slip",
+      "cue": "The $18,400,000"
+     },
+     {
+      "from": "n2",
+      "to": "n3",
+      "value": 11200000,
+      "display": "$11,200,000",
+      "carrier": "ledger slip",
+      "cue": "first branch"
+     },
+     {
+      "from": "n2",
+      "to": "n10",
+      "value": 260000,
+      "display": "$260,000",
+      "carrier": "banknotes",
+      "cue": "another $260,000"
+     }
+    ]
+   }
+  },
+  {
+   "id": "evidence_1",
+   "shot": "reveal",
+   "assets": [
+    {
+     "id": "asset_1",
+     "subject": "Wooden river channel dividing into two streams, mossy planks, seen from above, water flowing downward",
+     "medium": "engraving",
+     "kind": "cutout",
+     "role": "hero",
+     "cue": "Follow only the biggest payment"
+    },
+    {
+     "id": "asset_2",
+     "subject": "Two courier silhouettes walking separate cobbled paths, worn coats, seen from behind, moving apart",
+     "medium": "engraving",
+     "kind": "cutout",
+     "role": "support",
+     "cue": "follow each branch separately",
+     "poses": [
+      "The nearer courier's leg has stepped forward"
+     ]
+    }
+   ],
+   "narration": "Follow only the biggest payment and you miss where the rest went. An investigator has to follow each branch separately, even when they meet again.",
+   "mood": "cold",
+   "narrative_role": "Show how the split changes what can be seen.",
+   "visual_intent": "One stream dividing into two.",
+   "data_claims": [
+    "The funds were divided into two large branches."
+   ]
+  },
+  {
+   "id": "flow_2",
+   "shot": "flow",
+   "assets": [
+    {
+     "id": "node_n3",
+     "subject": "Courier carrying a large leather case, worn straps, seen from the side, walking left",
+     "medium": "engraving",
+     "kind": "cutout",
+     "role": "hero",
+     "cue": "first branch went",
+     "poses": [
+      "The case arm has moved forward"
+     ]
+    },
+    {
+     "id": "node_n2",
+     "subject": "Courier in a worn coat holding a sealed satchel, seen from the front, standing mid-stride",
+     "medium": "engraving",
+     "kind": "cutout",
+     "role": "support",
+     "cue": "second branch received",
+     "poses": [
+      "The satchel arm has swung forward"
+     ]
+    },
+    {
+     "id": "node_n4",
+     "subject": "Courier holding a smaller leather case, scuffed boots, seen from the side, walking right",
+     "medium": "engraving",
+     "kind": "cutout",
+     "role": "support",
+     "cue": "second branch received",
+     "poses": [
+      "The case arm has moved forward"
+     ]
+    },
+    {
+     "id": "node_n5",
+     "subject": "Large wooden barrel-shaped vessel with iron bands, scratched surface, seen from the front, slightly open",
+     "medium": "engraving",
+     "kind": "cutout",
+     "role": "support",
+     "cue": "first branch went"
+    }
+   ],
+   "narration": "The second branch received $6,940,000. Then the first branch went into a mixer, and the second branch followed.",
+   "mood": "tense",
+   "narrative_role": "Show both branches entering the pool.",
+   "visual_intent": "Both branches converge on the mixer.",
+   "data_claims": [
+    "tx-3 sent $6,940,000.",
+    "Both branches entered the mixer."
+   ],
+   "money_flow": {
+    "currency": "USD",
+    "nodes": [
+     {
+      "id": "n3",
+      "label": "Split wallet A",
+      "value": 11200000,
+      "display": "$11,200,000",
+      "role": "source",
+      "asset": "node_n3",
+      "plain_explanation": "The first branch carried the larger split."
+     },
+     {
+      "id": "n2",
+      "label": "Origin wallet",
+      "value": 18400000,
+      "display": "$18,400,000",
+      "role": "source",
+      "asset": "node_n2",
+      "plain_explanation": "The origin wallet received the transfer and sent it onward."
+     },
+     {
+      "id": "n4",
+      "label": "Split wallet B",
+      "value": 6940000,
+      "display": "$6,940,000",
+      "role": "intermediary",
+      "asset": "node_n4",
+      "plain_explanation": "The second branch carried the smaller split."
+     },
+     {
+      "id": "n5",
+      "label": "Mixer",
+      "value": 18140000,
+      "display": "$18,140,000",
+      "role": "destination",
+      "asset": "node_n5",
+      "plain_explanation": "The mixer pools money from different people."
+     }
+    ],
+    "edges": [
+     {
+      "from": "n2",
+      "to": "n4",
+      "value": 6940000,
+      "display": "$6,940,000",
+      "carrier": "ledger slip",
+      "cue": "second branch received"
+     },
+     {
+      "from": "n3",
+      "to": "n5",
+      "value": 11200000,
+      "display": "$11,200,000",
+      "carrier": "ledger slip",
+      "cue": "first branch went"
+     },
+     {
+      "from": "n4",
+      "to": "n5",
+      "value": 6940000,
+      "display": "$6,940,000",
+      "carrier": "ledger slip",
+      "cue": "second branch followed."
+     }
+    ]
+   }
+  },
+  {
+   "id": "evidence_2",
+   "shot": "collage",
+   "assets": [
+    {
+     "id": "asset_1",
+     "subject": "Wooden tub of mingled coins from many hands, tarnished metal, seen from above, slightly overflowing",
+     "medium": "engraving",
+     "kind": "cutout",
+     "role": "hero",
+     "cue": "pools money from different people"
+    },
+    {
+     "id": "asset_2",
+     "subject": "Investigator's magnifying glass resting over tangled string, brass rim worn, seen from above at an angle",
+     "medium": "engraving",
+     "kind": "cutout",
+     "role": "support",
+     "cue": "do not prove whose money came out"
+    }
+   ],
+   "narration": "A mixer pools money from different people. Think of loose change in a shared jar: matching amounts do not prove whose money came out.",
+   "mood": "cold",
+   "narrative_role": "Mark the break in attribution.",
+   "visual_intent": "Shared pool with unclear lines.",
+   "data_claims": [
+    "Same value observed leaving the pooled service; attribution not proven."
+   ]
+  },
+  {
+   "id": "flow_3",
+   "shot": "flow",
+   "assets": [
+    {
+     "id": "node_n5",
+     "subject": "Large wooden barrel-shaped vessel with iron bands, scratched surface, seen from the front, slightly open",
+     "medium": "engraving",
+     "kind": "cutout",
+     "role": "hero",
+     "cue": "went to a bridge"
+    },
+    {
+     "id": "node_n6",
+     "subject": "Stone arch bridge with moss-worn rails, seen from a low side angle across a river",
+     "medium": "engraving",
+     "kind": "cutout",
+     "role": "support",
+     "cue": "went to a bridge"
+    },
+    {
+     "id": "node_n7",
+     "subject": "Courier receiving a satchel with both hands, seen from the front, standing at a doorway",
+     "medium": "engraving",
+     "kind": "cutout",
+     "role": "support",
+     "cue": "into a wallet on the second network",
+     "poses": [
+      "The receiving hands have lowered the satchel"
+     ]
+    }
+   ],
+   "narration": "From the pool, $18,140,000 went to a bridge. It moved that value from one network to another, into a wallet on the second network.",
+   "mood": "calm",
+   "narrative_role": "Show crossing networks.",
+   "visual_intent": "Mixer to bridge to receiving wallet.",
+   "data_claims": [
+    "tx-9 and tx-10 each moved $18,140,000."
+   ],
+   "money_flow": {
+    "currency": "USD",
+    "nodes": [
+     {
+      "id": "n5",
+      "label": "Mixer",
+      "value": 18140000,
+      "display": "$18,140,000",
+      "role": "source",
+      "asset": "node_n5",
+      "plain_explanation": "The mixer pools money from different people."
+     },
+     {
+      "id": "n6",
+      "label": "Bridge",
+      "value": 18140000,
+      "display": "$18,140,000",
+      "role": "intermediary",
+      "asset": "node_n6",
+      "plain_explanation": "The bridge moves value from one network to another."
+     },
+     {
+      "id": "n7",
+      "label": "Receiving wallet",
+      "value": 18140000,
+      "display": "$18,140,000",
+      "role": "destination",
+      "asset": "node_n7",
+      "plain_explanation": "The receiving wallet collected the value on the second network."
+     }
+    ],
+    "edges": [
+     {
+      "from": "n5",
+      "to": "n6",
+      "value": 18140000,
+      "display": "$18,140,000",
+      "carrier": "ledger slip",
+      "cue": "went to a bridge"
+     },
+     {
+      "from": "n6",
+      "to": "n7",
+      "value": 18140000,
+      "display": "$18,140,000",
+      "carrier": "ledger slip",
+      "cue": "into a wallet on the second network"
+     }
+    ]
+   }
+  },
+  {
+   "id": "evidence_3",
+   "shot": "reveal",
+   "assets": [
+    {
+     "id": "asset_1",
+     "subject": "Two worn ledgers on opposite banks of a river, leather covers cracked, seen from a high angle",
+     "medium": "engraving",
+     "kind": "cutout",
+     "role": "hero",
+     "cue": "two ledgers"
+    },
+    {
+     "id": "asset_2",
+     "subject": "Stone footbridge with moss-covered rails, seen from the side, mist rising from the water",
+     "medium": "engraving",
+     "kind": "cutout",
+     "role": "support",
+     "cue": "the crossing"
+    }
+   ],
+   "narration": "The crossing matters because the trail continues in a different record system, so investigators must connect two ledgers instead of reading one.",
+   "mood": "cold",
+   "narrative_role": "Explain what the bridge changes.",
+   "visual_intent": "Two separate ledgers linked by a bridge.",
+   "data_claims": [
+    "The value appeared on a second network."
+   ]
+  },
+  {
+   "id": "flow_4",
+   "shot": "flow",
+   "assets": [
+    {
+     "id": "node_n7",
+     "subject": "Courier receiving a satchel with both hands, seen from the front, standing at a doorway",
+     "medium": "engraving",
+     "kind": "cutout",
+     "role": "hero",
+     "cue": "first deposit",
+     "poses": [
+      "The receiving hands have lowered the satchel"
+     ]
+    },
+    {
+     "id": "node_n8",
+     "subject": "Bank teller behind a brass-barred window, worn counter, seen from the front, accepting a bundle",
+     "medium": "engraving",
+     "kind": "cutout",
+     "role": "support",
+     "cue": "first deposit",
+     "poses": [
+      "The teller's hand has reached across the counter"
+     ]
+    },
+    {
+     "id": "node_n9",
+     "subject": "Bank teller at a scuffed wooden window, seen from the side, stamping a ledger",
+     "medium": "engraving",
+     "kind": "cutout",
+     "role": "support",
+     "cue": "second deposit",
+     "poses": [
+      "The stamping hand has moved down"
+     ]
+    }
+   ],
+   "narration": "The first deposit put $12,140,000 at one exchange. The second deposit put $6,000,000 at another.",
+   "mood": "calm",
+   "narrative_role": "Show exchange deposits.",
+   "visual_intent": "Receiving wallet to two exchange deposits.",
+   "data_claims": [
+    "tx-11 was $12,140,000.",
+    "tx-12 was $6,000,000."
+   ],
+   "money_flow": {
+    "currency": "USD",
+    "nodes": [
+     {
+      "id": "n7",
+      "label": "Receiving wallet",
+      "value": 18140000,
+      "display": "$18,140,000",
+      "role": "source",
+      "asset": "node_n7",
+      "plain_explanation": "The receiving wallet collected the value on the second network."
+     },
+     {
+      "id": "n8",
+      "label": "Exchange deposit A",
+      "value": 12140000,
+      "display": "$12,140,000",
+      "role": "destination",
+      "asset": "node_n8",
+      "plain_explanation": "The first exchange deposit received the larger share."
+     },
+     {
+      "id": "n9",
+      "label": "Exchange deposit B",
+      "value": 6000000,
+      "display": "$6,000,000",
+      "role": "destination",
+      "asset": "node_n9",
+      "plain_explanation": "The second exchange deposit received the smaller share."
+     }
+    ],
+    "edges": [
+     {
+      "from": "n7",
+      "to": "n8",
+      "value": 12140000,
+      "display": "$12,140,000",
+      "carrier": "bank slip",
+      "cue": "first deposit"
+     },
+     {
+      "from": "n7",
+      "to": "n9",
+      "value": 6000000,
+      "display": "$6,000,000",
+      "carrier": "bank slip",
+      "cue": "second deposit"
+     }
+    ]
+   }
+  },
+  {
+   "id": "ending",
+   "shot": "collage",
+   "assets": [
+    {
+     "id": "asset_1",
+     "subject": "Two brass teller windows side by side, worn wooden counters, seen from the front, lamps glowing",
+     "medium": "engraving",
+     "kind": "cutout",
+     "role": "hero",
+     "cue": "one exchange"
+    },
+    {
+     "id": "asset_2",
+     "subject": "Archive clerk pulling a ledger from a tall shelf, dusty spines, seen from the side",
+     "medium": "engraving",
+     "kind": "cutout",
+     "role": "support",
+     "cue": "account records",
+     "poses": [
+      "The clerk's hand has pulled the ledger outward"
+     ]
+    }
+   ],
+   "narration": "Ask just one exchange and you see only its part of the trail. The public ledger ends at the deposits; account records might show who controlled them.",
+   "mood": "tense",
+   "narrative_role": "End on the open question.",
+   "visual_intent": "Two teller windows side by side.",
+   "data_claims": [
+    "Two exchange deposits are recorded."
+   ]
+  }
+ ]
+}

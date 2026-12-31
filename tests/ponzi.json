@@ -1,0 +1,278 @@
+{
+ "schema_version": "scene-plan-v1",
+ "title": "The man behind the Ponzi scheme",
+ "music": "cold-vault",
+ "beats": [
+  {
+   "id": "b1",
+   "shot": "hero",
+   "mood": "tense",
+   "narration": "Boston, 1920. Charles Ponzi has an offer. Give him your money, and he promises you fifty percent more, in just forty-five days.",
+   "headline": {
+    "text": "+50%",
+    "cue": "fifty percent"
+   },
+   "assets": [
+    {
+     "id": "ponzi",
+     "kind": "cutout",
+     "medium": "engraving",
+     "cue": "Boston",
+     "person": "Charles Ponzi",
+     "subject": "Charles Ponzi",
+     "role": "hero"
+    }
+   ]
+  },
+  {
+   "id": "b2",
+   "shot": "document",
+   "mood": "warm",
+   "narration": "His secret, he says, is this: a reply coupon. A slip of paper you can swap for postage stamps, in another country.",
+   "assets": [
+    {
+     "id": "coupon",
+     "kind": "print",
+     "cue": "is this",
+     "archive": "File:IRC-Image002.jpg",
+     "subject": "international reply coupon"
+    }
+   ]
+  },
+  {
+   "id": "b3",
+   "shot": "route",
+   "mood": "calm",
+   "narration": "Buy it cheaply in Italy. Swap it in Boston, where the stamps are worth more. Keep the difference.",
+   "assets": [
+    {
+     "id": "slip",
+     "same_as": "b2/coupon",
+     "kind": "print",
+     "cue": "Buy it"
+    }
+   ],
+   "route": {
+    "carrier": "slip",
+    "stops": [
+     {
+      "place": "Italy",
+      "lat": 41.9,
+      "lon": 12.5,
+      "cue": "Italy"
+     },
+     {
+      "place": "Boston",
+      "lat": 42.36,
+      "lon": -71.06,
+      "cue": "Boston"
+     }
+    ]
+   }
+  },
+  {
+   "id": "b4",
+   "shot": "flow",
+   "mood": "cold",
+   "narration": "But that was mostly a story. New customers handed Ponzi their cash, and he used it to pay the earlier ones.",
+   "assets": [
+    {
+     "id": "new",
+     "kind": "print",
+     "cue": "New customers",
+     "archive": "File:1920 WashingtonSt Boston byLeonAbdalian 2589548639.jpg",
+     "subject": "Washington Street, Boston, 1920"
+    },
+    {
+     "id": "desk",
+     "kind": "cutout",
+     "medium": "engraving",
+     "cue": "handed Ponzi",
+     "person": "Charles Ponzi",
+     "subject": "Charles Ponzi",
+     "archive": "File:Charles Ponzi.jpg"
+    },
+    {
+     "id": "old",
+     "kind": "print",
+     "cue": "earlier ones",
+     "archive": "File:Kings Chapel at Tremont Street and School Street, July 1920, by Leon Abdalian, from the Digital Commonwealth - commonwealth 8s45qx846.jpg",
+     "subject": "Tremont Street, Boston, July 1920"
+    }
+   ],
+   "flow": {
+    "nodes": [
+     {
+      "id": "n1",
+      "asset": "new",
+      "cue": "New customers"
+     },
+     {
+      "id": "n2",
+      "asset": "desk",
+      "cue": "handed Ponzi"
+     },
+     {
+      "id": "n3",
+      "asset": "old",
+      "cue": "earlier ones"
+     }
+    ],
+    "edges": [
+     {
+      "from": "n1",
+      "to": "n2",
+      "value": 5,
+      "cue": "their cash"
+     },
+     {
+      "from": "n2",
+      "to": "n3",
+      "value": 3,
+      "cue": "pay the earlier"
+     }
+    ]
+   }
+  },
+  {
+   "id": "b5",
+   "shot": "hero",
+   "mood": "calm",
+   "narration": "Then a financial journalist, Clarence Barron, did the sum.",
+   "assets": [
+    {
+     "id": "barron",
+     "kind": "cutout",
+     "medium": "engraving",
+     "cue": "a financial",
+     "person": "Clarence W. Barron",
+     "subject": "Clarence W. Barron",
+     "role": "hero"
+    }
+   ]
+  },
+  {
+   "id": "b6",
+   "shot": "multiply",
+   "mood": "tense",
+   "narration": "To back up all that money, Ponzi would need a hundred and sixty million coupons.",
+   "headline": {
+    "text": "160,000,000",
+    "cue": "hundred and sixty",
+    "style": "torn"
+   },
+   "assets": [
+    {
+     "id": "front",
+     "same_as": "b2/coupon",
+     "kind": "print",
+     "cue": "To back"
+    },
+    {
+     "id": "back",
+     "kind": "print",
+     "cue": "coupons",
+     "archive": "File:IRC-Image001.jpg",
+     "subject": "back of a reply coupon"
+    }
+   ]
+  },
+  {
+   "id": "b7",
+   "shot": "scale",
+   "mood": "warm",
+   "narration": "In the whole world, there were about twenty-seven thousand. He needed all of these.",
+   "assets": [
+    {
+     "id": "one",
+     "same_as": "b2/coupon",
+     "kind": "print",
+     "role": "unit",
+     "cue": "twenty-seven"
+    }
+   ],
+   "scale": {
+    "items": [
+     {
+      "label": "Existed",
+      "value": 27000,
+      "display": "27,000",
+      "cue": "twenty-seven",
+      "asset_id": "one"
+     },
+     {
+      "label": "Needed",
+      "value": 160000000,
+      "display": "160 million",
+      "cue": "He needed",
+      "asset_id": "one"
+     }
+    ]
+   }
+  },
+  {
+   "id": "b8",
+   "shot": "reveal",
+   "mood": "cold",
+   "narration": "Then the Boston Post dug up his past. Ponzi had already been to prison. Twice.",
+   "assets": [
+    {
+     "id": "mug",
+     "kind": "print",
+     "cue": "his past",
+     "archive": "File:Charles Ponzi mug shot.jpg",
+     "subject": "police photograph of Charles Ponzi",
+     "role": "hero"
+    },
+    {
+     "id": "hat",
+     "same_as": "b1/ponzi",
+     "cue": "Then"
+    }
+   ]
+  },
+  {
+   "id": "b9",
+   "shot": "hero",
+   "mood": "tense",
+   "narration": "In August, it all collapsed. Around twenty million dollars of his customers' money was gone.",
+   "headline": {
+    "text": "$20 MILLION",
+    "cue": "twenty million",
+    "style": "torn"
+   },
+   "assets": [
+    {
+     "id": "face",
+     "kind": "cutout",
+     "medium": "photo",
+     "cue": "In August",
+     "person": "Charles Ponzi",
+     "subject": "Charles Ponzi",
+     "archive": "File:Chas. Ponzi LCCN2014711137.jpg",
+     "role": "hero"
+    }
+   ]
+  },
+  {
+   "id": "b10",
+   "shot": "document",
+   "mood": "calm",
+   "narration": "One bank even warned its customers: don't be Ponzied. A hundred years later, we still use his name.",
+   "assets": [
+    {
+     "id": "ad",
+     "kind": "print",
+     "cue": "warned",
+     "archive": "File:Don't Be Ponzied.jpg",
+     "subject": "bank notice"
+    },
+    {
+     "id": "ponzi",
+     "same_as": "b1/ponzi",
+     "cue": "One bank"
+    }
+   ]
+  }
+ ]
+}

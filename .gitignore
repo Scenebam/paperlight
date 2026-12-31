@@ -1,0 +1,8 @@
+__pycache__/
+.pytest_cache/
+.venv/
+out/
+pictures/
+/*.mp4
+speaker/model/
+nltk_data/

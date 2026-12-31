@@ -1,0 +1,329 @@
+{
+  "attribution": "Daniel uses Alba MacKenna, Casual via Kyutai (CC BY 4.0). All other voices use Voice-Zero CC0 excerpts. Synthetic dialogue. No endorsement implied.",
+  "license": "Mixed: individual voice entries carry CC0-1.0 or CC-BY-4.0",
+  "schema": 1,
+  "source": "Alba MacKenna via Kyutai and Voice-Zero. See individual entries for sources and modifications.",
+  "sourceRepository": "https://github.com/OwenTyme/voice-zero/tree/490cfbee850a6d409076f477c766f567000a79b6",
+  "voices": {
+    "amara": {
+      "accent": "American",
+      "license": "CC0-1.0",
+      "originalSource": "[In the Nursery of My Bookhouse, Track 52](https://librivox.org/in-the-nursery-of-my-bookhouse-by-olive-beaupre-miller/)",
+      "referenceVoice": "jeanni_hall.flac",
+      "sha256": "b506c8fb94144686a35e42fb527f5c7297e277b0b6db743dfec975e0ff3885e0",
+      "source": "https://github.com/OwenTyme/voice-zero/blob/490cfbee850a6d409076f477c766f567000a79b6/voices/jeanni_hall.flac",
+      "sourceSha256": "ed7872a650d7b9edadafbf1c2f9459c21920ad0378c505b604826d4a1259e094",
+      "speaker": "Jeanni Hall"
+    },
+    "andre": {
+      "accent": "American",
+      "license": "CC0-1.0",
+      "originalSource": "[Cossack Fairy Tales, Track 18](https://librivox.org/cossack-fairy-tales-by-robert-nisbet-bain/)",
+      "referenceVoice": "kyle_donelan.flac",
+      "sha256": "9853bc6ffac934335764ca99398985b78ca82bd443d01f4617c56cbb65a0a6de",
+      "source": "https://github.com/OwenTyme/voice-zero/blob/490cfbee850a6d409076f477c766f567000a79b6/voices/kyle_donelan.flac",
+      "sourceSha256": "56e6afee2487bc7c94d3e8df2506ce1662331e034d90c3f6ab89a4bb47e8dd38",
+      "speaker": "Kyle Donelan"
+    },
+    "aria": {
+      "accent": "English",
+      "license": "CC0-1.0",
+      "originalSource": "[The Rosary, Track 23](https://librivox.org/the-rosary-by-florence-louisa-barclay/)",
+      "referenceVoice": "christine_blachford.flac",
+      "sha256": "1aefcb47deafd5f1ed1a6b5be3c4419627d61b0de2efa883a41d7af15668a68f",
+      "source": "https://github.com/OwenTyme/voice-zero/blob/490cfbee850a6d409076f477c766f567000a79b6/voices/christine_blachford.flac",
+      "sourceSha256": "ba8c7759c183bcb32725bc1248d8c08703837930ea2b890f5233e1c38ce709ab",
+      "speaker": "Christine Blachford"
+    },
+    "arjun": {
+      "accent": "American, Pacific Northwest",
+      "license": "CC0-1.0",
+      "originalSource": "[Celebration of Dialects and Accents, Vol 2, Track 17](https://librivox.org/celebration-of-dialects-and-accents-vol-2-by-aesop/)",
+      "referenceVoice": "sean_daeley.flac",
+      "sha256": "a0b8663a326a7440d5892a6329c480c6f6608a807115f4f155fb2973336d2fd7",
+      "source": "https://github.com/OwenTyme/voice-zero/blob/490cfbee850a6d409076f477c766f567000a79b6/voices/sean_daeley.flac",
+      "sourceSha256": "b2a699e288d0f0f76d6226f5d974b1fca7346b2dd65b138caa1beef31e7e7f6b",
+      "speaker": "Sean Daeley"
+    },
+    "chloe": {
+      "accent": "American, Southern Indiana",
+      "license": "CC0-1.0",
+      "originalSource": "[Celebration of Dialects and Accents, Vol 1, Track 27](https://librivox.org/celebration-of-dialects-and-accents-vol-1/)",
+      "referenceVoice": "joy_easton.flac",
+      "sha256": "7c1837cb8db7a6f64b1c6e917f8bb48a65bc2d4af73499986739b1d19c4ddef8",
+      "source": "https://github.com/OwenTyme/voice-zero/blob/490cfbee850a6d409076f477c766f567000a79b6/voices/joy_easton.flac",
+      "sourceSha256": "8a86980cf24eee24153dc32e5b6f008eb9beb7e4412ecd999a464be8652e0351",
+      "speaker": "Joy Easton"
+    },
+    "cole": {
+      "accent": "American, New York City",
+      "license": "CC0-1.0",
+      "originalSource": "[Abraham Lincoln Walks at Midnight, Track 1](https://librivox.org/abraham-lincoln-walks-at-midnight-by-vachel-lindsay/)",
+      "referenceVoice": "alan_davis_drake2.flac",
+      "sha256": "4f762e0e6faf9eb8b0716f132dacd4fecb3e6a4a8ed9b811a1a7e824e86d64a0",
+      "source": "https://github.com/OwenTyme/voice-zero/blob/490cfbee850a6d409076f477c766f567000a79b6/voices/alan_davis_drake2.flac",
+      "sourceSha256": "002b19f8f40a0e9b84e6e51a1977b3c9cd51a92c8ef8f889b89340ec8a9c18ac",
+      "speaker": "Alan Davis Drake"
+    },
+    "daniel": {
+      "accent": "English",
+      "license": "CC-BY-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "originalSource": "Casual via Kyutai. Unmodified voice reference, used for synthetic speech.",
+      "referenceVoice": "casual.wav",
+      "sha256": "46264e83cb99115c3d210260e029117566d9c64f20266d10daa78107759ede3e",
+      "source": "https://huggingface.co/kyutai/tts-voices/blob/main/alba-mackenna/casual.wav",
+      "speaker": "Alba MacKenna"
+    },
+    "david": {
+      "accent": "American",
+      "license": "CC0-1.0",
+      "originalSource": "[How the Eye Functions](https://archive.org/details/HowtheEy1941)",
+      "referenceVoice": "douglas_harlon.flac",
+      "sha256": "f8d978d81db9aa7cad8f596d10aebe13a751323e6a851551d9f2e10b797f5d82",
+      "source": "https://github.com/OwenTyme/voice-zero/blob/490cfbee850a6d409076f477c766f567000a79b6/voices/douglas_harlon.flac",
+      "sourceSha256": "3a7d02340568dc98bf1f40f572bcbf4aa497ebbd04620bda277c7a7b9884b01a",
+      "speaker": "Douglas Harlon"
+    },
+    "elena": {
+      "accent": "American",
+      "license": "CC0-1.0",
+      "originalSource": "[Love and Friendship, Track 1](https://librivox.org/love-and-friendship-by-emily-bronte/)",
+      "referenceVoice": "amy_koenig.flac",
+      "sha256": "90e176bd616df96bfc4d29de938321baeda678fe6f777f4177050804d96f2ed1",
+      "source": "https://github.com/OwenTyme/voice-zero/blob/490cfbee850a6d409076f477c766f567000a79b6/voices/amy_koenig.flac",
+      "sourceSha256": "36f737fe8b171059cf073e77c89dc9fc95673fcc38219f32ac8373c727877ea9",
+      "speaker": "Amy Koenig"
+    },
+    "fatima": {
+      "accent": "English",
+      "license": "CC0-1.0",
+      "originalSource": "[The Arabian Nights Entertainments, Volume 01, Track 18](https://librivox.org/the-arabian-nights-entertainments-volume-01-by-anonymous/)",
+      "referenceVoice": "anne_cheng.flac",
+      "sha256": "d861dc23f57284fbfb47975340f163b623d7f29ba8b667a42939ef43c4a1cb74",
+      "source": "https://github.com/OwenTyme/voice-zero/blob/490cfbee850a6d409076f477c766f567000a79b6/voices/anne_cheng.flac",
+      "sourceSha256": "0284f83bc095b8eca7199073ec5685f6945413dbf916250fa69642ef6f936c06",
+      "speaker": "Anne Cheng"
+    },
+    "hana": {
+      "accent": "Australian, Metropolitan",
+      "license": "CC0-1.0",
+      "originalSource": "[Celebration of Dialects and Accents, Vol 1, Track 33](https://librivox.org/celebration-of-dialects-and-accents-vol-1/)",
+      "referenceVoice": "may_low.flac",
+      "sha256": "365e2a9766384ccd0f0a828199479ea7aeaf16b0d0b5c87c978ca90f728a2279",
+      "source": "https://github.com/OwenTyme/voice-zero/blob/490cfbee850a6d409076f477c766f567000a79b6/voices/may_low.flac",
+      "sourceSha256": "ed120b3813ce1d546b3d4f4a50ac2f3880510f1a936d995da1a120f9b3f9f387",
+      "speaker": "May Low"
+    },
+    "ivy": {
+      "accent": "American",
+      "license": "CC0-1.0",
+      "originalSource": "[The Call of the Wild, Track 3](https://librivox.org/call-of-the-wild-by-jack-london/)",
+      "referenceVoice": "kristen_mcquillin.flac",
+      "sha256": "667f13f32749ab2d768ffe333c017d06471336533dfb118a3eaf84c90f285600",
+      "source": "https://github.com/OwenTyme/voice-zero/blob/490cfbee850a6d409076f477c766f567000a79b6/voices/kristen_mcquillin.flac",
+      "sourceSha256": "e8aa402fd7d0ba2e69658025426e2781a57d2c197586f86c56101332819aed30",
+      "speaker": "Kristen McQuillin"
+    },
+    "jin": {
+      "accent": "American, West Central Pennsylvania",
+      "license": "CC0-1.0",
+      "originalSource": "[Celebration of Dialects and Accents, Vol 1, Track 23](https://librivox.org/celebration-of-dialects-and-accents-vol-1/)",
+      "referenceVoice": "dullstar.flac",
+      "sha256": "6a0c42ad667d3a517866655be262936fdd3fe0a8576831ed3fc8b2343ee06405",
+      "source": "https://github.com/OwenTyme/voice-zero/blob/490cfbee850a6d409076f477c766f567000a79b6/voices/dullstar.flac",
+      "sourceSha256": "d99208bacc6ea870c7c8eb35ff2f573459abd5d995b45691e994a61d7d866680",
+      "speaker": "dullstar"
+    },
+    "kenji": {
+      "accent": "American",
+      "license": "CC0-1.0",
+      "originalSource": "[Frankenstein, or the Modern Prometheus (version 3), Track 13](https://librivox.org/frankenstein-by-mary-shelley/)",
+      "referenceVoice": "caden_vaughn_clegg.flac",
+      "sha256": "33dc5cc6bbd490e332974fceb2b0fedebf9e6abe5b76433696f80632da4df96c",
+      "source": "https://github.com/OwenTyme/voice-zero/blob/490cfbee850a6d409076f477c766f567000a79b6/voices/caden_vaughn_clegg.flac",
+      "sourceSha256": "934ed5d975a89c114a716a0bb03b145b6bdab7e7182b6c523a1277e12017450d",
+      "speaker": "Caden Vaugn Clegg"
+    },
+    "kwame": {
+      "accent": "American",
+      "license": "CC0-1.0",
+      "originalSource": "[Otto of the Silver Hand, Track 9](https://librivox.org/otto-of-the-silver-hand-by-howard-pyle/)",
+      "referenceVoice": "brett_condron.flac",
+      "sha256": "cd21eb529c07d3d8bbaeecc5a65ea1e6794cea68d4d963009bc8171ae70aadb5",
+      "source": "https://github.com/OwenTyme/voice-zero/blob/490cfbee850a6d409076f477c766f567000a79b6/voices/brett_condron.flac",
+      "sourceSha256": "666264f5a82252b13d12ddbfa4384f1ed2735ebd69738fb3dbab5fdb8249ecef",
+      "speaker": "Brett Condron"
+    },
+    "luis": {
+      "accent": "American",
+      "license": "CC0-1.0",
+      "originalSource": "[Nature's Miracles Volume 3: Electricity and Magnetism, Track 6](https://librivox.org/natures-miracles-electricity-and-magnetism-vol-3-by-elisha-gray/)",
+      "referenceVoice": "rob_smith.flac",
+      "sha256": "9438ac4f1333680eb20104c544c686b35012a095d9b5c1ee65de2d6b9a12759c",
+      "source": "https://github.com/OwenTyme/voice-zero/blob/490cfbee850a6d409076f477c766f567000a79b6/voices/rob_smith.flac",
+      "sourceSha256": "eb51164a8895619e3b37d606dc83e7b75ff537c240d22b9d658ab32c460f3049",
+      "speaker": "Rob Smith"
+    },
+    "malik": {
+      "accent": "American",
+      "license": "CC0-1.0",
+      "originalSource": "[Tarzan the Untamed, Track 14](https://librivox.org/tarzan-the-untamed-by-edgar-rice-burroughs/)",
+      "referenceVoice": "dan_mason.flac",
+      "sha256": "ff0db57a352440c33ccd927601f4ec54d1b44695bf6ad950424263b2518bd883",
+      "source": "https://github.com/OwenTyme/voice-zero/blob/490cfbee850a6d409076f477c766f567000a79b6/voices/dan_mason.flac",
+      "sourceSha256": "9f91afd198fe311cb5a3409d950b709dce917447b09faf59b45bc45483e7177e",
+      "speaker": "Dan Mason"
+    },
+    "mateo": {
+      "accent": "American",
+      "license": "CC0-1.0",
+      "originalSource": "[The Adventures of Lightfoot the Deer, Track 10](https://librivox.org/the-adventures-of-lightfoot-the-deer-by-thornton-w-burgess/)",
+      "referenceVoice": "larry_wilson.flac",
+      "sha256": "774b4c31a8b936f53c69eb7307ca15aa0c1d08fe9f7b1a9e61645a240f0498c6",
+      "source": "https://github.com/OwenTyme/voice-zero/blob/490cfbee850a6d409076f477c766f567000a79b6/voices/larry_wilson.flac",
+      "sourceSha256": "ab36919a7f6a4934a409609fb00b2a3527eedfd0c492a4c72da48654c2c82075",
+      "speaker": "Larry Wilson"
+    },
+    "maya": {
+      "accent": "American, South Carolina",
+      "license": "CC0-1.0",
+      "originalSource": "[Celebration of Dialects and Accents, Vol 1, Track 14](https://librivox.org/celebration-of-dialects-and-accents-vol-1/)",
+      "referenceVoice": "laurie_anne_walden.flac",
+      "sha256": "e314b2730625bb319ca245e1e12cb9c5e5c7d24c2317e9c97e7d6e3de7502dcb",
+      "source": "https://github.com/OwenTyme/voice-zero/blob/490cfbee850a6d409076f477c766f567000a79b6/voices/laurie_anne_walden.flac",
+      "sourceSha256": "4bf5c43ec9544570ef7d2cb2e152d2c59661cf537f52e8220da2d1a7875d1515",
+      "speaker": "Laurie Anne Walden"
+    },
+    "mei": {
+      "accent": "Chinese, Singapore",
+      "license": "CC0-1.0",
+      "originalSource": "[Celebration of Dialects and Accents, Vol 1, Track 18](https://librivox.org/celebration-of-dialects-and-accents-vol-1/)",
+      "referenceVoice": "mezzogal.flac",
+      "sha256": "94577588b3d97a5eeb3ba3451cb75230f076e083489f277ef59d3d7c778d486d",
+      "source": "https://github.com/OwenTyme/voice-zero/blob/490cfbee850a6d409076f477c766f567000a79b6/voices/mezzogal.flac",
+      "sourceSha256": "ab4b362f5903cdfa63a0bbc3afc7ef8d7ed5f4258e0e4ea65af0a00f46c67e32",
+      "speaker": "Mezzogal"
+    },
+    "nia": {
+      "accent": "American",
+      "license": "CC0-1.0",
+      "originalSource": "[Anne of Green Gables (version 5), Track 16](https://librivox.org/anne-of-green-gables-version-5-by-lucy-maud-montgomery/)",
+      "referenceVoice": "a_janelle_risa.flac",
+      "sha256": "8e551713f581a7694a205db49208e8b39e7045fdd22c0f39e8e6970ccb844c0d",
+      "source": "https://github.com/OwenTyme/voice-zero/blob/490cfbee850a6d409076f477c766f567000a79b6/voices/a_janelle_risa.flac",
+      "sourceSha256": "a23123fd71b128d7baf945d730c3540afb3e07072a9f58159d87ce959055d0ae",
+      "speaker": "A. Janelle Risa"
+    },
+    "noah": {
+      "accent": "American, Kansas/Midwest",
+      "license": "CC0-1.0",
+      "originalSource": "[Celebration of Dialects and Accents, Vol 2, Track 16](https://librivox.org/celebration-of-dialects-and-accents-vol-2-by-aesop/)",
+      "referenceVoice": "ryan_bradburn.flac",
+      "sha256": "0a4b3a7d6dee961a5b85f7000e269e1ab8259533f9ca2a824124b666b58e8bb5",
+      "source": "https://github.com/OwenTyme/voice-zero/blob/490cfbee850a6d409076f477c766f567000a79b6/voices/ryan_bradburn.flac",
+      "sourceSha256": "47ccda33c1a1b6368c0ec98d0197acc889fe470f3ea0d90e71a84a3ac6cf9dd4",
+      "speaker": "Ryan Bradburn"
+    },
+    "osei": {
+      "accent": "American",
+      "license": "CC0-1.0",
+      "originalSource": "[At the Earth's Core, Track 5](https://librivox.org/at-the-earths-core-by-edgar-rice-burroughs/)",
+      "referenceVoice": "dave_chase.flac",
+      "sha256": "e436b0da63ed9db111b318974ba9fbc3d4b7979adf56b4c35693a3b43682dc99",
+      "source": "https://github.com/OwenTyme/voice-zero/blob/490cfbee850a6d409076f477c766f567000a79b6/voices/dave_chase.flac",
+      "sourceSha256": "28b0b3b4c5fa83b1dfc1724e86bc773a22d753fb864be40fd7ac04024c534e03",
+      "speaker": "Dave Chase"
+    },
+    "priya": {
+      "accent": "American",
+      "license": "CC0-1.0",
+      "originalSource": "[A Vindication of the Rights of Woman, Track 7](https://librivox.org/a-vindication-of-the-rights-of-woman-by-mary-wollstonecraft/)",
+      "referenceVoice": "j_m_smallheer.flac",
+      "sha256": "f3efd11afb8182cdc61b25b5af0a0385669ff42656385b8aef7eca579aef3edc",
+      "source": "https://github.com/OwenTyme/voice-zero/blob/490cfbee850a6d409076f477c766f567000a79b6/voices/j_m_smallheer.flac",
+      "sourceSha256": "dc0511899f69c6d24356ba56feb4e69f968d7677e67e53a8620b73cd98550e7c",
+      "speaker": "J. M. Smallheer"
+    },
+    "ruth": {
+      "accent": "American, Iowa",
+      "license": "CC0-1.0",
+      "originalSource": "[Jabberwocky, Version 19](https://librivox.org/jabberwocky-by-lewis-carroll/)",
+      "referenceVoice": "kristin_hughes-expressive.flac",
+      "sha256": "de0592503ba97cf351bc9bd6e0cfe72ef64727639ddc8b7ff158a6c6e76172da",
+      "source": "https://github.com/OwenTyme/voice-zero/blob/490cfbee850a6d409076f477c766f567000a79b6/voices/kristin_hughes-expressive.flac",
+      "sourceSha256": "eff896ae45a5614ae9e5df46c39a2617e39b9655e5b990ad63ec1d8f966daca0",
+      "speaker": "Kristin Hughes"
+    },
+    "sana": {
+      "accent": "American",
+      "license": "CC0-1.0",
+      "originalSource": "[Holiday Stories for Young People, Track 32](https://librivox.org/holiday-stories-for-young-people-by-various/)",
+      "referenceVoice": "kristin_barkhurst.flac",
+      "sha256": "91cca04fddb9c557df07dd04ba50a35309c7ed1024c5d2a42a9d98a8e2b97b80",
+      "source": "https://github.com/OwenTyme/voice-zero/blob/490cfbee850a6d409076f477c766f567000a79b6/voices/kristin_barkhurst.flac",
+      "sourceSha256": "65d35adf8f1d4d33259c4ab13192e74ae635088ea60ac968a361bbb459da1bb9",
+      "speaker": "Kristin Barkhurst"
+    },
+    "sofia": {
+      "accent": "American",
+      "license": "CC0-1.0",
+      "originalSource": "[Your Psychic Powers and How to Develop Them, Track 10](https://librivox.org/your-psychic-powers-and-how-to-develop-them-by-hereward-carrington/)",
+      "referenceVoice": "kathryn_louise.flac",
+      "sha256": "0f90e3aa39e7f8b2f9136d23fd3275ef0d897049082cd601c7291c29701db4f6",
+      "source": "https://github.com/OwenTyme/voice-zero/blob/490cfbee850a6d409076f477c766f567000a79b6/voices/kathryn_louise.flac",
+      "sourceSha256": "2f71d428fcb476997c5b4aac5d9073bfa94e6cc233a77b6eeede44ce49034aa3",
+      "speaker": "Kathryn Louise"
+    },
+    "tariq": {
+      "accent": "Australian",
+      "license": "CC0-1.0",
+      "originalSource": "[Celebration of Dialects and Accents, Vol 1, Track 15](https://librivox.org/celebration-of-dialects-and-accents-vol-1/)",
+      "referenceVoice": "graeme_dunlop.flac",
+      "sha256": "18a5af75de5f6eea9a4a98208231135ff7c85ad6168c858ebac9d6fda0f19234",
+      "source": "https://github.com/OwenTyme/voice-zero/blob/490cfbee850a6d409076f477c766f567000a79b6/voices/graeme_dunlop.flac",
+      "sourceSha256": "3993476820af17f503c45c5e976ad5722765cbaba365de56348e54ceb7858b5c",
+      "speaker": "Graeme Dunlop"
+    },
+    "tolu": {
+      "accent": "American",
+      "license": "CC0-1.0",
+      "originalSource": "[Far Away and Long Ago, Track 9](https://librivox.org/far-away-and-long-ago-by-wh-hudson/)",
+      "referenceVoice": "stepheather.flac",
+      "sha256": "0857f8d6777e47cd4a0ab0cf745b5ebf1d71521fdcc45b65fdd4d7e2d20728ad",
+      "source": "https://github.com/OwenTyme/voice-zero/blob/490cfbee850a6d409076f477c766f567000a79b6/voices/stepheather.flac",
+      "sourceSha256": "d0713272523ef46e3b8f8df7cb5afc47a20002da6ad6f59aee7ae7122d371d0a",
+      "speaker": "stepheather"
+    },
+    "tom": {
+      "accent": "English, 'honed-off' Black Country",
+      "license": "CC0-1.0",
+      "originalSource": "[Celebration of Dialects and Accents, Vol 1, Track 11](https://librivox.org/celebration-of-dialects-and-accents-vol-1/)",
+      "referenceVoice": "david_cole.flac",
+      "sha256": "46ddfa794800b0f69a92f4cf6ba30c4171d822591ea31fac0120cb434dad338c",
+      "source": "https://github.com/OwenTyme/voice-zero/blob/490cfbee850a6d409076f477c766f567000a79b6/voices/david_cole.flac",
+      "sourceSha256": "f42b7b1f36858196b266de6fc5a75a1890e984cdbcd8b07ec3f0222643a2c15e",
+      "speaker": "David Cole"
+    },
+    "vikram": {
+      "accent": "American, Southeastern Pennsylvania",
+      "license": "CC0-1.0",
+      "originalSource": "[Celebration of Dialects and Accents, Vol 2, Track 7](https://librivox.org/celebration-of-dialects-and-accents-vol-1/)",
+      "referenceVoice": "greg_giordano.flac",
+      "sha256": "f4bd4de93d3812823d388d4d3d2fc70161ce091c8442568db0127e4844fe1a0d",
+      "source": "https://github.com/OwenTyme/voice-zero/blob/490cfbee850a6d409076f477c766f567000a79b6/voices/greg_giordano.flac",
+      "sourceSha256": "2db2191911635758c299aee246f770bfd14f7ab2a8be69e6d3100684445facb1",
+      "speaker": "Greg Giordano"
+    },
+    "zoe": {
+      "accent": "American, Great Lakes",
+      "license": "CC0-1.0",
+      "originalSource": "[Celebration of Dialects and Accents, Vol 2, Track 12](https://librivox.org/celebration-of-dialects-and-accents-vol-2-by-aesop/)",
+      "referenceVoice": "maria_kasper.flac",
+      "sha256": "ebde7152bd124d72c8b616bcfdc61fa5264bccb2546d2a3213a2781d0383170d",
+      "source": "https://github.com/OwenTyme/voice-zero/blob/490cfbee850a6d409076f477c766f567000a79b6/voices/maria_kasper.flac",
+      "sourceSha256": "d60477e6c86dff0a1d2633bd1a922897a161f0549ceaa262d2306af277bbdad1",
+      "speaker": "Maria Kasper"
+    }
+  }
+}

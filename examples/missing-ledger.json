@@ -1,0 +1,32 @@
+{
+ "schema_version": "scene-plan-v1",
+ "title": "The missing ledger",
+ "music": "cold-vault",
+ "beats": [
+  {
+   "id": "night", "shot": "play", "mood": "calm", "ground": "office",
+   "narration": "Ada was the last one in the office. She walked to the desk, and she found a ledger nobody had mentioned.",
+   "play": {
+    "cast": [{"name": "Ada", "look": "woman", "seed": 4}],
+    "things": [{"look": "desk"}, {"look": "book"}],
+    "acts": [{"who": "Ada", "do": "enter", "cue": "Ada was the last"}, {"who": "Ada", "do": "walk", "to": "desk", "cue": "walked to the desk"}, {"who": "Ada", "do": "take", "to": "book", "cue": "found a ledger"}]
+   }
+  },
+  {
+   "id": "money", "shot": "trail", "mood": "tense", "ground": "case-file",
+   "narration": "It followed one payment. Ninety thousand dollars left the town bank, crossed to a company with no staff, and stopped at a house by the sea.",
+   "trail": {
+    "by": "bundle",
+    "stops": [{"label": "Town bank", "kind": "bank", "display": "$90,000", "cue": "left the town bank"}, {"label": "No staff", "kind": "company", "cue": "a company with no staff"}, {"label": "By the sea", "kind": "house", "cue": "a house by the sea"}]
+   }
+  },
+  {
+   "id": "wall", "shot": "board", "mood": "tense", "ground": "corkboard",
+   "narration": "A key, a train ticket, and a signature. By morning all three were on her wall, and they led to the treasurer.",
+   "board": {
+    "center": {"label": "The treasurer", "cue": "the treasurer"}, "link": "hub",
+    "clues": [{"label": "A key", "look": "note", "cue": "A key"}, {"label": "A train ticket", "look": "ticket", "cue": "a train ticket"}, {"label": "A signature", "look": "file", "cue": "a signature"}]
+   }
+  }
+ ]
+}

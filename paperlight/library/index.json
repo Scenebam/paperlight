@@ -1,0 +1,4380 @@
+{
+ "03054f8b66": {
+  "subject": "one unbranded black smartphone seen straight on, upright, screen glowing blue with a green and a red call button",
+  "medium": "photo",
+  "era": "today",
+  "files": [
+   "03054f8b66.jpg"
+  ],
+  "group": "0a951f21",
+  "moves": [],
+  "does": [
+   "call",
+   "ring",
+   "message"
+  ],
+  "who": [],
+  "with": [],
+  "place": "",
+  "drawn_with": "an image model, through this engine's own art.py"
+ },
+ "88fc3491a3": {
+  "subject": "a sealed brown cardboard parcel wound with packing tape, scuffed corners, high three-quarter angle",
+  "medium": "photo",
+  "era": "today",
+  "files": [
+   "88fc3491a3.jpg"
+  ],
+  "group": "a6fc3d95",
+  "moves": [],
+  "does": [
+   "send",
+   "ship",
+   "seal",
+   "smuggle",
+   "hide"
+  ],
+  "who": [],
+  "with": [
+   "parcel",
+   "box"
+  ],
+  "place": "",
+  "drawn_with": "an image model, through this engine's own art.py"
+ },
+ "9773469960": {
+  "subject": "a large present-day airport cargo warehouse with loading bays and a parked lorry, three-quarter view",
+  "medium": "engraving",
+  "era": "today",
+  "files": [
+   "9773469960.jpg"
+  ],
+  "group": "11aefcc0",
+  "moves": [],
+  "does": [
+   "store",
+   "ship",
+   "load",
+   "unload"
+  ],
+  "who": [],
+  "with": [
+   "warehouse"
+  ],
+  "place": "",
+  "drawn_with": "an image model, through this engine's own art.py"
+ },
+ "10415dceb0": {
+  "subject": "a young woman in a winter coat and knitted scarf looking down in alarm at an open laptop, waist up",
+  "medium": "engraving",
+  "era": "today",
+  "files": [
+   "10415dceb0.jpg",
+   "10415dceb0~1.jpg",
+   "10415dceb0~2.jpg"
+  ],
+  "group": "b23883fd",
+  "moves": [
+   "her head has turned slightly and her hand has risen to cover her mouth",
+   "her eyes have closed and her head has dropped a little lower"
+  ],
+  "does": [
+   "notice",
+   "see",
+   "read",
+   "track",
+   "find",
+   "worry"
+  ],
+  "who": [
+   "person",
+   "victim",
+   "customer",
+   "owner"
+  ],
+  "with": [
+   "laptop"
+  ],
+  "place": "",
+  "drawn_with": "an image model, through this engine's own art.py"
+ },
+ "d19ebaa0f8": {
+  "subject": "an open cardboard shipping box packed with rows of used smartphones standing on edge, high three-quarter angle",
+  "medium": "photo",
+  "era": "today",
+  "files": [
+   "d19ebaa0f8.jpg"
+  ],
+  "group": "13b2813a",
+  "moves": [],
+  "does": [
+   "ship",
+   "store",
+   "smuggle",
+   "hide"
+  ],
+  "who": [],
+  "with": [
+   "phones",
+   "box"
+  ],
+  "place": "",
+  "drawn_with": "an image model, through this engine's own art.py"
+ },
+ "40f69f8e42": {
+  "subject": "a present-day police detective in a long overcoat studying a smartphone in a gloved hand, waist up, facing left",
+  "medium": "engraving",
+  "era": "today",
+  "files": [
+   "40f69f8e42.jpg",
+   "40f69f8e42~1.jpg",
+   "40f69f8e42~2.jpg"
+  ],
+  "group": "f5b5fb23",
+  "moves": [
+   "his gloved hand has turned the smartphone to look at its other side",
+   "his head has tilted down closer to the smartphone"
+  ],
+  "does": [
+   "investigate",
+   "inspect",
+   "find",
+   "examine",
+   "search"
+  ],
+  "who": [
+   "detective",
+   "police",
+   "investigator"
+  ],
+  "with": [
+   "phone",
+   "smartphone"
+  ],
+  "place": "",
+  "drawn_with": "an image model, through this engine's own art.py"
+ },
+ "d691e5d228": {
+  "subject": "a hooded thief riding an electric bicycle at speed, one arm stretched out holding a smartphone, side view facing right",
+  "medium": "engraving",
+  "era": "today",
+  "files": [
+   "d691e5d228.jpg",
+   "d691e5d228~1.jpg",
+   "d691e5d228~2.jpg"
+  ],
+  "group": "d69cd7a0",
+  "moves": [
+   "the bicycle wheels and pedals have turned a quarter turn and his legs have moved with them",
+   "the bicycle wheels and pedals have turned half a turn and his legs have swapped places"
+  ],
+  "does": [
+   "steal",
+   "snatch",
+   "ride",
+   "flee",
+   "escape"
+  ],
+  "who": [
+   "thief",
+   "criminal"
+  ],
+  "with": [
+   "bicycle",
+   "phone"
+  ],
+  "place": "street",
+  "drawn_with": "an image model, through this engine's own art.py"
+ },
+ "835a74c476": {
+  "subject": "a man in a puffer jacket and beanie sitting behind a folding table covered with dozens of smartphones, seen from the front",
+  "medium": "engraving",
+  "era": "today",
+  "files": [
+   "835a74c476.jpg",
+   "835a74c476~1.jpg",
+   "835a74c476~2.jpg"
+  ],
+  "group": "6ffb9e3c",
+  "moves": [
+   "his right hand has lifted one smartphone up off the table",
+   "his right hand has moved across to the left side of the table"
+  ],
+  "does": [
+   "sell",
+   "buy",
+   "trade",
+   "collect"
+  ],
+  "who": [
+   "dealer",
+   "trader",
+   "criminal",
+   "buyer"
+  ],
+  "with": [
+   "phones",
+   "table"
+  ],
+  "place": "market",
+  "drawn_with": "an image model, through this engine's own art.py"
+ },
+ "6022135b42": {
+  "subject": "a smartphone wrapped in crinkled aluminium foil, one corner torn open to show black glass, seen from above",
+  "medium": "photo",
+  "era": "today",
+  "files": [
+   "6022135b42.jpg",
+   "6022135b42~1.jpg"
+  ],
+  "group": "93c29809",
+  "moves": [],
+  "does": [
+   "wrap",
+   "hide"
+  ],
+  "who": [],
+  "with": [
+   "phone",
+   "foil"
+  ],
+  "place": "",
+  "drawn_with": "an image model, through this engine's own art.py"
+ },
+ "2cd3487116": {
+  "subject": "a roll of kitchen aluminium foil with a crinkled sheet pulled out, seen from above at an angle",
+  "medium": "photo",
+  "era": "today",
+  "files": [
+   "2cd3487116.jpg"
+  ],
+  "group": "3cb60fcb",
+  "moves": [],
+  "does": [
+   "wrap"
+  ],
+  "who": [],
+  "with": [
+   "foil"
+  ],
+  "place": "",
+  "drawn_with": "an image model, through this engine's own art.py"
+ },
+ "a5defc378e": {
+  "subject": "an open wooden trapdoor in floorboards with a ladder leading down to a basement stacked with cartons, high angle",
+  "medium": "engraving",
+  "era": "today",
+  "files": [
+   "a5defc378e.jpg"
+  ],
+  "group": "779f8c37",
+  "moves": [],
+  "does": [
+   "hide",
+   "store"
+  ],
+  "who": [],
+  "with": [
+   "cellar",
+   "trapdoor"
+  ],
+  "place": "",
+  "drawn_with": "an image model, through this engine's own art.py"
+ },
+ "f2c4c70b0a": {
+  "subject": "a wide heaped pile of hundreds of used smartphones of different colours, many cracked, slightly high front view",
+  "medium": "photo",
+  "era": "today",
+  "files": [
+   "f2c4c70b0a.jpg"
+  ],
+  "group": "6d12a882",
+  "moves": [],
+  "does": [
+   "pile",
+   "steal",
+   "collect"
+  ],
+  "who": [],
+  "with": [
+   "phones"
+  ],
+  "place": "",
+  "drawn_with": "an image model, through this engine's own art.py"
+ },
+ "78b74d251f": {
+  "subject": "a plain white four-engine cargo jet in flight seen from the side, nose pointing right, landing gear up",
+  "medium": "photo",
+  "era": "today",
+  "files": [
+   "78b74d251f.jpg"
+  ],
+  "group": "d48ca983",
+  "moves": [],
+  "does": [
+   "fly",
+   "ship",
+   "send"
+  ],
+  "who": [],
+  "with": [
+   "plane"
+  ],
+  "place": "",
+  "drawn_with": "an image model, through this engine's own art.py"
+ },
+ "fb1904d2c6": {
+  "subject": "a present-day electronics market trader in a polo shirt inspecting the back of a smartphone under a lamp, waist up, facing left",
+  "medium": "engraving",
+  "era": "today",
+  "files": [
+   "fb1904d2c6.jpg",
+   "fb1904d2c6~1.jpg",
+   "fb1904d2c6~2.jpg"
+  ],
+  "group": "747b1fb2",
+  "moves": [
+   "he has turned the smartphone over in his fingers",
+   "his head has bent closer to the smartphone"
+  ],
+  "does": [
+   "inspect",
+   "buy",
+   "sell",
+   "examine",
+   "repair"
+  ],
+  "who": [
+   "trader",
+   "dealer",
+   "buyer",
+   "worker"
+  ],
+  "with": [
+   "phone",
+   "lamp"
+  ],
+  "place": "market",
+  "drawn_with": "an image model, through this engine's own art.py"
+ },
+ "d4a537e8b6": {
+  "subject": "three men in present-day jackets seen from behind walking away with hands cuffed behind their backs, full figures",
+  "medium": "engraving",
+  "era": "today",
+  "files": [
+   "d4a537e8b6.jpg",
+   "d4a537e8b6~1.jpg",
+   "d4a537e8b6~2.jpg"
+  ],
+  "group": "961c3e71",
+  "moves": [
+   "each man has taken half a step forward with his left leg",
+   "each man has taken half a step forward with his right leg"
+  ],
+  "does": [
+   "arrest",
+   "jail",
+   "convict",
+   "walk"
+  ],
+  "who": [
+   "criminal",
+   "prisoner",
+   "suspect"
+  ],
+  "with": [
+   "handcuffs"
+  ],
+  "place": "",
+  "many": true,
+  "drawn_with": "an image model, through this engine's own art.py"
+ },
+ "50062626a2": {
+  "subject": "a pair of worn steel police handcuffs, open, chain linked, seen from directly above",
+  "medium": "photo",
+  "era": "today",
+  "files": [
+   "50062626a2.jpg"
+  ],
+  "group": "a1d2cd67",
+  "moves": [],
+  "does": [
+   "arrest"
+  ],
+  "who": [],
+  "with": [
+   "handcuffs"
+  ],
+  "place": "",
+  "drawn_with": "an image model, through this engine's own art.py"
+ },
+ "d9a6dc075c": {
+  "subject": "the plain back of one unbranded silver smartphone with two camera lenses, upright, seen straight on from above",
+  "medium": "photo",
+  "era": "today",
+  "files": [
+   "d9a6dc075c.jpg"
+  ],
+  "group": "809d96c4",
+  "moves": [],
+  "does": [],
+  "who": [],
+  "with": [
+   "phone"
+  ],
+  "place": "",
+  "drawn_with": "an image model, through this engine's own art.py"
+ },
+ "d515e64bca": {
+  "subject": "Dark wool frock coat on a seated man bent over paper, writing with a pen in three-quarter view",
+  "medium": "engraving",
+  "era": "1800s to 1920s",
+  "files": [
+   "d515e64bca.jpg",
+   "d515e64bca~1.jpg",
+   "d515e64bca~2.jpg"
+  ],
+  "group": "7a8ef79f",
+  "moves": [
+   "the hand holding the pen has moved about two centimetres to the right along the line being written",
+   "the pen is lifted slightly off the page and tilted, about to start the next word"
+  ],
+  "does": [
+   "write",
+   "sign",
+   "read"
+  ],
+  "who": [
+   "clerk",
+   "official",
+   "man"
+  ],
+  "with": [
+   "pen",
+   "paper"
+  ],
+  "place": "office",
+  "drawn_with": "an image model, through this engine's own art.py"
+ },
+ "e4f1a25c32": {
+  "subject": "Glass water jug on a wooden table in front view, a thin film of sediment at its base",
+  "medium": "photo",
+  "era": "1800s to 1920s",
+  "files": [
+   "e4f1a25c32.jpg"
+  ],
+  "group": "da35cbdf",
+  "moves": [],
+  "does": [
+   "drink",
+   "pour"
+  ],
+  "who": [],
+  "with": [
+   "water",
+   "jug"
+  ],
+  "place": "",
+  "drawn_with": "an image model, through this engine's own art.py"
+ },
+ "3430ab7cc6": {
+  "subject": "Cast-iron street pump with worn black paint in three-quarter view, upright on a stone base",
+  "medium": "photo",
+  "era": "1800s to 1920s",
+  "files": [
+   "3430ab7cc6.jpg"
+  ],
+  "group": "841154e0",
+  "moves": [],
+  "does": [
+   "pump",
+   "drink"
+  ],
+  "who": [],
+  "with": [
+   "pump",
+   "water"
+  ],
+  "place": "",
+  "drawn_with": "an image model, through this engine's own art.py"
+ },
+ "2c7b3ad7a4": {
+  "subject": "a slim Latina woman of about forty with shoulder-length dark hair, round glasses, a grey blazer, dark trousers and white sneakers, sitting at a laptop",
+  "medium": "engraving",
+  "era": "today",
+  "files": [
+   "2c7b3ad7a4.jpg",
+   "2c7b3ad7a4~1.jpg",
+   "2c7b3ad7a4~2.jpg"
+  ],
+  "group": "9fc45610",
+  "moves": [],
+  "does": [
+   "type",
+   "work",
+   "read",
+   "trade",
+   "sit"
+  ],
+  "who": [
+   "woman",
+   "worker",
+   "employee",
+   "founder",
+   "analyst"
+  ],
+  "with": [
+   "laptop"
+  ],
+  "place": "office",
+  "drawn_with": "an image model, through this engine's own art.py"
+ },
+ "44f00ae3ad": {
+  "subject": "a closed brown cardboard file box with a lid",
+  "medium": "photo",
+  "era": "today",
+  "files": [
+   "44f00ae3ad.jpg"
+  ],
+  "group": "7a6561a6",
+  "moves": [],
+  "does": [
+   "store",
+   "file"
+  ],
+  "who": [],
+  "with": [
+   "box",
+   "files"
+  ],
+  "place": "",
+  "drawn_with": "an image model, through this engine's own art.py"
+ },
+ "78ea04add3": {
+  "subject": "a slim Latina woman of about forty with shoulder-length dark hair, round glasses, a grey blazer, dark trousers and white sneakers, sitting at a laptop, walks to the right carrying a cardboard file box in both arms, full figure from the side",
+  "medium": "engraving",
+  "era": "today",
+  "files": [
+   "78ea04add3.jpg"
+  ],
+  "group": "9fc45610",
+  "moves": [],
+  "does": [
+   "carry",
+   "leave",
+   "walk",
+   "quit",
+   "move"
+  ],
+  "who": [
+   "woman",
+   "worker",
+   "employee"
+  ],
+  "with": [
+   "box"
+  ],
+  "place": "office",
+  "drawn_with": "an image model, through this engine's own art.py"
+ },
+ "e2df62006a": {
+  "subject": "a slim Latina woman of about forty with shoulder-length dark hair, round glasses, a grey blazer, dark trousers and white sneakers, sitting at a laptop, leans over a desk holding a magnifying glass above a sheet of paper",
+  "medium": "engraving",
+  "era": "today",
+  "files": [
+   "e2df62006a.jpg"
+  ],
+  "group": "9fc45610",
+  "moves": [],
+  "does": [
+   "inspect",
+   "find",
+   "read",
+   "investigate",
+   "search",
+   "check"
+  ],
+  "who": [
+   "woman",
+   "investigator",
+   "analyst",
+   "auditor",
+   "worker"
+  ],
+  "with": [
+   "magnifying glass",
+   "paper",
+   "desk"
+  ],
+  "place": "office",
+  "drawn_with": "an image model, through this engine's own art.py"
+ },
+ "3c2c02f58b": {
+  "subject": "Heavy iron vault door with scratched bolts and worn stone frame, seen from the front, slightly ajar",
+  "medium": "engraving",
+  "era": "1800s to 1920s",
+  "files": [
+   "3c2c02f58b.jpg",
+   "3c2c02f58b~1.jpg"
+  ],
+  "group": "b9ff1ff9",
+  "moves": [
+   "The vault door has swung wider open"
+  ],
+  "does": [
+   "open",
+   "store",
+   "guard"
+  ],
+  "who": [],
+  "with": [
+   "vault",
+   "door"
+  ],
+  "place": "",
+  "drawn_with": "an image model, through this engine's own art.py"
+ },
+ "8e8198c525": {
+  "subject": "Stone reserve vault building with heavy iron doors, weathered facade, seen from the front at street level",
+  "medium": "engraving",
+  "era": "1800s to 1920s",
+  "files": [
+   "8e8198c525.jpg"
+  ],
+  "group": "3c644463",
+  "moves": [],
+  "does": [
+   "store",
+   "guard"
+  ],
+  "who": [],
+  "with": [
+   "bank",
+   "vault"
+  ],
+  "place": "",
+  "drawn_with": "an image model, through this engine's own art.py"
+ },
+ "d2f982b9eb": {
+  "subject": "Courier in a worn coat holding a sealed satchel, seen from the front, standing mid-stride",
+  "medium": "engraving",
+  "era": "1800s to 1920s",
+  "files": [
+   "d2f982b9eb.jpg",
+   "d2f982b9eb~1.jpg"
+  ],
+  "group": "27d27e7c",
+  "moves": [
+   "The satchel arm has swung forward"
+  ],
+  "does": [
+   "carry",
+   "deliver",
+   "send"
+  ],
+  "who": [
+   "courier",
+   "messenger",
+   "man"
+  ],
+  "with": [
+   "bag",
+   "satchel"
+  ],
+  "place": "",
+  "drawn_with": "an image model, through this engine's own art.py"
+ },
+ "66e488d8db": {
+  "subject": "Courier carrying a large leather case, worn straps, seen from the side, walking left",
+  "medium": "engraving",
+  "era": "1800s to 1920s",
+  "files": [
+   "66e488d8db.jpg",
+   "66e488d8db~1.jpg"
+  ],
+  "group": "e12a353a",
+  "moves": [
+   "The case arm has moved forward"
+  ],
+  "does": [
+   "carry",
+   "leave",
+   "walk",
+   "deliver",
+   "flee"
+  ],
+  "who": [
+   "courier",
+   "man"
+  ],
+  "with": [
+   "case",
+   "bag"
+  ],
+  "place": "",
+  "drawn_with": "an image model, through this engine's own art.py"
+ },
+ "37c79915da": {
+  "subject": "Small cluster of cloth pouches with frayed ties, seen from above on a wooden table",
+  "medium": "engraving",
+  "era": "1800s to 1920s",
+  "files": [
+   "37c79915da.jpg"
+  ],
+  "group": "cd14ce56",
+  "moves": [],
+  "does": [
+   "store",
+   "share"
+  ],
+  "who": [],
+  "with": [
+   "money",
+   "pouches"
+  ],
+  "place": "",
+  "drawn_with": "an image model, through this engine's own art.py"
+ },
+ "b27a4c85f2": {
+  "subject": "Wooden river channel dividing into two streams, mossy planks, seen from above, water flowing downward",
+  "medium": "engraving",
+  "era": "1800s to 1920s",
+  "files": [
+   "b27a4c85f2.jpg"
+  ],
+  "group": "da1b0dfb",
+  "moves": [],
+  "does": [
+   "split",
+   "divide",
+   "part"
+  ],
+  "who": [],
+  "with": [
+   "river"
+  ],
+  "place": "",
+  "drawn_with": "an image model, through this engine's own art.py"
+ },
+ "831ac9baed": {
+  "subject": "Two courier silhouettes walking separate cobbled paths, worn coats, seen from behind, moving apart",
+  "medium": "engraving",
+  "era": "1800s to 1920s",
+  "files": [
+   "831ac9baed.jpg",
+   "831ac9baed~1.jpg"
+  ],
+  "group": "ff37675a",
+  "moves": [
+   "The nearer courier's leg has stepped forward"
+  ],
+  "does": [
+   "part",
+   "split",
+   "leave",
+   "walk"
+  ],
+  "who": [
+   "courier",
+   "man"
+  ],
+  "with": [],
+  "place": "street",
+  "many": true,
+  "drawn_with": "an image model, through this engine's own art.py"
+ },
+ "9fda763e98": {
+  "subject": "Courier holding a smaller leather case, scuffed boots, seen from the side, walking right",
+  "medium": "engraving",
+  "era": "1800s to 1920s",
+  "files": [
+   "9fda763e98.jpg",
+   "9fda763e98~1.jpg"
+  ],
+  "group": "6c94dc4b",
+  "moves": [
+   "The case arm has moved forward"
+  ],
+  "does": [
+   "carry",
+   "leave",
+   "walk",
+   "deliver",
+   "flee"
+  ],
+  "who": [
+   "courier",
+   "man"
+  ],
+  "with": [
+   "case",
+   "bag"
+  ],
+  "place": "",
+  "drawn_with": "an image model, through this engine's own art.py"
+ },
+ "9674fadae9": {
+  "subject": "Large wooden barrel-shaped vessel with iron bands, scratched surface, seen from the front, slightly open",
+  "medium": "engraving",
+  "era": "1800s to 1920s",
+  "files": [
+   "9674fadae9.jpg"
+  ],
+  "group": "dca48dc1",
+  "moves": [],
+  "does": [
+   "store"
+  ],
+  "who": [],
+  "with": [
+   "barrel"
+  ],
+  "place": "",
+  "drawn_with": "an image model, through this engine's own art.py"
+ },
+ "003e9becb6": {
+  "subject": "Wooden tub of mingled coins from many hands, tarnished metal, seen from above, slightly overflowing",
+  "medium": "engraving",
+  "era": "1800s to 1920s",
+  "files": [
+   "003e9becb6.jpg"
+  ],
+  "group": "d7e7ec22",
+  "moves": [],
+  "does": [
+   "mix",
+   "collect",
+   "pile"
+  ],
+  "who": [],
+  "with": [
+   "coins",
+   "tub"
+  ],
+  "place": "",
+  "drawn_with": "an image model, through this engine's own art.py"
+ },
+ "e5d6debc9d": {
+  "subject": "Stone arch bridge with moss-worn rails, seen from a low side angle across a river",
+  "medium": "engraving",
+  "era": "1800s to 1920s",
+  "files": [
+   "e5d6debc9d.jpg"
+  ],
+  "group": "a25dc36b",
+  "moves": [],
+  "does": [
+   "cross",
+   "connect"
+  ],
+  "who": [],
+  "with": [
+   "bridge"
+  ],
+  "place": "",
+  "drawn_with": "an image model, through this engine's own art.py"
+ },
+ "3af7d79a31": {
+  "subject": "Stone footbridge with moss-covered rails, seen from the side, mist rising from the water",
+  "medium": "engraving",
+  "era": "1800s to 1920s",
+  "files": [
+   "3af7d79a31.jpg"
+  ],
+  "group": "09f81825",
+  "moves": [],
+  "does": [
+   "cross",
+   "connect"
+  ],
+  "who": [],
+  "with": [
+   "bridge"
+  ],
+  "place": "",
+  "drawn_with": "an image model, through this engine's own art.py"
+ },
+ "c02f0cbed4": {
+  "subject": "Bank teller behind a brass-barred window, worn counter, seen from the front, accepting a bundle",
+  "medium": "engraving",
+  "era": "1800s to 1920s",
+  "files": [
+   "c02f0cbed4.jpg",
+   "c02f0cbed4~1.jpg"
+  ],
+  "group": "ab2ce6f1",
+  "moves": [
+   "The teller's hand has reached across the counter"
+  ],
+  "does": [
+   "pay",
+   "deposit",
+   "take",
+   "receive",
+   "accept"
+  ],
+  "who": [
+   "teller",
+   "banker",
+   "clerk",
+   "worker"
+  ],
+  "with": [
+   "money",
+   "window"
+  ],
+  "place": "bank",
+  "drawn_with": "an image model, through this engine's own art.py"
+ },
+ "3eac4966e7": {
+  "subject": "Bank teller at a scuffed wooden window, seen from the side, stamping a ledger",
+  "medium": "engraving",
+  "era": "1800s to 1920s",
+  "files": [
+   "3eac4966e7.jpg",
+   "3eac4966e7~1.jpg"
+  ],
+  "group": "29b22e86",
+  "moves": [
+   "The stamping hand has moved down"
+  ],
+  "does": [
+   "stamp",
+   "approve",
+   "record"
+  ],
+  "who": [
+   "teller",
+   "banker",
+   "clerk",
+   "worker"
+  ],
+  "with": [
+   "ledger",
+   "stamp"
+  ],
+  "place": "bank",
+  "drawn_with": "an image model, through this engine's own art.py"
+ },
+ "d7e2efcc46": {
+  "subject": "Two brass teller windows side by side, worn wooden counters, seen from the front, lamps glowing",
+  "medium": "engraving",
+  "era": "1800s to 1920s",
+  "files": [
+   "d7e2efcc46.jpg"
+  ],
+  "group": "f3324d01",
+  "moves": [],
+  "does": [
+   "pay",
+   "deposit",
+   "withdraw"
+  ],
+  "who": [],
+  "with": [
+   "bank"
+  ],
+  "place": "",
+  "drawn_with": "an image model, through this engine's own art.py"
+ },
+ "7284616d3c": {
+  "subject": "Archive clerk pulling a ledger from a tall shelf, dusty spines, seen from the side",
+  "medium": "engraving",
+  "era": "1800s to 1920s",
+  "files": [
+   "7284616d3c.jpg",
+   "7284616d3c~1.jpg"
+  ],
+  "group": "d5e0766d",
+  "moves": [
+   "The clerk's hand has pulled the ledger outward"
+  ],
+  "does": [
+   "find",
+   "search",
+   "read",
+   "look"
+  ],
+  "who": [
+   "clerk",
+   "archivist",
+   "worker"
+  ],
+  "with": [
+   "ledger",
+   "shelf"
+  ],
+  "place": "archive",
+  "drawn_with": "an image model, through this engine's own art.py"
+ },
+ "arc-closed-black-handcuffs": {
+  "subject": "a pair of closed black metal handcuffs linked by a short chain, viewed from above at an angle",
+  "medium": "photo",
+  "era": "today",
+  "files": [
+   "arc-closed-black-handcuffs.jpg"
+  ],
+  "group": "arc-closed-black-handcuffs",
+  "moves": [],
+  "source": "https://commons.wikimedia.org/wiki/File:Handcuffs-Black.jpg",
+  "license": "Worldwide public-domain dedication by Evan-Amos; unconditional permission for any purpose where dedication is not possible",
+  "does": [
+   "arrest"
+  ],
+  "who": [],
+  "with": [
+   "handcuffs"
+  ],
+  "place": ""
+ },
+ "arc-mars-climate-orbiter": {
+  "subject": "NASA Mars Climate Orbiter spacecraft with gold-foil body, high-gain dish antenna, and deployed three-panel solar wing, isolated without planet or background",
+  "medium": "photo",
+  "era": "1999",
+  "files": [
+   "arc-mars-climate-orbiter.jpg"
+  ],
+  "group": "arc-mars-climate-orbiter",
+  "moves": [],
+  "source": "https://commons.wikimedia.org/wiki/File:Mars_Climate_Orbiter_2.jpg",
+  "license": "PD-USGov-NASA (NASA/JPL illustration by Corby Waste; public domain)",
+  "does": [
+   "orbit",
+   "fly"
+  ],
+  "who": [],
+  "with": [
+   "spacecraft"
+  ],
+  "place": ""
+ },
+ "arc-fanfold-line-printer-sheet": {
+  "subject": "a single blank white tractor-feed continuous-form computer paper sheet with perforated sprocket holes along both edges",
+  "medium": "photo",
+  "era": "1999",
+  "files": [
+   "arc-fanfold-line-printer-sheet.jpg"
+  ],
+  "group": "arc-fanfold-line-printer-sheet",
+  "moves": [],
+  "source": "https://commons.wikimedia.org/wiki/File:Endlospapier.jpg",
+  "license": "Worldwide public-domain dedication by Xocolatl",
+  "does": [
+   "print"
+  ],
+  "who": [],
+  "with": [
+   "paper"
+  ],
+  "place": ""
+ },
+ "dpla-leather-strap-wallet": {
+  "subject": "a tan leather wallet with a strap closure, closed, seen straight on",
+  "medium": "photo",
+  "era": "today",
+  "files": [
+   "dpla-leather-strap-wallet.jpg",
+   "dpla-leather-strap-wallet~1.jpg",
+   "dpla-leather-strap-wallet~2.jpg",
+   "dpla-leather-strap-wallet~3.jpg"
+  ],
+  "group": "dpla-leather-strap-wallet",
+  "moves": [
+   "the wallet lies open with banknotes in it",
+   "one banknote has come out of the open wallet",
+   "the wallet lies open and empty"
+  ],
+  "source": "https://commons.wikimedia.org/wiki/File:Leather_Wallet_with_a_Strap_Closure_-_DPLA_-_01e1cfae03bc0ce9106a5a7d5e4a9981_(page_1).jpg",
+  "license": "No restrictions (as stated on Wikimedia Commons)",
+  "does": [
+   "pay",
+   "owe",
+   "spend",
+   "lose"
+  ],
+  "who": [],
+  "with": [
+   "wallet"
+  ],
+  "place": "",
+  "whole": true,
+  "outcomes": {
+   "full": [
+    "the wallet lies open with banknotes in it"
+   ],
+   "spent": [
+    "the wallet lies open with banknotes in it",
+    "one banknote has come out of the open wallet",
+    "the wallet lies open and empty"
+   ],
+   "empty": [
+    "the wallet lies open and empty"
+   ]
+  }
+ },
+ "commons-new-hampshire-vault-door": {
+  "subject": "the steel vault door of the New Hampshire National Bank, shut, wheel and bolts showing, seen straight on",
+  "medium": "photo",
+  "era": "1900s",
+  "files": [
+   "commons-new-hampshire-vault-door.jpg",
+   "commons-new-hampshire-vault-door~1.jpg",
+   "commons-new-hampshire-vault-door~2.jpg",
+   "commons-new-hampshire-vault-door~3.jpg"
+  ],
+  "group": "commons-new-hampshire-vault-door",
+  "moves": [
+   "the heavy door swings halfway open",
+   "the vault stands open, its shelves stacked with cash",
+   "the vault stands open, its shelves bare"
+  ],
+  "source": "https://commons.wikimedia.org/wiki/File:New_Hampshire_National_Bank_Vault_Door.jpg",
+  "license": "Public domain (as stated on Wikimedia Commons)",
+  "does": [
+   "store",
+   "lock",
+   "guard",
+   "open",
+   "empty",
+   "drain"
+  ],
+  "who": [],
+  "with": [
+   "vault",
+   "door"
+  ],
+  "place": "",
+  "whole": true,
+  "outcomes": {
+   "full": [
+    "the heavy door swings halfway open",
+    "the vault stands open, its shelves stacked with cash"
+   ],
+   "empty": [
+    "the heavy door swings halfway open",
+    "the vault stands open, its shelves bare"
+   ],
+   "emptied": [
+    "the heavy door swings halfway open",
+    "the vault stands open, its shelves stacked with cash",
+    "the vault stands open, its shelves bare"
+   ]
+  }
+ },
+ "drawn-self-running-contract": {
+  "subject": "a printed contract whose clauses run by themselves, with a red wax seal bearing a padlock",
+  "medium": "photo",
+  "era": "today",
+  "files": [
+   "drawn-self-running-contract.jpg"
+  ],
+  "group": "drawn-self-running-contract",
+  "moves": [],
+  "source": "drawn by code for this library",
+  "license": "original work, no third-party material",
+  "does": [
+   "agree"
+  ],
+  "who": [],
+  "with": [
+   "contract"
+  ],
+  "place": ""
+ },
+ "drawn-trading-screen": {
+  "subject": "a computer monitor showing an exchange's price candles and order book, seen straight on",
+  "medium": "photo",
+  "era": "today",
+  "files": [
+   "drawn-trading-screen.jpg"
+  ],
+  "group": "drawn-trading-screen",
+  "moves": [],
+  "source": "drawn by code for this library; its figures are not real prices",
+  "license": "original work, no third-party material",
+  "does": [
+   "trade",
+   "buy",
+   "sell"
+  ],
+  "who": [],
+  "with": [
+   "screen",
+   "chart"
+  ],
+  "place": ""
+ },
+ "drawn-coin-tank": {
+  "subject": "a clear tank holding a heap of coins, seen straight on",
+  "medium": "photo",
+  "era": "today",
+  "files": [
+   "drawn-coin-tank.jpg"
+  ],
+  "group": "drawn-coin-tank",
+  "moves": [],
+  "source": "drawn by code for this library",
+  "license": "original work, no third-party material",
+  "does": [
+   "swap",
+   "store"
+  ],
+  "who": [],
+  "with": [
+   "coins",
+   "tank"
+  ],
+  "place": ""
+ },
+ "drawn-coin-drum": {
+  "subject": "a clear drum on a stand with a crank, tumbling coins together, seen straight on",
+  "medium": "photo",
+  "era": "today",
+  "files": [
+   "drawn-coin-drum.jpg"
+  ],
+  "group": "drawn-coin-drum",
+  "moves": [],
+  "source": "drawn by code for this library",
+  "license": "original work, no third-party material",
+  "does": [
+   "mix"
+  ],
+  "who": [],
+  "with": [
+   "coins",
+   "drum"
+  ],
+  "place": ""
+ },
+ "hands-counting-cash": {
+  "subject": "a pair of hands counting dollar bills off a folded stack, close up",
+  "medium": "engraving",
+  "era": "today",
+  "files": [
+   "hands-counting-cash.jpg",
+   "hands-counting-cash~1.jpg",
+   "hands-counting-cash~2.jpg"
+  ],
+  "group": "hands-counting-cash",
+  "moves": [
+   "the upper hand lifts a bill, just starting",
+   "the upper hand lifts a bill, all the way"
+  ],
+  "does": [
+   "count",
+   "pay",
+   "take"
+  ],
+  "who": [
+   "person",
+   "worker",
+   "banker",
+   "trader"
+  ],
+  "with": [
+   "cash",
+   "money",
+   "dollars"
+  ],
+  "place": "",
+  "source": "https://commons.wikimedia.org/wiki/File:USMC-051205-M-9499D-009.jpg",
+  "license": "Public domain"
+ },
+ "hand-holding-out-cash": {
+  "subject": "a hand holding out a thick roll of dollar bills, close up",
+  "medium": "engraving",
+  "era": "today",
+  "files": [
+   "hand-holding-out-cash.jpg",
+   "hand-holding-out-cash~1.jpg",
+   "hand-holding-out-cash~2.jpg"
+  ],
+  "group": "hand-holding-out-cash",
+  "moves": [
+   "the hand lifts the money, just starting",
+   "the hand lifts the money, all the way"
+  ],
+  "does": [
+   "pay",
+   "hand",
+   "give",
+   "lend",
+   "bribe",
+   "offer"
+  ],
+  "who": [
+   "person",
+   "buyer",
+   "investor",
+   "banker"
+  ],
+  "with": [
+   "cash",
+   "money",
+   "dollars"
+  ],
+  "place": "",
+  "source": "https://commons.wikimedia.org/wiki/File:American_Cash.JPG",
+  "license": "Public domain"
+ },
+ "hand-holding-phone": {
+  "subject": "a hand holding up a black smartphone, its back to us, close up",
+  "medium": "engraving",
+  "era": "today",
+  "files": [
+   "hand-holding-phone.jpg",
+   "hand-holding-phone~1.jpg",
+   "hand-holding-phone~2.jpg"
+  ],
+  "group": "hand-holding-phone",
+  "moves": [
+   "the hand tilts the phone, just starting",
+   "the hand tilts the phone, all the way"
+  ],
+  "does": [
+   "hold",
+   "show",
+   "film",
+   "photograph",
+   "message"
+  ],
+  "who": [
+   "person",
+   "customer",
+   "user"
+  ],
+  "with": [
+   "phone",
+   "smartphone"
+  ],
+  "place": "",
+  "source": "https://commons.wikimedia.org/wiki/File:Black_smartphone_in_hand_(Unsplash).jpg",
+  "license": "CC0"
+ },
+ "hands-signing-paper": {
+  "subject": "a pair of hands signing a printed page with a pen, close up from above",
+  "medium": "engraving",
+  "era": "today",
+  "files": [
+   "hands-signing-paper.jpg",
+   "hands-signing-paper~1.jpg",
+   "hands-signing-paper~2.jpg"
+  ],
+  "group": "hands-signing-paper",
+  "moves": [
+   "the pen hand moves across the line, just starting",
+   "the pen hand moves across the line, all the way"
+  ],
+  "does": [
+   "sign",
+   "write",
+   "agree",
+   "approve"
+  ],
+  "who": [
+   "person",
+   "customer",
+   "investor",
+   "official"
+  ],
+  "with": [
+   "pen",
+   "paper",
+   "contract"
+  ],
+  "place": "",
+  "source": "https://commons.wikimedia.org/wiki/File:A_woman_fills_out_a_Bear_Information_Management_form_after_having_an_encounter_w",
+  "license": "Public domain"
+ },
+ "handshake-close": {
+  "subject": "two hands clasped in a firm handshake, close up",
+  "medium": "engraving",
+  "era": "today",
+  "files": [
+   "handshake-close.jpg",
+   "handshake-close~1.jpg",
+   "handshake-close~2.jpg"
+  ],
+  "group": "handshake-close",
+  "moves": [
+   "the hands shake up and down, just starting",
+   "the hands shake up and down, all the way"
+  ],
+  "does": [
+   "shake",
+   "agree",
+   "invest",
+   "join",
+   "meet",
+   "settle"
+  ],
+  "who": [
+   "partners",
+   "investor",
+   "person"
+  ],
+  "with": [],
+  "place": "",
+  "source": "https://commons.wikimedia.org/wiki/File:Shake_hand.jpg",
+  "license": "Public domain"
+ },
+ "man-hiding-face-in-hands": {
+  "subject": "a man with his face buried in both hands, chest up, seen from the front",
+  "medium": "engraving",
+  "era": "today",
+  "files": [
+   "man-hiding-face-in-hands.jpg",
+   "man-hiding-face-in-hands~1.jpg",
+   "man-hiding-face-in-hands~2.jpg"
+  ],
+  "group": "man-hiding-face-in-hands",
+  "moves": [
+   "his head sinks into his hands, just starting",
+   "his head sinks into his hands, all the way"
+  ],
+  "does": [
+   "despair",
+   "lose",
+   "cry",
+   "regret",
+   "grieve",
+   "fail"
+  ],
+  "who": [
+   "person",
+   "investor",
+   "victim",
+   "customer"
+  ],
+  "with": [],
+  "place": "",
+  "source": "https://commons.wikimedia.org/wiki/File:Man_covering_his_face_(Unsplash).jpg",
+  "license": "CC0"
+ },
+ "hands-cuffed-behind-back": {
+  "subject": "two hands cuffed together behind a person's back, close up",
+  "medium": "engraving",
+  "era": "today",
+  "files": [
+   "hands-cuffed-behind-back.jpg",
+   "hands-cuffed-behind-back~1.jpg",
+   "hands-cuffed-behind-back~2.jpg"
+  ],
+  "group": "hands-cuffed-behind-back",
+  "moves": [
+   "the cuffed hands shift, just starting",
+   "the cuffed hands shift, all the way"
+  ],
+  "does": [
+   "arrest",
+   "jail",
+   "convict",
+   "catch",
+   "detain"
+  ],
+  "who": [
+   "suspect",
+   "prisoner",
+   "person"
+  ],
+  "with": [
+   "handcuffs"
+  ],
+  "place": "",
+  "source": "https://commons.wikimedia.org/wiki/File:OTB_Salinas012.jpg",
+  "license": "Public domain"
+ },
+ "hands-typing-laptop": {
+  "subject": "a pair of hands typing on an open laptop, seen from above",
+  "medium": "engraving",
+  "era": "today",
+  "files": [
+   "hands-typing-laptop.jpg",
+   "hands-typing-laptop~1.jpg",
+   "hands-typing-laptop~2.jpg"
+  ],
+  "group": "hands-typing-laptop",
+  "moves": [
+   "the hands move over the keys in turn, just starting",
+   "the hands move over the keys in turn, all the way"
+  ],
+  "does": [
+   "type",
+   "trade",
+   "hack",
+   "search",
+   "write",
+   "send",
+   "work"
+  ],
+  "who": [
+   "person",
+   "trader",
+   "programmer",
+   "worker"
+  ],
+  "with": [
+   "laptop",
+   "computer"
+  ],
+  "place": "",
+  "source": "https://commons.wikimedia.org/wiki/File:Man_typing_on_laptop_(Unsplash).jpg",
+  "license": "CC0"
+ },
+ "hand-held-out": {
+  "subject": "a man's open hand held out in a white shirt cuff, close up",
+  "medium": "engraving",
+  "era": "today",
+  "files": [
+   "hand-held-out.jpg",
+   "hand-held-out~1.jpg",
+   "hand-held-out~2.jpg"
+  ],
+  "group": "hand-held-out",
+  "moves": [
+   "the hand reaches forward, just starting",
+   "the hand reaches forward, all the way"
+  ],
+  "does": [
+   "offer",
+   "ask",
+   "invite",
+   "greet",
+   "beg"
+  ],
+  "who": [
+   "person",
+   "salesman",
+   "businessman"
+  ],
+  "with": [],
+  "place": "",
+  "source": "https://commons.wikimedia.org/wiki/File:Handshake-2056021.jpg",
+  "license": "CC0"
+ },
+ "magnifying-glass": {
+  "subject": "a blue magnifying glass, seen straight on",
+  "medium": "photo",
+  "era": "today",
+  "files": [
+   "magnifying-glass.jpg"
+  ],
+  "group": "magnifying-glass",
+  "moves": [],
+  "does": [
+   "search",
+   "find",
+   "inspect",
+   "investigate",
+   "check"
+  ],
+  "who": [],
+  "with": [
+   "magnifying glass"
+  ],
+  "place": "",
+  "source": "https://commons.wikimedia.org/wiki/File:Didinamasis_stiklas.jpg",
+  "license": "Public domain"
+ },
+ "gavel-striking": {
+  "subject": "a wooden judge's gavel over its round sounding block",
+  "medium": "photo",
+  "era": "today",
+  "files": [
+   "gavel-striking.jpg",
+   "gavel-striking~1.jpg",
+   "gavel-striking~2.jpg"
+  ],
+  "group": "gavel-striking",
+  "moves": [
+   "the gavel lifts off the block",
+   "the gavel swings up high, about to strike"
+  ],
+  "does": [
+   "sentence",
+   "rule",
+   "convict",
+   "judge",
+   "order",
+   "ban"
+  ],
+  "who": [],
+  "with": [
+   "gavel",
+   "block"
+  ],
+  "place": "court",
+  "source": "https://commons.wikimedia.org/wiki/File:3D_Judges_Gavel.jpg",
+  "license": "CC BY 2.0",
+  "file_title": "File:3D_Judges_Gavel.jpg",
+  "artist": "Chris Potter",
+  "license_url": "https://creativecommons.org/licenses/by/2.0",
+  "changed": "cut out of its background; the gavel is turned about its handle and the block behind it filled in"
+ },
+ "courtroom-trial-1870s": {
+  "subject": "a packed courtroom in the 1870s, the judge writing at his bench while a man argues before the jury",
+  "medium": "engraving",
+  "era": "1870s",
+  "files": [
+   "courtroom-trial-1870s.jpg"
+  ],
+  "group": "courtroom-trial-1870s",
+  "moves": [],
+  "does": [
+   "try",
+   "judge",
+   "sue",
+   "testify",
+   "accuse",
+   "argue",
+   "hear"
+  ],
+  "who": [
+   "judge",
+   "jury",
+   "lawyer",
+   "crowd",
+   "court"
+  ],
+  "with": [
+   "bench",
+   "papers"
+  ],
+  "place": "court",
+  "many": true,
+  "source": "https://commons.wikimedia.org/wiki/File:Maryland_-_Scene_in_the_Court-House_at_Annapolis_-_Trial_of_Mrs._Wharton_on_the_charge_of_murdering_General_Ketchum_by_poison_-_from_a_sketch_by_Jas._E._Taylor._LCCN2006683827.jpg",
+  "license": "Public domain"
+ },
+ "lawyers-arguing-1840s": {
+  "subject": "a robed lawyer flinging out his arm at his opponent before two judges, 1840s drawing",
+  "medium": "engraving",
+  "era": "1840s",
+  "files": [
+   "lawyers-arguing-1840s.jpg",
+   "lawyers-arguing-1840s~1.jpg",
+   "lawyers-arguing-1840s~2.jpg"
+  ],
+  "group": "lawyers-arguing-1840s",
+  "moves": [
+   "the lawyer's arm swings down",
+   "the lawyer's arm swings up"
+  ],
+  "does": [
+   "accuse",
+   "argue",
+   "sue",
+   "defend",
+   "blame",
+   "plead"
+  ],
+  "who": [
+   "lawyer",
+   "judge",
+   "court"
+  ],
+  "with": [
+   "robe",
+   "bench"
+  ],
+  "place": "court",
+  "many": true,
+  "source": "https://commons.wikimedia.org/wiki/File:Honoré_Daumier,_Un_Avocat_qui_est..._rempli_de_la_conviction..._intime...,_1845,_NGA_42573.jpg",
+  "license": "CC0"
+ },
+ "courtroom-judges-today": {
+  "subject": "three judges at their bench in a present-day courtroom, guards standing by, people watching from behind",
+  "medium": "engraving",
+  "era": "today",
+  "files": [
+   "courtroom-judges-today.jpg"
+  ],
+  "group": "courtroom-judges-today",
+  "moves": [],
+  "does": [
+   "try",
+   "judge",
+   "sentence",
+   "convict",
+   "rule",
+   "sue",
+   "hear"
+  ],
+  "who": [
+   "judge",
+   "court",
+   "guard",
+   "crowd"
+  ],
+  "with": [
+   "bench",
+   "papers"
+  ],
+  "place": "court",
+  "many": true,
+  "source": "https://commons.wikimedia.org/wiki/File:Ukrainian_courtroom_-_AI-generated_courtroom_sketch.png",
+  "license": "Public domain"
+ },
+ "bank-run-crowd-1910s": {
+  "subject": "a long line of depositors round the corner of a city bank, waiting to take their money out, 1910s",
+  "medium": "engraving",
+  "era": "1910s",
+  "files": [
+   "bank-run-crowd-1910s.jpg"
+  ],
+  "group": "bank-run-crowd-1910s",
+  "moves": [],
+  "does": [
+   "queue",
+   "wait",
+   "withdraw",
+   "rush",
+   "panic",
+   "crowd"
+  ],
+  "who": [
+   "customer",
+   "depositor",
+   "crowd",
+   "public"
+  ],
+  "with": [
+   "bank"
+  ],
+  "place": "bank",
+  "many": true,
+  "source": "https://commons.wikimedia.org/wiki/File:Enemy_Activities_-_Miscellaneous_-_Depositors_making_a_run_on_the_German_Savings_Bank,_New_York,_upon_the_outbreak_of_the_war,_August_1914_-_NARA_-_31480058_(cropped).jpg",
+  "license": "Public domain"
+ },
+ "queue-today": {
+  "subject": "travellers with suitcases and bags seen from behind, waiting in line at a row of check-in counters, present day",
+  "medium": "engraving",
+  "era": "today",
+  "files": [
+   "queue-today.jpg"
+  ],
+  "group": "queue-today",
+  "moves": [],
+  "does": [
+   "queue",
+   "wait",
+   "travel",
+   "check in"
+  ],
+  "who": [
+   "passenger",
+   "traveller",
+   "crowd"
+  ],
+  "with": [
+   "suitcase",
+   "bag",
+   "counter"
+  ],
+  "place": "airport",
+  "many": true,
+  "source": "https://commons.wikimedia.org/wiki/File:20250808_152300_Taichung_Airport_People_queueing_for_Tigerair.jpg",
+  "license": "CC0"
+ },
+ "pitch-to-room": {
+  "subject": "a man standing at the front of a room, talking with his hands beside a screen with a rising line on it, rows of people listening with their backs to us, present day",
+  "medium": "engraving",
+  "era": "today",
+  "files": [
+   "pitch-to-room.jpg"
+  ],
+  "group": "pitch-to-room",
+  "moves": [],
+  "does": [
+   "pitch",
+   "present",
+   "sell",
+   "announce",
+   "tell",
+   "promise",
+   "persuade",
+   "speak",
+   "explain"
+  ],
+  "who": [
+   "founder",
+   "salesman",
+   "speaker",
+   "boss",
+   "crowd",
+   "investor",
+   "audience"
+  ],
+  "with": [
+   "screen",
+   "chart",
+   "chairs"
+  ],
+  "place": "office",
+  "many": true,
+  "source": "https://commons.wikimedia.org/wiki/File:24_Audience_Hall_Perspective_During_Keynote.jpg",
+  "license": "CC0"
+ },
+ "hands-filling-form": {
+  "subject": "a pair of hands filling in the boxes of an application form with a pen, close up from above",
+  "medium": "engraving",
+  "era": "today",
+  "files": [
+   "hands-filling-form.jpg",
+   "hands-filling-form~1.jpg",
+   "hands-filling-form~2.jpg",
+   "hands-filling-form~3.jpg"
+  ],
+  "group": "hands-filling-form",
+  "moves": [
+   "the first boxes of the form are filled in",
+   "half of the boxes are filled in",
+   "every box of the form is filled in"
+  ],
+  "does": [
+   "open",
+   "register",
+   "apply",
+   "fill in",
+   "enroll",
+   "write"
+  ],
+  "who": [
+   "person",
+   "customer",
+   "trader",
+   "applicant",
+   "investor"
+  ],
+  "with": [
+   "pen",
+   "form",
+   "application",
+   "account"
+  ],
+  "place": "",
+  "source": "https://commons.wikimedia.org/wiki/File:A_woman_fills_out_a_Bear_Information_Management_form_after_having_an_encounter_w",
+  "license": "Public domain",
+  "whole": true
+ },
+ "hand-opening-ledger": {
+  "subject": "a hand opening the cover of an old bound account book on its columns of figures",
+  "medium": "engraving",
+  "era": "today",
+  "files": [
+   "hand-opening-ledger.jpg",
+   "hand-opening-ledger~1.jpg",
+   "hand-opening-ledger~2.jpg"
+  ],
+  "group": "hand-opening-ledger",
+  "whole": true,
+  "moves": [
+   "the hand lifts the cover halfway",
+   "the book lies open on its columns of figures, the hand holding its edge"
+  ],
+  "does": [
+   "open",
+   "audit",
+   "inspect",
+   "check",
+   "examine",
+   "record"
+  ],
+  "who": [
+   "accountant",
+   "clerk",
+   "auditor",
+   "liquidator",
+   "investigator"
+  ],
+  "with": [
+   "ledger",
+   "book",
+   "accounts"
+  ],
+  "place": "",
+  "source": "https://commons.wikimedia.org/wiki/File:Account-book_of_Thomas_Mister_Wellcome_L0050229.jpg",
+  "license": "CC BY 4.0",
+  "file_title": "File:Account-book_of_Thomas_Mister_Wellcome_L0050229.jpg",
+  "artist": "Wellcome Library, London (Wellcome Images)",
+  "license_url": "https://creativecommons.org/licenses/by/4.0",
+  "changed": "writing replaced with meaningless strokes, cover drawn, a hand from a public domain photo added, redrawn as an engraving"
+ },
+ "trader-shouting-order": {
+  "subject": "a stock exchange trader in a dark suit shouting an order, one hand cupped at his ear, the other arm raised high, waist up",
+  "medium": "engraving",
+  "era": "today",
+  "files": [
+   "trader-shouting-order.jpg",
+   "trader-shouting-order~1.jpg",
+   "trader-shouting-order~2.jpg",
+   "trader-shouting-order~3.jpg"
+  ],
+  "group": "trader-shouting-order",
+  "moves": [
+   "his raised arm swings outward, just starting",
+   "his raised arm swings further out",
+   "his raised arm waves all the way out"
+  ],
+  "does": [
+   "trade",
+   "buy",
+   "sell",
+   "shout",
+   "bid",
+   "panic",
+   "order"
+  ],
+  "who": [
+   "trader",
+   "broker",
+   "dealer",
+   "stock exchange",
+   "market"
+  ],
+  "with": [],
+  "place": "",
+  "drawn_with": "FLUX.2 klein 4B (Apache 2.0), run locally"
+ },
+ "investor-running-to-buy": {
+  "subject": "a man in an open suit running to the right with a slip of paper held up in his hand, full figure from the side",
+  "medium": "engraving",
+  "era": "today",
+  "files": [
+   "investor-running-to-buy.jpg",
+   "investor-running-to-buy~1.jpg",
+   "investor-running-to-buy~2.jpg",
+   "investor-running-to-buy~3.jpg"
+  ],
+  "group": "investor-running-to-buy",
+  "moves": [
+   "his legs stride and the paper lifts, just starting",
+   "his legs stride wider and the paper waves",
+   "his legs reach full stride and the paper is held high"
+  ],
+  "does": [
+   "rush",
+   "run",
+   "buy",
+   "invest",
+   "hurry",
+   "chase",
+   "pile in"
+  ],
+  "who": [
+   "investor",
+   "buyer",
+   "shareholder",
+   "customer",
+   "person"
+  ],
+  "with": [
+   "paper",
+   "order"
+  ],
+  "place": "",
+  "drawn_with": "FLUX.2 klein 4B (Apache 2.0), run locally"
+ },
+ "auditor-checking-accounts": {
+  "subject": "a woman in a dark blazer and glasses bent over a large open account book, checking its lines with a pen, waist up",
+  "medium": "engraving",
+  "era": "today",
+  "files": [
+   "auditor-checking-accounts.jpg",
+   "auditor-checking-accounts~1.jpg",
+   "auditor-checking-accounts~2.jpg",
+   "auditor-checking-accounts~3.jpg"
+  ],
+  "group": "auditor-checking-accounts",
+  "moves": [
+   "the pen moves down the page and her head bends lower",
+   "the pen moves up the page",
+   "the pen moves back down and her head is lowest"
+  ],
+  "does": [
+   "audit",
+   "check",
+   "examine",
+   "review",
+   "read",
+   "investigate",
+   "find",
+   "confirm"
+  ],
+  "who": [
+   "auditor",
+   "accountant",
+   "investigator",
+   "examiner",
+   "inspector"
+  ],
+  "with": [
+   "account book",
+   "ledger",
+   "pen",
+   "accounts"
+  ],
+  "place": "office",
+  "drawn_with": "FLUX.2 klein 4B (Apache 2.0), run locally"
+ },
+ "official-halting": {
+  "subject": "a stern official in a dark suit holding up his open palm to stop something, a folder of papers under his other arm, waist up from the front",
+  "medium": "engraving",
+  "era": "today",
+  "files": [
+   "official-halting.jpg",
+   "official-halting~1.jpg",
+   "official-halting~2.jpg",
+   "official-halting~3.jpg"
+  ],
+  "group": "official-halting",
+  "moves": [
+   "his open palm starts to push forward",
+   "his open palm pushes further forward",
+   "his open palm is thrust right out"
+  ],
+  "does": [
+   "block",
+   "stop",
+   "halt",
+   "refuse",
+   "ban",
+   "reject",
+   "freeze",
+   "suspend"
+  ],
+  "who": [
+   "regulator",
+   "official",
+   "government",
+   "authority",
+   "commission"
+  ],
+  "with": [
+   "folder",
+   "papers"
+  ],
+  "place": "",
+  "whole": true,
+  "drawn_with": "FLUX.2 klein 4B (Apache 2.0), run locally"
+ },
+ "geologist-examining-core": {
+  "subject": "a geologist in a wide hat and field shirt crouching and looking down at a rock core held in both hands, full figure from the front",
+  "medium": "engraving",
+  "era": "today",
+  "files": [
+   "geologist-examining-core.jpg",
+   "geologist-examining-core~1.jpg",
+   "geologist-examining-core~2.jpg",
+   "geologist-examining-core~3.jpg"
+  ],
+  "group": "geologist-examining-core",
+  "moves": [
+   "he starts to lift the rock core and bends his head to it",
+   "he lifts the rock core higher and turns it",
+   "he holds the rock core up close and his head is lowest"
+  ],
+  "does": [
+   "examine",
+   "study",
+   "inspect",
+   "find",
+   "discover",
+   "test",
+   "sample",
+   "explore"
+  ],
+  "who": [
+   "geologist",
+   "prospector",
+   "miner",
+   "explorer",
+   "surveyor"
+  ],
+  "with": [
+   "rock core",
+   "drill core",
+   "rock",
+   "sample",
+   "ore"
+  ],
+  "place": "",
+  "drawn_with": "FLUX.2 klein 4B (Apache 2.0), run locally"
+ },
+ "bookkeeper-moving-costs": {
+  "subject": "a bookkeeper in shirt sleeves behind two open account books, looking away as a slip of figures goes from one book to the other, waist up from the front",
+  "medium": "engraving",
+  "era": "today",
+  "files": [
+   "bookkeeper-moving-costs.jpg",
+   "bookkeeper-moving-costs~1.jpg",
+   "bookkeeper-moving-costs~2.jpg",
+   "bookkeeper-moving-costs~3.jpg"
+  ],
+  "group": "bookkeeper-moving-costs",
+  "moves": [
+   "the slip of figures starts to slide off the left book",
+   "the slip of figures crosses to the right book",
+   "the slip of figures lies on the right book"
+  ],
+  "does": [
+   "move",
+   "shift",
+   "hide",
+   "transfer",
+   "disguise",
+   "record",
+   "falsify",
+   "book"
+  ],
+  "who": [
+   "bookkeeper",
+   "accountant",
+   "clerk",
+   "finance chief"
+  ],
+  "with": [
+   "account book",
+   "ledger",
+   "costs",
+   "figures",
+   "slip"
+  ],
+  "place": "office",
+  "whole": true,
+  "drawn_with": "FLUX.2 klein 4B (Apache 2.0), run locally"
+ },
+ "trader-on-phone": {
+  "subject": "a trader in shirt sleeves and tie speaking into a black desk telephone held to his ear, pointing with his other hand, waist up",
+  "medium": "engraving",
+  "era": "today",
+  "files": [
+   "trader-on-phone.jpg",
+   "trader-on-phone~1.jpg",
+   "trader-on-phone~2.jpg",
+   "trader-on-phone~3.jpg"
+  ],
+  "group": "trader-on-phone",
+  "moves": [
+   "he jabs his pointing finger and his head dips",
+   "he jabs his finger lower and leans into the call",
+   "he jabs his finger up again and his head is lowest"
+  ],
+  "does": [
+   "call",
+   "phone",
+   "telephone",
+   "speak",
+   "tell",
+   "order",
+   "instruct",
+   "buy",
+   "sell",
+   "trade",
+   "warn"
+  ],
+  "who": [
+   "trader",
+   "broker",
+   "dealer",
+   "salesman",
+   "manager",
+   "caller"
+  ],
+  "with": [
+   "phone",
+   "telephone"
+  ],
+  "place": "",
+  "drawn_with": "FLUX.2 klein 4B (Apache 2.0), run locally"
+ },
+ "geologists-map": {
+  "subject": "two present-day geologists in field shirts leaning over an unrolled survey map and pointing down at it, waist up, three-quarter view",
+  "medium": "engraving",
+  "era": "today",
+  "files": [
+   "geologists-map.jpg",
+   "geologists-map~1.jpg",
+   "geologists-map~2.jpg",
+   "geologists-map~3.jpg"
+  ],
+  "group": "geologists-map",
+  "moves": [
+   "the two pointing fingers slide towards each other across the map and one head dips",
+   "the fingers move closer over one spot and the heads lean in",
+   "the fingers trace on across the map and both heads lift a little"
+  ],
+  "does": [
+   "study",
+   "point",
+   "examine",
+   "survey",
+   "map",
+   "plan",
+   "explore",
+   "discuss"
+  ],
+  "who": [
+   "geologist",
+   "surveyor",
+   "prospector",
+   "explorer",
+   "engineer"
+  ],
+  "with": [
+   "map"
+  ],
+  "place": "",
+  "count": 2,
+  "drawn_with": "FLUX.2 klein 4B (Apache 2.0), run locally"
+ },
+ "drill-crew": {
+  "subject": "two present-day drill crew workers in hard hats and overalls gripping a large pipe wrench on a tall upright drilling pipe, one on each side, full figures, side view",
+  "medium": "engraving",
+  "era": "today",
+  "files": [
+   "drill-crew.jpg",
+   "drill-crew~1.jpg",
+   "drill-crew~2.jpg",
+   "drill-crew~3.jpg"
+  ],
+  "group": "drill-crew",
+  "moves": [
+   "the long wrench handle starts to swing down as both men lean",
+   "the wrench handle swings further down and both men strain",
+   "the wrench handle comes back up past where it began"
+  ],
+  "does": [
+   "drill",
+   "turn",
+   "wrench",
+   "pull",
+   "strain",
+   "bore",
+   "tighten"
+  ],
+  "who": [
+   "driller",
+   "roughneck",
+   "drill crew",
+   "rig worker",
+   "worker"
+  ],
+  "with": [
+   "wrench",
+   "pipe",
+   "hard hat"
+  ],
+  "place": "",
+  "count": 2,
+  "drawn_with": "FLUX.2 klein 4B (Apache 2.0), run locally"
+ },
+ "executives-handshake": {
+  "subject": "two present-day company executives in suits, an older woman facing right and a man facing left, shaking hands, waist up, side view",
+  "medium": "engraving",
+  "era": "today",
+  "files": [
+   "executives-handshake.jpg",
+   "executives-handshake~1.jpg",
+   "executives-handshake~2.jpg",
+   "executives-handshake~3.jpg"
+  ],
+  "group": "executives-handshake",
+  "moves": [
+   "their clasped hands pump up",
+   "their clasped hands pump down",
+   "their clasped hands pump up again and both heads nod"
+  ],
+  "does": [
+   "shake",
+   "greet",
+   "meet",
+   "agree",
+   "deal",
+   "partner",
+   "congratulate"
+  ],
+  "who": [
+   "executive",
+   "partner",
+   "director",
+   "founder",
+   "chief"
+  ],
+  "with": [],
+  "place": "",
+  "count": 2,
+  "drawn_with": "FLUX.2 klein 4B (Apache 2.0), run locally"
+ },
+ "investor-empty-pockets": {
+  "subject": "a present-day investor in a rumpled suit pulling both empty trouser pockets inside out, mouth open in shock, full figure from the front",
+  "medium": "engraving",
+  "era": "today",
+  "files": [
+   "investor-empty-pockets.jpg",
+   "investor-empty-pockets~1.jpg",
+   "investor-empty-pockets~2.jpg",
+   "investor-empty-pockets~3.jpg"
+  ],
+  "group": "investor-empty-pockets",
+  "moves": [
+   "he tugs the empty pockets outward and tips his head",
+   "he pulls the pockets out as far as they go and tips his head the other way",
+   "he lets the pockets fall back a little and shakes his head"
+  ],
+  "does": [
+   "lose",
+   "empty",
+   "gasp",
+   "panic",
+   "ruin"
+  ],
+  "who": [
+   "investor",
+   "shareholder",
+   "saver",
+   "customer"
+  ],
+  "with": [
+   "pocket"
+  ],
+  "place": "",
+  "drawn_with": "FLUX.2 klein 4B (Apache 2.0), run locally"
+ },
+ "crypto-developer": {
+  "subject": "a present-day software developer in glasses and a hooded sweatshirt facing right, holding an open laptop and pointing at its screen",
+  "medium": "engraving",
+  "era": "today",
+  "files": [
+   "crypto-developer.jpg",
+   "crypto-developer~1.jpg",
+   "crypto-developer~2.jpg",
+   "crypto-developer~3.jpg"
+  ],
+  "group": "crypto-developer",
+  "moves": [
+   "she raises the laptop a little and reads the screen",
+   "she lowers the laptop and leans in",
+   "she lifts the laptop higher and nods"
+  ],
+  "does": [
+   "code",
+   "program",
+   "debug",
+   "audit",
+   "check",
+   "review",
+   "deploy"
+  ],
+  "who": [
+   "developer",
+   "programmer",
+   "coder",
+   "engineer",
+   "founder"
+  ],
+  "with": [
+   "laptop"
+  ],
+  "place": "",
+  "drawn_with": "FLUX.2 klein 4B (Apache 2.0), run locally"
+ },
+ "ai-researcher": {
+  "subject": "a present-day AI researcher in glasses and a sweater facing right, reaching out one arm to touch a floating diagram of linked dots",
+  "medium": "engraving",
+  "era": "today",
+  "files": [
+   "ai-researcher.jpg",
+   "ai-researcher~1.jpg",
+   "ai-researcher~2.jpg",
+   "ai-researcher~3.jpg"
+  ],
+  "group": "ai-researcher",
+  "moves": [
+   "he lifts his pointing finger through the diagram",
+   "he draws the finger down across the diagram",
+   "he raises the finger high at the diagram and tips his head"
+  ],
+  "does": [
+   "research",
+   "train",
+   "model",
+   "point",
+   "connect",
+   "analyze",
+   "design"
+  ],
+  "who": [
+   "researcher",
+   "scientist",
+   "engineer",
+   "professor",
+   "analyst"
+  ],
+  "with": [
+   "network",
+   "diagram"
+  ],
+  "place": "",
+  "drawn_with": "FLUX.2 klein 4B (Apache 2.0), run locally"
+ },
+ "crypto-hacker": {
+  "subject": "a present-day hacker in a black hooded sweatshirt sitting facing left, typing on a laptop on their knees",
+  "medium": "engraving",
+  "era": "today",
+  "files": [
+   "crypto-hacker.jpg",
+   "crypto-hacker~1.jpg",
+   "crypto-hacker~2.jpg",
+   "crypto-hacker~3.jpg"
+  ],
+  "group": "crypto-hacker",
+  "moves": [
+   "the hands tap at the keys and the hooded head dips",
+   "the hands lift from the keys and the head dips further",
+   "the hands strike the keys again and the head lifts"
+  ],
+  "does": [
+   "hack",
+   "type",
+   "steal",
+   "drain",
+   "breach",
+   "exploit",
+   "siphon"
+  ],
+  "who": [
+   "hacker",
+   "thief",
+   "scammer",
+   "attacker",
+   "programmer"
+  ],
+  "with": [
+   "laptop",
+   "hood",
+   "chair"
+  ],
+  "place": "",
+  "drawn_with": "FLUX.2 klein 4B (Apache 2.0), run locally"
+ },
+ "server-engineer": {
+  "subject": "a present-day server technician facing right, reaching into a tall server rack cabinet",
+  "medium": "engraving",
+  "era": "today",
+  "files": [
+   "server-engineer.jpg",
+   "server-engineer~1.jpg",
+   "server-engineer~2.jpg",
+   "server-engineer~3.jpg"
+  ],
+  "group": "server-engineer",
+  "moves": [
+   "her hands work at the rack and she leans her head in",
+   "her hands ease back on the rack",
+   "her hands push further into the rack"
+  ],
+  "does": [
+   "install",
+   "repair",
+   "maintain",
+   "plug",
+   "configure",
+   "upgrade"
+  ],
+  "who": [
+   "technician",
+   "engineer",
+   "sysadmin",
+   "operator"
+  ],
+  "with": [
+   "server",
+   "rack",
+   "cabinet"
+  ],
+  "place": "",
+  "drawn_with": "FLUX.2 klein 4B (Apache 2.0), run locally"
+ },
+ "crypto-trader": {
+  "subject": "a present-day young trader in a t-shirt and headset sitting on an office chair facing right, punching one fist in the air with a phone in the other hand",
+  "medium": "engraving",
+  "era": "today",
+  "files": [
+   "crypto-trader.jpg",
+   "crypto-trader~1.jpg",
+   "crypto-trader~2.jpg",
+   "crypto-trader~3.jpg"
+  ],
+  "group": "crypto-trader",
+  "moves": [
+   "he pumps his raised fist",
+   "he pulls the fist back and tips his head",
+   "he thrusts the fist higher still"
+  ],
+  "does": [
+   "cheer",
+   "celebrate",
+   "win",
+   "trade",
+   "profit",
+   "pump"
+  ],
+  "who": [
+   "trader",
+   "investor",
+   "speculator",
+   "gamer",
+   "streamer"
+  ],
+  "with": [
+   "phone",
+   "headset",
+   "chair"
+  ],
+  "place": "",
+  "drawn_with": "FLUX.2 klein 4B (Apache 2.0), run locally"
+ },
+ "crypto-miner": {
+  "subject": "a present-day man in work clothes facing right, carrying a computer mining rig in both hands",
+  "medium": "engraving",
+  "era": "today",
+  "files": [
+   "crypto-miner.jpg",
+   "crypto-miner~1.jpg",
+   "crypto-miner~2.jpg",
+   "crypto-miner~3.jpg"
+  ],
+  "group": "crypto-miner",
+  "moves": [
+   "he heaves the rig up and leans back",
+   "he hoists the rig higher and leans back further",
+   "he lets the rig sink and leans forward"
+  ],
+  "does": [
+   "mine",
+   "carry",
+   "haul",
+   "lug",
+   "install",
+   "deliver"
+  ],
+  "who": [
+   "miner",
+   "technician",
+   "installer",
+   "operator",
+   "worker"
+  ],
+  "with": [
+   "rig",
+   "computer",
+   "fan"
+  ],
+  "place": "",
+  "drawn_with": "FLUX.2 klein 4B (Apache 2.0), run locally"
+ },
+ "tech-founder-keynote": {
+  "subject": "a present-day technology company founder in a dark turtleneck facing right, giving a talk with a presentation clicker held out at arm's length",
+  "medium": "engraving",
+  "era": "today",
+  "files": [
+   "tech-founder-keynote.jpg",
+   "tech-founder-keynote~1.jpg",
+   "tech-founder-keynote~2.jpg",
+   "tech-founder-keynote~3.jpg"
+  ],
+  "group": "tech-founder-keynote",
+  "moves": [
+   "he raises the clicker and lifts his chin",
+   "he lowers the clicker and dips his head",
+   "he thrusts the clicker higher"
+  ],
+  "does": [
+   "present",
+   "announce",
+   "launch",
+   "unveil",
+   "pitch",
+   "promote",
+   "click"
+  ],
+  "who": [
+   "founder",
+   "chief",
+   "speaker",
+   "executive",
+   "entrepreneur"
+  ],
+  "with": [
+   "clicker"
+  ],
+  "place": "",
+  "drawn_with": "FLUX.2 klein 4B (Apache 2.0), run locally"
+ },
+ "robot-handshake": {
+  "subject": "a present-day businesswoman in a suit facing right and a white humanoid robot facing left, shaking hands",
+  "medium": "engraving",
+  "era": "today",
+  "files": [
+   "robot-handshake.jpg",
+   "robot-handshake~1.jpg",
+   "robot-handshake~2.jpg",
+   "robot-handshake~3.jpg"
+  ],
+  "group": "robot-handshake",
+  "moves": [
+   "their clasped hands pump up",
+   "their clasped hands pump down and both heads tip",
+   "their clasped hands pump up again and both nod"
+  ],
+  "does": [
+   "shake",
+   "greet",
+   "agree",
+   "partner",
+   "deal",
+   "meet",
+   "adopt"
+  ],
+  "who": [
+   "executive",
+   "businesswoman",
+   "founder",
+   "robot",
+   "assistant"
+  ],
+  "with": [
+   "robot"
+  ],
+  "place": "",
+  "drawn_with": "FLUX.2 klein 4B (Apache 2.0), run locally"
+ },
+ "ai-robot": {
+  "subject": "a white humanoid robot facing left, reaching out one arm with an open hand",
+  "medium": "engraving",
+  "era": "today",
+  "files": [
+   "ai-robot.jpg",
+   "ai-robot~1.jpg",
+   "ai-robot~2.jpg",
+   "ai-robot~3.jpg"
+  ],
+  "group": "ai-robot",
+  "moves": [
+   "the open hand lifts and the head dips",
+   "the open hand lowers and the head lifts",
+   "the open hand lifts higher and the head tilts"
+  ],
+  "does": [
+   "reach",
+   "offer",
+   "assist",
+   "greet",
+   "automate",
+   "replace",
+   "beckon"
+  ],
+  "who": [
+   "robot",
+   "android",
+   "machine",
+   "assistant",
+   "agent"
+  ],
+  "with": [
+   "robot"
+  ],
+  "place": "",
+  "drawn_with": "FLUX.2 klein 4B (Apache 2.0), run locally"
+ },
+ "wallet-coin": {
+  "subject": "a present-day man in a casual jacket facing left, holding up a large gold coin with a circuit pattern and staring at it",
+  "medium": "engraving",
+  "era": "today",
+  "files": [
+   "wallet-coin.jpg",
+   "wallet-coin~1.jpg",
+   "wallet-coin~2.jpg",
+   "wallet-coin~3.jpg"
+  ],
+  "group": "wallet-coin",
+  "moves": [
+   "he raises the coin and tips his head",
+   "he brings the coin down a little",
+   "he lifts the coin higher"
+  ],
+  "does": [
+   "inspect",
+   "admire",
+   "invest",
+   "buy",
+   "spend",
+   "show",
+   "own"
+  ],
+  "who": [
+   "investor",
+   "holder",
+   "buyer",
+   "owner",
+   "collector"
+  ],
+  "with": [
+   "coin"
+  ],
+  "place": "",
+  "drawn_with": "FLUX.2 klein 4B (Apache 2.0), run locally"
+ },
+ "crypto-bank-teller": {
+  "subject": "a bank teller behind a small counter facing right, pushing a gold coin across it",
+  "medium": "engraving",
+  "era": "today",
+  "files": [
+   "crypto-bank-teller.jpg"
+  ],
+  "group": "crypto-bank-teller",
+  "moves": [],
+  "does": [
+   "exchange",
+   "convert",
+   "deposit",
+   "withdraw"
+  ],
+  "who": [
+   "teller",
+   "banker",
+   "bank"
+  ],
+  "with": [
+   "coin",
+   "counter"
+  ],
+  "place": "",
+  "drawn_with": "FLUX.2 klein 4B (Apache 2.0), run locally"
+ },
+ "crypto-atm-user": {
+  "subject": "a woman in a coat facing right, tapping the screen of a standing cash machine",
+  "medium": "engraving",
+  "era": "today",
+  "files": [
+   "crypto-atm-user.jpg"
+  ],
+  "group": "crypto-atm-user",
+  "moves": [],
+  "does": [
+   "withdraw",
+   "buy",
+   "tap",
+   "deposit"
+  ],
+  "who": [
+   "customer",
+   "buyer",
+   "saver"
+  ],
+  "with": [
+   "atm",
+   "screen"
+  ],
+  "place": "",
+  "drawn_with": "FLUX.2 klein 4B (Apache 2.0), run locally"
+ },
+ "crypto-shop-payment": {
+  "subject": "a coffee shop cashier and a customer, the customer holding a phone to a card reader on a counter, side view",
+  "medium": "engraving",
+  "era": "today",
+  "files": [
+   "crypto-shop-payment.jpg"
+  ],
+  "group": "crypto-shop-payment",
+  "moves": [],
+  "does": [
+   "pay",
+   "purchase",
+   "scan",
+   "buy"
+  ],
+  "who": [
+   "customer",
+   "shopper",
+   "cashier"
+  ],
+  "with": [
+   "phone",
+   "reader",
+   "counter"
+  ],
+  "place": "",
+  "count": 2,
+  "drawn_with": "FLUX.2 klein 4B (Apache 2.0), run locally"
+ },
+ "crypto-hardware-wallet": {
+  "subject": "a man in a sweater facing right, plugging a small thumb drive style hardware wallet into an open laptop on a desk",
+  "medium": "engraving",
+  "era": "today",
+  "files": [
+   "crypto-hardware-wallet.jpg"
+  ],
+  "group": "crypto-hardware-wallet",
+  "moves": [],
+  "does": [
+   "secure",
+   "store",
+   "plug",
+   "protect"
+  ],
+  "who": [
+   "holder",
+   "owner",
+   "investor"
+  ],
+  "with": [
+   "wallet",
+   "laptop",
+   "desk"
+  ],
+  "place": "",
+  "drawn_with": "FLUX.2 klein 4B (Apache 2.0), run locally"
+ },
+ "crypto-safe-keys": {
+  "subject": "a man in a suit crouching and facing right, locking a small notebook inside a heavy open iron safe",
+  "medium": "engraving",
+  "era": "today",
+  "files": [
+   "crypto-safe-keys.jpg"
+  ],
+  "group": "crypto-safe-keys",
+  "moves": [],
+  "does": [
+   "lock",
+   "store",
+   "hide",
+   "secure"
+  ],
+  "who": [
+   "custodian",
+   "holder",
+   "owner"
+  ],
+  "with": [
+   "safe",
+   "notebook"
+  ],
+  "place": "",
+  "drawn_with": "FLUX.2 klein 4B (Apache 2.0), run locally"
+ },
+ "crypto-seed-phrase": {
+  "subject": "an older woman in glasses sitting at a desk facing right, writing a list in a small notebook with a pen",
+  "medium": "engraving",
+  "era": "today",
+  "files": [
+   "crypto-seed-phrase.jpg"
+  ],
+  "group": "crypto-seed-phrase",
+  "moves": [],
+  "does": [
+   "write",
+   "record",
+   "backup",
+   "note"
+  ],
+  "who": [
+   "holder",
+   "saver",
+   "owner"
+  ],
+  "with": [
+   "pen",
+   "book",
+   "desk"
+  ],
+  "place": "",
+  "drawn_with": "FLUX.2 klein 4B (Apache 2.0), run locally"
+ },
+ "crypto-lost-drive": {
+  "subject": "a dismayed man in work clothes facing right, digging through a heap of rubbish holding up an old hard drive",
+  "medium": "engraving",
+  "era": "today",
+  "files": [
+   "crypto-lost-drive.jpg"
+  ],
+  "group": "crypto-lost-drive",
+  "moves": [],
+  "does": [
+   "dig",
+   "search",
+   "recover",
+   "lose"
+  ],
+  "who": [
+   "miner",
+   "holder",
+   "owner"
+  ],
+  "with": [
+   "drive",
+   "rubbish"
+  ],
+  "place": "",
+  "drawn_with": "FLUX.2 klein 4B (Apache 2.0), run locally"
+ },
+ "crypto-mine-rows": {
+  "subject": "a technician in a t-shirt facing right, adjusting cables on a tall shelf of computer graphics cards with fans",
+  "medium": "engraving",
+  "era": "today",
+  "files": [
+   "crypto-mine-rows.jpg"
+  ],
+  "group": "crypto-mine-rows",
+  "moves": [],
+  "does": [
+   "mine",
+   "adjust",
+   "cable",
+   "cool"
+  ],
+  "who": [
+   "miner",
+   "technician",
+   "operator"
+  ],
+  "with": [
+   "shelf",
+   "cable",
+   "fan"
+  ],
+  "place": "",
+  "drawn_with": "FLUX.2 klein 4B (Apache 2.0), run locally"
+ },
+ "crypto-power-meter": {
+  "subject": "an electrician in overalls facing right, reading an electricity meter box with a row of small number dials with a clipboard",
+  "medium": "engraving",
+  "era": "today",
+  "files": [
+   "crypto-power-meter.jpg"
+  ],
+  "group": "crypto-power-meter",
+  "moves": [],
+  "does": [
+   "measure",
+   "meter",
+   "consume",
+   "read"
+  ],
+  "who": [
+   "electrician",
+   "miner",
+   "inspector"
+  ],
+  "with": [
+   "meter",
+   "clipboard"
+  ],
+  "place": "",
+  "drawn_with": "FLUX.2 klein 4B (Apache 2.0), run locally"
+ },
+ "crypto-auctioneer": {
+  "subject": "an auctioneer in a waistcoat facing right, striking a wooden gavel on a tall stand with a framed picture on an easel beside him",
+  "medium": "engraving",
+  "era": "today",
+  "files": [
+   "crypto-auctioneer.jpg"
+  ],
+  "group": "crypto-auctioneer",
+  "moves": [],
+  "does": [
+   "auction",
+   "sell",
+   "bid",
+   "hammer"
+  ],
+  "who": [
+   "auctioneer",
+   "dealer",
+   "seller"
+  ],
+  "with": [
+   "gavel",
+   "stand",
+   "easel"
+  ],
+  "place": "",
+  "drawn_with": "FLUX.2 klein 4B (Apache 2.0), run locally"
+ },
+ "crypto-nft-artist": {
+  "subject": "a young artist in an apron facing right, painting a portrait on a canvas on an easel",
+  "medium": "engraving",
+  "era": "today",
+  "files": [
+   "crypto-nft-artist.jpg"
+  ],
+  "group": "crypto-nft-artist",
+  "moves": [],
+  "does": [
+   "paint",
+   "mint",
+   "create",
+   "design"
+  ],
+  "who": [
+   "artist",
+   "creator",
+   "designer"
+  ],
+  "with": [
+   "canvas",
+   "brush",
+   "easel"
+  ],
+  "place": "",
+  "drawn_with": "FLUX.2 klein 4B (Apache 2.0), run locally"
+ },
+ "crypto-collector-frame": {
+  "subject": "a present-day woman in a modern trouser suit facing right, holding up a small framed picture and admiring it",
+  "medium": "engraving",
+  "era": "today",
+  "files": [
+   "crypto-collector-frame.jpg"
+  ],
+  "group": "crypto-collector-frame",
+  "moves": [],
+  "does": [
+   "collect",
+   "admire",
+   "buy",
+   "own"
+  ],
+  "who": [
+   "collector",
+   "buyer",
+   "owner"
+  ],
+  "with": [
+   "frame",
+   "picture"
+  ],
+  "place": "",
+  "drawn_with": "FLUX.2 klein 4B (Apache 2.0), run locally"
+ },
+ "crypto-senator-hearing": {
+  "subject": "a stern senator in a suit sitting behind a desk with a microphone facing left, pointing a finger",
+  "medium": "engraving",
+  "era": "today",
+  "files": [
+   "crypto-senator-hearing.jpg"
+  ],
+  "group": "crypto-senator-hearing",
+  "moves": [],
+  "does": [
+   "question",
+   "grill",
+   "regulate",
+   "demand"
+  ],
+  "who": [
+   "senator",
+   "lawmaker",
+   "regulator",
+   "politician"
+  ],
+  "with": [
+   "microphone",
+   "desk"
+  ],
+  "place": "",
+  "drawn_with": "FLUX.2 klein 4B (Apache 2.0), run locally"
+ },
+ "crypto-witness-oath": {
+  "subject": "a young man in an ill fitting suit facing right, standing with his right hand raised to swear an oath",
+  "medium": "engraving",
+  "era": "today",
+  "files": [
+   "crypto-witness-oath.jpg"
+  ],
+  "group": "crypto-witness-oath",
+  "moves": [],
+  "does": [
+   "swear",
+   "testify",
+   "vow"
+  ],
+  "who": [
+   "witness",
+   "founder",
+   "defendant"
+  ],
+  "with": [],
+  "place": "",
+  "drawn_with": "FLUX.2 klein 4B (Apache 2.0), run locally"
+ },
+ "crypto-arrest": {
+  "subject": "a police officer gripping the upper arm of a man in a hooded sweatshirt who has both hands locked in steel handcuffs behind his back, both walking to the right in side view",
+  "medium": "engraving",
+  "era": "today",
+  "files": [
+   "crypto-arrest.jpg"
+  ],
+  "group": "crypto-arrest",
+  "moves": [],
+  "does": [
+   "arrest",
+   "handcuff",
+   "detain",
+   "charge"
+  ],
+  "who": [
+   "officer",
+   "police",
+   "suspect",
+   "fraudster"
+  ],
+  "with": [
+   "handcuff"
+  ],
+  "place": "",
+  "count": 2,
+  "drawn_with": "FLUX.2 klein 4B (Apache 2.0), run locally"
+ },
+ "crypto-judge-gavel": {
+  "subject": "a judge in black robes seated behind a high bench facing left, bringing down a wooden gavel",
+  "medium": "engraving",
+  "era": "today",
+  "files": [
+   "crypto-judge-gavel.jpg"
+  ],
+  "group": "crypto-judge-gavel",
+  "moves": [],
+  "does": [
+   "sentence",
+   "rule",
+   "convict",
+   "order"
+  ],
+  "who": [
+   "judge",
+   "court"
+  ],
+  "with": [
+   "gavel",
+   "bench"
+  ],
+  "place": "",
+  "drawn_with": "FLUX.2 klein 4B (Apache 2.0), run locally"
+ },
+ "crypto-fraud-investigator": {
+  "subject": "a detective in a long coat facing right, pinning a photograph to a cork board crossed with strings",
+  "medium": "engraving",
+  "era": "today",
+  "files": [
+   "crypto-fraud-investigator.jpg"
+  ],
+  "group": "crypto-fraud-investigator",
+  "moves": [],
+  "does": [
+   "investigate",
+   "trace",
+   "connect",
+   "pin"
+  ],
+  "who": [
+   "investigator",
+   "detective",
+   "analyst"
+  ],
+  "with": [
+   "board",
+   "photograph",
+   "string"
+  ],
+  "place": "",
+  "drawn_with": "FLUX.2 klein 4B (Apache 2.0), run locally"
+ },
+ "crypto-bankrupt-box": {
+  "subject": "a sad young woman facing left, walking out carrying a cardboard box of office belongings",
+  "medium": "engraving",
+  "era": "today",
+  "files": [
+   "crypto-bankrupt-box.jpg"
+  ],
+  "group": "crypto-bankrupt-box",
+  "moves": [],
+  "does": [
+   "leave",
+   "quit",
+   "fire",
+   "collapse"
+  ],
+  "who": [
+   "employee",
+   "worker",
+   "staffer"
+  ],
+  "with": [
+   "box"
+  ],
+  "place": "",
+  "drawn_with": "FLUX.2 klein 4B (Apache 2.0), run locally"
+ },
+ "crypto-queue-crowd": {
+  "subject": "three worried customers standing one behind another in a waiting line, all three facing right in side view, full figures",
+  "medium": "engraving",
+  "era": "today",
+  "files": [
+   "crypto-queue-crowd.jpg"
+  ],
+  "group": "crypto-queue-crowd",
+  "moves": [],
+  "does": [
+   "queue",
+   "wait",
+   "withdraw",
+   "panic"
+  ],
+  "who": [
+   "customer",
+   "depositor",
+   "investor"
+  ],
+  "with": [
+   "door"
+  ],
+  "place": "",
+  "count": 3,
+  "drawn_with": "FLUX.2 klein 4B (Apache 2.0), run locally"
+ },
+ "crypto-pizza-buyer": {
+  "subject": "a cheerful young man in a t-shirt facing right, holding out a stack of two flat closed square cardboard pizza delivery boxes",
+  "medium": "engraving",
+  "era": "today",
+  "files": [
+   "crypto-pizza-buyer.jpg"
+  ],
+  "group": "crypto-pizza-buyer",
+  "moves": [],
+  "does": [
+   "buy",
+   "deliver",
+   "trade",
+   "spend"
+  ],
+  "who": [
+   "buyer",
+   "programmer",
+   "customer"
+  ],
+  "with": [
+   "pizza",
+   "box"
+  ],
+  "place": "",
+  "drawn_with": "FLUX.2 klein 4B (Apache 2.0), run locally"
+ },
+ "crypto-launch-founder": {
+  "subject": "a young founder in a blazer facing right, gripping the handle of a huge waist high floor lever that rises from a heavy iron base with a toothed quadrant, and dragging it back",
+  "medium": "engraving",
+  "era": "today",
+  "files": [
+   "crypto-launch-founder.jpg"
+  ],
+  "group": "crypto-launch-founder",
+  "moves": [],
+  "does": [
+   "launch",
+   "pull",
+   "release",
+   "start"
+  ],
+  "who": [
+   "founder",
+   "developer",
+   "creator"
+  ],
+  "with": [
+   "lever"
+  ],
+  "place": "",
+  "drawn_with": "FLUX.2 klein 4B (Apache 2.0), run locally"
+ },
+ "crypto-rug-pull": {
+  "subject": "a grinning man in a suit facing left, yanking a long rug hard with both hands",
+  "medium": "engraving",
+  "era": "today",
+  "files": [
+   "crypto-rug-pull.jpg"
+  ],
+  "group": "crypto-rug-pull",
+  "moves": [],
+  "does": [
+   "pull",
+   "yank",
+   "betray",
+   "scam",
+   "cheat"
+  ],
+  "who": [
+   "scammer",
+   "fraudster",
+   "founder"
+  ],
+  "with": [
+   "rug"
+  ],
+  "place": "",
+  "drawn_with": "FLUX.2 klein 4B (Apache 2.0), run locally"
+ },
+ "crypto-pump-megaphone": {
+  "subject": "a promoter in a loud checked jacket facing right, shouting into a megaphone",
+  "medium": "engraving",
+  "era": "today",
+  "files": [
+   "crypto-pump-megaphone.jpg"
+  ],
+  "group": "crypto-pump-megaphone",
+  "moves": [],
+  "does": [
+   "shout",
+   "promote",
+   "hype",
+   "pump",
+   "advertise"
+  ],
+  "who": [
+   "promoter",
+   "influencer",
+   "salesman"
+  ],
+  "with": [
+   "megaphone"
+  ],
+  "place": "",
+  "drawn_with": "FLUX.2 klein 4B (Apache 2.0), run locally"
+ },
+ "crypto-influencer": {
+  "subject": "a young woman facing right, filming herself with a phone on a selfie stick while giving a thumbs up",
+  "medium": "engraving",
+  "era": "today",
+  "files": [
+   "crypto-influencer.jpg"
+  ],
+  "group": "crypto-influencer",
+  "moves": [],
+  "does": [
+   "film",
+   "promote",
+   "endorse",
+   "stream"
+  ],
+  "who": [
+   "influencer",
+   "creator",
+   "promoter"
+  ],
+  "with": [
+   "phone",
+   "stick"
+  ],
+  "place": "",
+  "drawn_with": "FLUX.2 klein 4B (Apache 2.0), run locally"
+ },
+ "crypto-phishing-scammer": {
+  "subject": "a sly man in a cap facing right, dangling a hooked envelope from a fishing rod",
+  "medium": "engraving",
+  "era": "today",
+  "files": [
+   "crypto-phishing-scammer.jpg"
+  ],
+  "group": "crypto-phishing-scammer",
+  "moves": [],
+  "does": [
+   "phish",
+   "lure",
+   "bait",
+   "trick"
+  ],
+  "who": [
+   "scammer",
+   "phisher",
+   "fraudster"
+  ],
+  "with": [
+   "rod",
+   "hook",
+   "envelope"
+  ],
+  "place": "",
+  "drawn_with": "FLUX.2 klein 4B (Apache 2.0), run locally"
+ },
+ "crypto-scam-victim": {
+  "subject": "an elderly man in a cardigan sitting in an armchair facing right, clutching his head while looking at a phone in his hand",
+  "medium": "engraving",
+  "era": "today",
+  "files": [
+   "crypto-scam-victim.jpg"
+  ],
+  "group": "crypto-scam-victim",
+  "moves": [],
+  "does": [
+   "lose",
+   "despair",
+   "regret",
+   "realize"
+  ],
+  "who": [
+   "victim",
+   "retiree",
+   "saver",
+   "pensioner"
+  ],
+  "with": [
+   "phone",
+   "armchair"
+  ],
+  "place": "",
+  "drawn_with": "FLUX.2 klein 4B (Apache 2.0), run locally"
+ },
+ "crypto-bull-rider": {
+  "subject": "a man in a suit facing right, riding on the back of a charging bull",
+  "medium": "engraving",
+  "era": "today",
+  "files": [
+   "crypto-bull-rider.jpg"
+  ],
+  "group": "crypto-bull-rider",
+  "moves": [],
+  "does": [
+   "ride",
+   "surge",
+   "rally",
+   "rise",
+   "soar"
+  ],
+  "who": [
+   "trader",
+   "investor"
+  ],
+  "with": [
+   "bull"
+  ],
+  "place": "",
+  "drawn_with": "FLUX.2 klein 4B (Apache 2.0), run locally"
+ },
+ "crypto-bear-flee": {
+  "subject": "a man in a suit on the right side of the picture running to the right, and a separate large bear on all fours chasing several steps behind him on the left, clear space between them, side view",
+  "medium": "engraving",
+  "era": "today",
+  "files": [
+   "crypto-bear-flee.jpg"
+  ],
+  "group": "crypto-bear-flee",
+  "moves": [],
+  "does": [
+   "flee",
+   "run",
+   "crash",
+   "fall",
+   "escape"
+  ],
+  "who": [
+   "trader",
+   "investor"
+  ],
+  "with": [
+   "bear"
+  ],
+  "place": "",
+  "drawn_with": "FLUX.2 klein 4B (Apache 2.0), run locally"
+ },
+ "crypto-balance-scales": {
+  "subject": "a woman in a suit facing right, placing a gold coin on one pan of a tall brass balance scale",
+  "medium": "engraving",
+  "era": "today",
+  "files": [
+   "crypto-balance-scales.jpg"
+  ],
+  "group": "crypto-balance-scales",
+  "moves": [],
+  "does": [
+   "weigh",
+   "compare",
+   "value",
+   "back"
+  ],
+  "who": [
+   "analyst",
+   "auditor",
+   "economist"
+  ],
+  "with": [
+   "scale",
+   "coin"
+  ],
+  "place": "",
+  "drawn_with": "FLUX.2 klein 4B (Apache 2.0), run locally"
+ },
+ "crypto-house-of-cards": {
+  "subject": "a man in shirt sleeves facing right, carefully leaning two playing cards together on the top tier of a tall fragile house of cards, each tier made of thin flat cards propped into triangles with gaps between them, on a table",
+  "medium": "engraving",
+  "era": "today",
+  "files": [
+   "crypto-house-of-cards.jpg"
+  ],
+  "group": "crypto-house-of-cards",
+  "moves": [],
+  "does": [
+   "build",
+   "stack",
+   "balance",
+   "risk"
+  ],
+  "who": [
+   "founder",
+   "speculator",
+   "builder"
+  ],
+  "with": [
+   "card",
+   "table"
+  ],
+  "place": "",
+  "drawn_with": "FLUX.2 klein 4B (Apache 2.0), run locally"
+ },
+ "crypto-domino-push": {
+  "subject": "a woman in a dark jacket facing right, tipping over the first of a long row of standing dominoes on a table with one finger",
+  "medium": "engraving",
+  "era": "today",
+  "files": [
+   "crypto-domino-push.jpg"
+  ],
+  "group": "crypto-domino-push",
+  "moves": [],
+  "does": [
+   "topple",
+   "trigger",
+   "collapse",
+   "spread"
+  ],
+  "who": [
+   "analyst",
+   "regulator",
+   "founder"
+  ],
+  "with": [
+   "domino",
+   "table"
+  ],
+  "place": "",
+  "drawn_with": "FLUX.2 klein 4B (Apache 2.0), run locally"
+ },
+ "crypto-bridge-builder": {
+  "subject": "an engineer in a hard hat facing right, laying a plank across a gap between two stone ledges",
+  "medium": "engraving",
+  "era": "today",
+  "files": [
+   "crypto-bridge-builder.jpg"
+  ],
+  "group": "crypto-bridge-builder",
+  "moves": [],
+  "does": [
+   "bridge",
+   "connect",
+   "build",
+   "link"
+  ],
+  "who": [
+   "engineer",
+   "developer",
+   "builder"
+  ],
+  "with": [
+   "plank",
+   "ledge"
+  ],
+  "place": "",
+  "drawn_with": "FLUX.2 klein 4B (Apache 2.0), run locally"
+ },
+ "crypto-chain-smith": {
+  "subject": "a blacksmith in a leather apron facing right, hammering a large glowing chain link on an anvil",
+  "medium": "engraving",
+  "era": "today",
+  "files": [
+   "crypto-chain-smith.jpg"
+  ],
+  "group": "crypto-chain-smith",
+  "moves": [],
+  "does": [
+   "forge",
+   "chain",
+   "hammer",
+   "link"
+  ],
+  "who": [
+   "smith",
+   "developer",
+   "builder"
+  ],
+  "with": [
+   "chain",
+   "hammer",
+   "anvil"
+  ],
+  "place": "",
+  "drawn_with": "FLUX.2 klein 4B (Apache 2.0), run locally"
+ },
+ "crypto-vault-door": {
+  "subject": "a bank guard in uniform facing right, straining to push shut a huge round vault door",
+  "medium": "engraving",
+  "era": "today",
+  "files": [
+   "crypto-vault-door.jpg"
+  ],
+  "group": "crypto-vault-door",
+  "moves": [],
+  "does": [
+   "shut",
+   "freeze",
+   "lock",
+   "guard",
+   "halt"
+  ],
+  "who": [
+   "guard",
+   "custodian",
+   "exchange"
+  ],
+  "with": [
+   "door",
+   "vault"
+  ],
+  "place": "",
+  "drawn_with": "FLUX.2 klein 4B (Apache 2.0), run locally"
+ },
+ "crypto-printing-press": {
+  "subject": "a worker in a cap facing right, turning the big wheel of an old printing press that is feeding out banknotes",
+  "medium": "engraving",
+  "era": "today",
+  "files": [
+   "crypto-printing-press.jpg"
+  ],
+  "group": "crypto-printing-press",
+  "moves": [],
+  "does": [
+   "print",
+   "mint",
+   "issue",
+   "inflate"
+  ],
+  "who": [
+   "printer",
+   "issuer",
+   "banker"
+  ],
+  "with": [
+   "press",
+   "wheel",
+   "banknote"
+  ],
+  "place": "",
+  "drawn_with": "FLUX.2 klein 4B (Apache 2.0), run locally"
+ },
+ "crypto-money-bags": {
+  "subject": "a heavy man in a tuxedo walking to the right, lugging a bulging money sack over his shoulder",
+  "medium": "engraving",
+  "era": "today",
+  "files": [
+   "crypto-money-bags.jpg"
+  ],
+  "group": "crypto-money-bags",
+  "moves": [],
+  "does": [
+   "haul",
+   "hoard",
+   "grab",
+   "siphon",
+   "escape"
+  ],
+  "who": [
+   "whale",
+   "tycoon",
+   "founder"
+  ],
+  "with": [
+   "sack"
+  ],
+  "place": "",
+  "drawn_with": "FLUX.2 klein 4B (Apache 2.0), run locally"
+ },
+ "crypto-suitcase-handover": {
+  "subject": "two men in dark coats facing each other, one handing a large silver metal briefcase with a handle across to the other, the big briefcase clearly visible between them, side view",
+  "medium": "engraving",
+  "era": "today",
+  "files": [
+   "crypto-suitcase-handover.jpg"
+  ],
+  "group": "crypto-suitcase-handover",
+  "moves": [],
+  "does": [
+   "launder",
+   "hand",
+   "exchange",
+   "smuggle",
+   "bribe"
+  ],
+  "who": [
+   "broker",
+   "dealer",
+   "courier"
+  ],
+  "with": [
+   "briefcase"
+  ],
+  "place": "",
+  "count": 2,
+  "drawn_with": "FLUX.2 klein 4B (Apache 2.0), run locally"
+ },
+ "crypto-tax-form": {
+  "subject": "a harried man at a desk facing right, punching a desktop calculator while holding a tax form, papers piled up",
+  "medium": "engraving",
+  "era": "today",
+  "files": [
+   "crypto-tax-form.jpg"
+  ],
+  "group": "crypto-tax-form",
+  "moves": [],
+  "does": [
+   "calculate",
+   "file",
+   "tax",
+   "report"
+  ],
+  "who": [
+   "taxpayer",
+   "accountant",
+   "filer"
+  ],
+  "with": [
+   "calculator",
+   "form",
+   "desk"
+  ],
+  "place": "",
+  "drawn_with": "FLUX.2 klein 4B (Apache 2.0), run locally"
+ },
+ "crypto-village-phone": {
+  "subject": "a market stall woman in a headscarf facing right behind a stall of fruit, checking a phone in her hand",
+  "medium": "engraving",
+  "era": "today",
+  "files": [
+   "crypto-village-phone.jpg"
+  ],
+  "group": "crypto-village-phone",
+  "moves": [],
+  "does": [
+   "receive",
+   "send",
+   "remit",
+   "sell"
+  ],
+  "who": [
+   "vendor",
+   "trader",
+   "shopkeeper"
+  ],
+  "with": [
+   "phone",
+   "fruit",
+   "stall"
+  ],
+  "place": "",
+  "drawn_with": "FLUX.2 klein 4B (Apache 2.0), run locally"
+ },
+ "crypto-climate-protester": {
+  "subject": "a young protester facing right, marching with a blank placard held high on a stick",
+  "medium": "engraving",
+  "era": "today",
+  "files": [
+   "crypto-climate-protester.jpg"
+  ],
+  "group": "crypto-climate-protester",
+  "moves": [],
+  "does": [
+   "protest",
+   "march",
+   "oppose",
+   "object"
+  ],
+  "who": [
+   "protester",
+   "activist",
+   "campaigner"
+  ],
+  "with": [
+   "placard"
+  ],
+  "place": "",
+  "drawn_with": "FLUX.2 klein 4B (Apache 2.0), run locally"
+ },
+ "crypto-night-watch": {
+  "subject": "a night security guard in uniform facing right, shining a torch at a tall steel cabinet",
+  "medium": "engraving",
+  "era": "today",
+  "files": [
+   "crypto-night-watch.jpg"
+  ],
+  "group": "crypto-night-watch",
+  "moves": [],
+  "does": [
+   "watch",
+   "guard",
+   "patrol",
+   "inspect"
+  ],
+  "who": [
+   "guard",
+   "custodian"
+  ],
+  "with": [
+   "torch",
+   "cabinet"
+  ],
+  "place": "",
+  "drawn_with": "FLUX.2 klein 4B (Apache 2.0), run locally"
+ },
+ "crypto-ledger-clerk": {
+  "subject": "an office clerk in a waistcoat facing right, chaining a heavy account book shut with a padlock on a desk",
+  "medium": "engraving",
+  "era": "today",
+  "files": [
+   "crypto-ledger-clerk.jpg"
+  ],
+  "group": "crypto-ledger-clerk",
+  "moves": [],
+  "does": [
+   "lock",
+   "record",
+   "secure",
+   "freeze"
+  ],
+  "who": [
+   "clerk",
+   "validator",
+   "custodian"
+  ],
+  "with": [
+   "book",
+   "chain",
+   "padlock",
+   "desk"
+  ],
+  "place": "",
+  "drawn_with": "FLUX.2 klein 4B (Apache 2.0), run locally"
+ },
+ "crypto-validator-vote": {
+  "subject": "a woman in a cardigan facing right, dropping a folded paper into a ballot box on a stand",
+  "medium": "engraving",
+  "era": "today",
+  "files": [
+   "crypto-validator-vote.jpg"
+  ],
+  "group": "crypto-validator-vote",
+  "moves": [],
+  "does": [
+   "vote",
+   "validate",
+   "approve",
+   "govern"
+  ],
+  "who": [
+   "voter",
+   "validator",
+   "holder"
+  ],
+  "with": [
+   "ballot",
+   "box"
+  ],
+  "place": "",
+  "drawn_with": "FLUX.2 klein 4B (Apache 2.0), run locally"
+ },
+ "crypto-dao-meeting": {
+  "subject": "three young people seated round a small table all raising their hands, side view",
+  "medium": "engraving",
+  "era": "today",
+  "files": [
+   "crypto-dao-meeting.jpg"
+  ],
+  "group": "crypto-dao-meeting",
+  "moves": [],
+  "does": [
+   "vote",
+   "agree",
+   "decide",
+   "govern"
+  ],
+  "who": [
+   "member",
+   "community",
+   "developer"
+  ],
+  "with": [
+   "table"
+  ],
+  "place": "",
+  "count": 3,
+  "drawn_with": "FLUX.2 klein 4B (Apache 2.0), run locally"
+ },
+ "crypto-exchange-boss": {
+  "subject": "a relaxed exchange boss in shorts and a t-shirt facing right, sitting in a swivel chair with his feet up on a desk",
+  "medium": "engraving",
+  "era": "today",
+  "files": [
+   "crypto-exchange-boss.jpg"
+  ],
+  "group": "crypto-exchange-boss",
+  "moves": [],
+  "does": [
+   "lounge",
+   "boast",
+   "neglect",
+   "run"
+  ],
+  "who": [
+   "founder",
+   "boss",
+   "chief"
+  ],
+  "with": [
+   "chair",
+   "desk"
+  ],
+  "place": "",
+  "drawn_with": "FLUX.2 klein 4B (Apache 2.0), run locally"
+ },
+ "crypto-shredder": {
+  "subject": "a nervous man in a suit facing right, feeding a stack of papers into an office paper shredder",
+  "medium": "engraving",
+  "era": "today",
+  "files": [
+   "crypto-shredder.jpg"
+  ],
+  "group": "crypto-shredder",
+  "moves": [],
+  "does": [
+   "shred",
+   "destroy",
+   "conceal",
+   "erase"
+  ],
+  "who": [
+   "executive",
+   "accountant",
+   "fraudster"
+  ],
+  "with": [
+   "shredder",
+   "paper"
+  ],
+  "place": "",
+  "drawn_with": "FLUX.2 klein 4B (Apache 2.0), run locally"
+ },
+ "crypto-private-jet": {
+  "subject": "a rich man in sunglasses and an open shirt walking to the right, pulling a small wheeled suitcase and waving a passport",
+  "medium": "engraving",
+  "era": "today",
+  "files": [
+   "crypto-private-jet.jpg"
+  ],
+  "group": "crypto-private-jet",
+  "moves": [],
+  "does": [
+   "flee",
+   "travel",
+   "escape",
+   "fly"
+  ],
+  "who": [
+   "fugitive",
+   "founder",
+   "tycoon"
+  ],
+  "with": [
+   "suitcase",
+   "passport",
+   "sunglasses"
+  ],
+  "place": "",
+  "drawn_with": "FLUX.2 klein 4B (Apache 2.0), run locally"
+ },
+ "crypto-prison-bars": {
+  "subject": "a gloomy man in a plain prison uniform facing right, waist up, gripping with both hands two thick vertical black iron bars in front of him",
+  "medium": "engraving",
+  "era": "today",
+  "files": [
+   "crypto-prison-bars.jpg"
+  ],
+  "group": "crypto-prison-bars",
+  "moves": [],
+  "does": [
+   "imprison",
+   "jail",
+   "serve",
+   "sentence"
+  ],
+  "who": [
+   "prisoner",
+   "convict",
+   "founder"
+  ],
+  "with": [
+   "bar",
+   "door"
+  ],
+  "place": "",
+  "drawn_with": "FLUX.2 klein 4B (Apache 2.0), run locally"
+ },
+ "crypto-newsboy": {
+  "subject": "a newspaper seller in a flat cap facing right, holding up a folded newspaper and calling out",
+  "medium": "engraving",
+  "era": "today",
+  "files": [
+   "crypto-newsboy.jpg"
+  ],
+  "group": "crypto-newsboy",
+  "moves": [],
+  "does": [
+   "announce",
+   "report",
+   "break",
+   "shout"
+  ],
+  "who": [
+   "vendor",
+   "journalist",
+   "messenger"
+  ],
+  "with": [
+   "newspaper",
+   "cap"
+  ],
+  "place": "",
+  "drawn_with": "FLUX.2 klein 4B (Apache 2.0), run locally"
+ },
+ "crypto-grandpa-learning": {
+  "subject": "a teenage girl showing her grandfather something on a tablet computer, both seated, side view",
+  "medium": "engraving",
+  "era": "today",
+  "files": [
+   "crypto-grandpa-learning.jpg"
+  ],
+  "group": "crypto-grandpa-learning",
+  "moves": [],
+  "does": [
+   "teach",
+   "explain",
+   "show",
+   "learn"
+  ],
+  "who": [
+   "grandchild",
+   "grandparent",
+   "newcomer"
+  ],
+  "with": [
+   "tablet"
+  ],
+  "place": "",
+  "count": 2,
+  "drawn_with": "FLUX.2 klein 4B (Apache 2.0), run locally"
+ },
+ "ai-coder-assistant": {
+  "subject": "a programmer seated on the left typing on a laptop and a white humanoid robot standing on the right, bending over and pointing at the laptop screen, both fully visible, side view",
+  "medium": "engraving",
+  "era": "today",
+  "files": [
+   "ai-coder-assistant.jpg"
+  ],
+  "group": "ai-coder-assistant",
+  "moves": [],
+  "does": [
+   "assist",
+   "code",
+   "suggest",
+   "review"
+  ],
+  "who": [
+   "programmer",
+   "developer",
+   "robot",
+   "assistant"
+  ],
+  "with": [
+   "robot",
+   "laptop",
+   "desk"
+  ],
+  "place": "",
+  "count": 2,
+  "drawn_with": "FLUX.2 klein 4B (Apache 2.0), run locally"
+ },
+ "ai-robot-typing": {
+  "subject": "a white humanoid robot facing right, sitting on a chair and typing on a typewriter on a small table",
+  "medium": "engraving",
+  "era": "today",
+  "files": [
+   "ai-robot-typing.jpg"
+  ],
+  "group": "ai-robot-typing",
+  "moves": [],
+  "does": [
+   "write",
+   "type",
+   "generate",
+   "draft"
+  ],
+  "who": [
+   "robot",
+   "chatbot",
+   "assistant"
+  ],
+  "with": [
+   "robot",
+   "typewriter",
+   "table",
+   "chair"
+  ],
+  "place": "",
+  "drawn_with": "FLUX.2 klein 4B (Apache 2.0), run locally"
+ },
+ "ai-robot-painting": {
+  "subject": "a white humanoid robot facing right, painting a landscape on a canvas on an easel",
+  "medium": "engraving",
+  "era": "today",
+  "files": [
+   "ai-robot-painting.jpg"
+  ],
+  "group": "ai-robot-painting",
+  "moves": [],
+  "does": [
+   "paint",
+   "create",
+   "generate",
+   "draw"
+  ],
+  "who": [
+   "robot",
+   "generator",
+   "artist"
+  ],
+  "with": [
+   "robot",
+   "canvas",
+   "brush",
+   "easel"
+  ],
+  "place": "",
+  "drawn_with": "FLUX.2 klein 4B (Apache 2.0), run locally"
+ },
+ "ai-robot-reading": {
+  "subject": "a white humanoid robot facing right, reading an open book taken from a tall stack of books beside it",
+  "medium": "engraving",
+  "era": "today",
+  "files": [
+   "ai-robot-reading.jpg"
+  ],
+  "group": "ai-robot-reading",
+  "moves": [],
+  "does": [
+   "read",
+   "learn",
+   "study",
+   "train",
+   "absorb"
+  ],
+  "who": [
+   "robot",
+   "model",
+   "machine"
+  ],
+  "with": [
+   "robot",
+   "book"
+  ],
+  "place": "",
+  "drawn_with": "FLUX.2 klein 4B (Apache 2.0), run locally"
+ },
+ "ai-robot-chess": {
+  "subject": "a white humanoid robot and a man in a suit playing chess across a small table, side view",
+  "medium": "engraving",
+  "era": "today",
+  "files": [
+   "ai-robot-chess.jpg"
+  ],
+  "group": "ai-robot-chess",
+  "moves": [],
+  "does": [
+   "play",
+   "beat",
+   "compete",
+   "strategize"
+  ],
+  "who": [
+   "robot",
+   "champion",
+   "machine",
+   "player"
+  ],
+  "with": [
+   "robot",
+   "chessboard",
+   "table"
+  ],
+  "place": "",
+  "count": 2,
+  "drawn_with": "FLUX.2 klein 4B (Apache 2.0), run locally"
+ },
+ "ai-robot-doctor": {
+  "subject": "a white humanoid robot holding a stethoscope to the chest of an elderly man seated on a stool, side view",
+  "medium": "engraving",
+  "era": "today",
+  "files": [
+   "ai-robot-doctor.jpg"
+  ],
+  "group": "ai-robot-doctor",
+  "moves": [],
+  "does": [
+   "diagnose",
+   "examine",
+   "treat",
+   "listen"
+  ],
+  "who": [
+   "robot",
+   "doctor",
+   "patient"
+  ],
+  "with": [
+   "robot",
+   "stethoscope",
+   "stool"
+  ],
+  "place": "",
+  "count": 2,
+  "drawn_with": "FLUX.2 klein 4B (Apache 2.0), run locally"
+ },
+ "ai-robot-teacher": {
+  "subject": "a white humanoid robot with a pointer at a standing chalkboard and a young girl at a small school desk, side view",
+  "medium": "engraving",
+  "era": "today",
+  "files": [
+   "ai-robot-teacher.jpg"
+  ],
+  "group": "ai-robot-teacher",
+  "moves": [],
+  "does": [
+   "teach",
+   "tutor",
+   "explain"
+  ],
+  "who": [
+   "robot",
+   "tutor",
+   "pupil",
+   "student"
+  ],
+  "with": [
+   "robot",
+   "chalkboard",
+   "pointer",
+   "desk"
+  ],
+  "place": "",
+  "count": 2,
+  "drawn_with": "FLUX.2 klein 4B (Apache 2.0), run locally"
+ },
+ "ai-robot-factory": {
+  "subject": "a dull grey steel industrial robot arm on a heavy base facing right, lifting a metal box",
+  "medium": "engraving",
+  "era": "today",
+  "files": [
+   "ai-robot-factory.jpg"
+  ],
+  "group": "ai-robot-factory",
+  "moves": [],
+  "does": [
+   "assemble",
+   "lift",
+   "manufacture",
+   "automate",
+   "build"
+  ],
+  "who": [
+   "robot",
+   "machine",
+   "automation"
+  ],
+  "with": [
+   "arm",
+   "box"
+  ],
+  "place": "",
+  "drawn_with": "FLUX.2 klein 4B (Apache 2.0), run locally"
+ },
+ "ai-robot-delivery": {
+  "subject": "a knee high autonomous parcel robot shaped like a white picnic cooler box with a closed lid, no windows and no seats, on six tiny wheels, with a thin antenna, rolling to the right, side view",
+  "medium": "engraving",
+  "era": "today",
+  "files": [
+   "ai-robot-delivery.jpg"
+  ],
+  "group": "ai-robot-delivery",
+  "moves": [],
+  "does": [
+   "deliver",
+   "roll",
+   "drive",
+   "transport"
+  ],
+  "who": [
+   "robot",
+   "courier",
+   "machine"
+  ],
+  "with": [
+   "robot",
+   "antenna",
+   "wheel"
+  ],
+  "place": "",
+  "drawn_with": "FLUX.2 klein 4B (Apache 2.0), run locally"
+ },
+ "ai-worker-replaced": {
+  "subject": "a white humanoid robot sitting down at an office desk while a sad clerk carrying a cardboard box walks away, side view",
+  "medium": "engraving",
+  "era": "today",
+  "files": [
+   "ai-worker-replaced.jpg"
+  ],
+  "group": "ai-worker-replaced",
+  "moves": [],
+  "does": [
+   "replace",
+   "automate",
+   "fire",
+   "leave"
+  ],
+  "who": [
+   "robot",
+   "clerk",
+   "worker",
+   "employee"
+  ],
+  "with": [
+   "robot",
+   "box",
+   "desk"
+  ],
+  "place": "",
+  "count": 2,
+  "drawn_with": "FLUX.2 klein 4B (Apache 2.0), run locally"
+ }
+}

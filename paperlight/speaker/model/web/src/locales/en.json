@@ -1,0 +1,144 @@
+{
+  "app": {
+    "badge": "in your browser",
+    "tagline": "Hebrew, English and five more languages, spoken in your browser. First audio in about 80 ms, and nothing you type leaves the tab.",
+    "github": "Source on GitHub",
+    "share": "Share this page",
+    "modes": {
+      "english": "English",
+      "hebrew": "Hebrew",
+      "none": "No match"
+    },
+    "pickVoice": "Pick or clone a voice",
+    "working": "working",
+    "textLabel": "text",
+    "runFromPython": "Run this from Python",
+    "showCode": "Show the code",
+    "placeholder": "Say something",
+    "resume": "Resume",
+    "pause": "Pause",
+    "buffering": "buffering, this device is slower than real time",
+    "characters_one": "{{count}} character",
+    "characters_other": "{{count}} characters",
+    "stop": "Stop",
+    "generate": "Generate",
+    "modal": {
+      "code": "Run it yourself",
+      "voice": "Voice",
+      "settings": "Tuning",
+      "share": "Share"
+    },
+    "footer": "Model by <kyutai>Kyutai</kyutai>, Hebrew phonemes by <renikud>renikud</renikud>",
+    "speechLanguage": "Speech language",
+    "settings": "Tune the take",
+    "theme": {
+      "label": "Colour scheme",
+      "light": "Light",
+      "dark": "Dark"
+    }
+  },
+  "stage": {
+    "model": "Preparing the {{language}} model",
+    "g2p": "Preparing the Hebrew phonemizer",
+    "encoder": "Preparing the voice encoder",
+    "espeak": "Preparing the English phonemizer"
+  },
+  "status": {
+    "preparing": "preparing",
+    "phonemizing": "phonemizing",
+    "warmingUp": "warming up",
+    "firstAudio": "first audio in {{ms}} ms",
+    "done": "first audio in {{first}} ms, {{seconds}}s of audio in {{elapsed}}s, {{speed}}× real time",
+    "encoding": "encoding",
+    "readingFile": "reading the file",
+    "cannotReadFile": "could not read that file",
+    "noMicrophone": "no microphone",
+    "tooShort": "too short, try five seconds or so",
+    "cannotUseRecording": "could not use that recording",
+    "yourVoice": "your voice",
+    "cloned": "cloned"
+  },
+  "loader": {
+    "failed": "Could not load the model",
+    "intro": "The model runs on your machine, so it has to get there first. It is cached after this, and nothing you type ever leaves the page.",
+    "introCached": "Already on this machine, so there is nothing to fetch. Nothing you type ever leaves the page.",
+    "fromCache": "from cache",
+    "ofTotal": "{{loaded}} of {{total}}",
+    "connecting": "connecting",
+    "mb": "{{n}} MB",
+    "embedded": "Inside this frame the browser may not keep the model between visits, and it is fetched again.",
+    "openFullPage": "Open the full page to keep it."
+  },
+  "player": {
+    "download": "Download wav"
+  },
+  "share": {
+    "intro": "A link back to this page. With the text in it, whoever opens it lands on this language, this voice and these words.",
+    "copyLink": "Copy the link",
+    "withText": "Include the text",
+    "withTextHint": "The words in the box, the language and the voice.",
+    "cloned": "A cloned voice stays in the tab it was made in, so the link carries the language's own voice instead."
+  },
+  "code": {
+    "copy": "Copy",
+    "copied": "Copied",
+    "copySnippet": "Copy the snippet"
+  },
+  "debug": {
+    "empty": "Generate something and this is the text as the model received it: the phonemes it was given, and the tokens they became.",
+    "tokens_one": "{{count}} token",
+    "tokens_other": "{{count}} tokens",
+    "chunks_one": "{{count}} chunk",
+    "chunks_other": "{{count}} chunks",
+    "tokenId": "id {{id}}"
+  },
+  "examples": {
+    "try": "try"
+  },
+  "snippets": {
+    "install": "Install",
+    "generate": "Generate",
+    "stream": "Stream",
+    "docs": "docs",
+    "noteInstall": "then take a model from the releases and put it beside your script",
+    "noteHebrew": "renikud adds the vowels and is fetched on first use; nikud and IPA pass through as typed",
+    "noteSame": "the same weights this page is running, on onnxruntime alone"
+  },
+  "voice": {
+    "intro": "Pick one, or make your own from a few seconds of audio.",
+    "available_one": "{{count}} available",
+    "available_other": "{{count}} available",
+    "stopRecording": "Stop · {{seconds}}s",
+    "record": "Record",
+    "working": "working",
+    "dropHint": "Five to ten seconds of clear speech is plenty",
+    "cloneTitle": "Clone a voice",
+    "cloneHint": "wav, mp3, ogg, flac · up to 40 MB",
+    "dropTitle": "Drop an audio file here, or record one",
+    "listening": "Listening — speak for five to ten seconds",
+    "consent": "Only clone voices you have permission to use. Never to impersonate someone."
+  },
+  "download": {
+    "title": "{{language}} is a separate model",
+    "body": "{{language}} has a model of its own, about {{size}} MB. It is fetched once and kept in the browser's cache after that.",
+    "cancel": "Not now",
+    "confirm": "Download {{size}} MB"
+  },
+  "settings": {
+    "generation": "Generation",
+    "temperature": "Temperature",
+    "temperatureHint": "Low is flat and safe, high is lively; past 0.6 it starts to stumble.",
+    "steps": "Decode steps",
+    "stepsHint": "More refines each frame. The speed is the same whichever you pick.",
+    "reset": "reset to defaults",
+    "presets": {
+      "calm": "Calm",
+      "natural": "Natural",
+      "expressive": "Expressive"
+    },
+    "showTokens": "Show the tokens",
+    "showTokensHint": "The text as the model received it, under each take.",
+    "normalize": "Normalize loudness",
+    "normalizeHint": "Every voice at the same level. This one does change the download."
+  }
+}
