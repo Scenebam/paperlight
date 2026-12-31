@@ -13,7 +13,7 @@ You give it a text file. It works out what each scene should show, reads the scr
 You need Python 3.13. On Debian or Ubuntu:
 
 ```bash
-sudo apt-get install -y ffmpeg libegl1 libegl-mesa0 libgl1-mesa-dri
+sudo apt-get install -y ffmpeg libegl1 libgles2 libegl-mesa0 libgl1-mesa-dri
 python3 -m venv .venv && . .venv/bin/activate
 sh setup.sh
 ```
