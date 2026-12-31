@@ -43,6 +43,7 @@ def looks(b):
     if b.get("ground") in scenery.PLACES: warm = tuple(np.multiply(warm, scenery.PLACES[b["ground"]][1]))
     chosen = b.get("set") or {}
     if chosen.get("hour") and not (chosen["hour"] == "night" and scenery.PLACES.get(b.get("ground"), ("",))[0] == "night"): warm = tuple(np.multiply(warm, settings.HOURS[chosen["hour"]]))
+    if chosen.get("hour") == "night" and chosen.get("light") == "noir" and b.get("ground") in weather.ROOMS: warm = tuple(np.multiply(warm, (.46, .56, .80)))   # nobody has lit the lamp
     return ground, panels, warm
 
 

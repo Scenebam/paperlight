@@ -1,5 +1,10 @@
 # Changelog
 
+## Unreleased
+
+- Somebody can hide: `crouch` with a `to` ducks behind a counter or a table.
+- A room at night with the `noir` light is dark.
+
 ## 0.2.1
 
 - Removed 40 library pictures because we could not say which image model made them. The bank, the bridge and the phone are redrawn by code.

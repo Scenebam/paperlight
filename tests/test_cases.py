@@ -200,6 +200,13 @@ def test_what_is_picked_up_lay_there_and_ends_in_the_hand():
     assert tr.find("broom") and tr.find("man").holds[-1][1] == "broom" and ("vanish" in [w for _, w in tr.find("broom").does])
 
 
+def test_somebody_who_hides_goes_behind_it():
+    import direct, life
+    b = plan("play", "kitchen", cast=[{"name": "Bello", "look": "man"}], things=[{"name": "counter", "look": "counter"}, {"name": "bread", "look": "bread"}], acts=[{"who": "Bello", "do": "crouch", "to": "counter"}])["beats"][0]; tr, _ = life.staged(b, lambda q: 0, 0); man, counter = tr.find("Bello"), tr.find("counter")
+    assert man.poses[-1][1] == "crouch" and abs(man.spot()[0] - counter.home[0]) < .05 and man.spot()[1] > counter.home[1]
+    dark = lambda light: sum(direct.looks({"mood": "tense", "ground": "kitchen", "set": {"hour": "night", "light": light}})[2]); assert dark("noir") < .7 * dark("lamp")
+
+
 def test_whoever_slept_is_still_lying_there():
     import life
     b = plan("play", "snowfield", cast=[{"name": "wolf", "look": "wolf"}, {"name": "boy", "look": "boy", "was": "sleep"}], things=[], acts=[{"who": "wolf", "do": "lie", "to": "boy"}])["beats"][0]; tr, _ = life.staged(b, lambda q: 0, 0)

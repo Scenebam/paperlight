@@ -108,7 +108,8 @@
       "visual_intent": "Mr. Bello is hidden and watching",
       "ground": "kitchen",
       "settings": {
-        "hour": "night"
+        "hour": "night",
+        "light": "noir"
       },
       "play": {
         "cast": [
@@ -133,13 +134,8 @@
           {
             "who": "Bello",
             "do": "crouch",
+            "to": "counter",
             "cue": "hid behind the counter",
-            "mood": "wonder"
-          },
-          {
-            "who": "Bello",
-            "do": "wait",
-            "cue": "waited",
             "mood": "wonder"
           }
         ]
@@ -158,7 +154,8 @@
       "visual_intent": "the door is open and a dog stands inside",
       "ground": "kitchen",
       "settings": {
-        "hour": "night"
+        "hour": "night",
+        "light": "noir"
       },
       "play": {
         "cast": [
@@ -261,7 +258,8 @@
       "visual_intent": "the dog has the bread and runs off with it",
       "ground": "kitchen",
       "settings": {
-        "hour": "night"
+        "hour": "night",
+        "light": "noir"
       },
       "play": {
         "cast": [
@@ -526,7 +524,8 @@
       "visual_intent": "the door stands open for the dog",
       "ground": "kitchen",
       "settings": {
-        "hour": "night"
+        "hour": "night",
+        "light": "dusk"
       },
       "play": {
         "cast": [

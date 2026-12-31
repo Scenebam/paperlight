@@ -162,7 +162,9 @@ class Troupe:
                 at = -9 if opening else t + .1; p.on = seat; p.turn(at, -1 if lie else 1 if seat.look == "chair" or x <= seat.home[0] else -1); p.pose(at, name if lie else "sit", low - (0 if not lie else .02))
                 if do not in ("sit", "sleep", "lie", "wait"): p.pose(at + .02, puppets.seated(name), low)
             else:
-                if q: t = self.reach(t, p, q) if not opening else t; p.turn(t, 1 if q.spot()[0] >= p.spot()[0] else -1)
+                if do == "crouch" and q and not q.alive and q.H > .9:   # hides behind it, with only the head showing
+                    t = self.go(t, p, (q.home[0], q.home[1] + .55), 0); p.turn(t, -1 if q.home[0] > 0 else 1)
+                elif q: t = self.reach(t, p, q) if not opening else t; p.turn(t, 1 if q.spot()[0] >= p.spot()[0] else -1)
                 name = "ground" if do == "sit" and p.person else name; p.pose(-9 if opening and do in SETTLED else t, name)
                 if p.look in BEASTS and do in ("sleep", "sit", "lie", "eat", "shout"): pass
             if do == "cry": say(t + .3, "slide", .3)

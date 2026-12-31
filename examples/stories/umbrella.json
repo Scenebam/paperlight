@@ -357,25 +357,30 @@
             "seed": 13
           }
         ],
-        "things": [],
+        "things": [
+          {
+            "name": "home",
+            "look": "house"
+          }
+        ],
         "acts": [
           {
             "who": "Amina",
-            "do": "walk",
+            "do": "hands",
+            "to": "father",
             "cue": "walked home together",
             "mood": "happy"
           },
           {
-            "who": "father",
-            "do": "walk",
-            "cue": "walked home together",
-            "mood": "happy",
-            "with": "umbrella"
-          },
-          {
             "who": "Amina",
             "do": "look_up",
-            "cue": "under the stars",
+            "cue": "the stars",
+            "mood": "happy"
+          },
+          {
+            "who": "father",
+            "do": "look_up",
+            "cue": "the stars",
             "mood": "happy"
           }
         ]
@@ -383,7 +388,10 @@
       "transition": "turn",
       "data_claims": [],
       "narrative_role": "ending",
-      "read": "calm"
+      "read": "calm",
+      "settings": {
+        "hour": "night"
+      }
     }
   ]
 }
