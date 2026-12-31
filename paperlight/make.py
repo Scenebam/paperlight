@@ -3,6 +3,7 @@
 
     python -m paperlight script.txt out/                    wide, square and tall
     python -m paperlight script.txt out/ --shapes 16x9 --voice amara
+    python -m paperlight plan.json out/                     films a plan you already have
 
 What goes wrong costs a scene and not the film: the director's plan, then that plan with its bad scenes typed on pages, then a plan
 staged by code alone, then pages throughout. The director is Claude Haiku, asked with ANTHROPIC_API_KEY
@@ -61,12 +62,12 @@ def narrate(plan, voice, speed, folder, env):
     sys.path.insert(0, str(HERE / "speaker"))
     import cast_voice
     folder.mkdir(parents=True, exist_ok=True)
-    for line in lines(plan, env):
+    for beat, line in zip(plan["beats"], lines(plan, env)):
         kept = folder / ("say-" + hashlib.sha1((voice + "|2|" + line).encode()).hexdigest()[:16] + ".npy")
         if kept.exists(): continue
         wav = folder / "line.wav"
         for reader in (voice, voice, STAND_IN):
-            try: cast_voice.synth_cast_voice(line, wav, reader, speed=speed); break
+            try: cast_voice.synth_cast_voice(line, wav, reader, speed=speed, read=beat.get("read")); break
             except Exception as error: say(f"{reader} did not speak:", str(error)[:300]); failed = error
         else: raise failed
         raw = subprocess.run(["ffmpeg", "-v", "error", "-i", str(wav), "-ar", str(RATE), "-ac", "1", "-f", "f32le", "-"], stdout=subprocess.PIPE, check=True).stdout
@@ -143,9 +144,11 @@ def filmed(plan, voice, speed, work, movies, until, env):
 def paperlight(job, params):
     if str(params.get("voiceFile") or "").strip(): say("a documentary is read by one of the site's voices; the recording was not used")
     until = time.time() + MOST_SECONDS; work = job / "paperlight"; work.mkdir(parents=True, exist_ok=True)
-    env = dict(os.environ); script = work / "script.txt"; script.write_text(str(params["script"]))
-    progress(job, "direction", 1, "Directing the scenes")
-    plan = planned(script, work, env, until)
+    env = dict(os.environ); plan = params.get("plan")
+    if not plan:
+        script = work / "script.txt"; script.write_text(str(params["script"]))
+        progress(job, "direction", 1, "Directing the scenes")
+        plan = planned(script, work, env, until)
     progress(job, "render", 3, "Filming the paper scenes")
     movies = {s: job / "out" / s / "film.mp4" for s in shapes(params)}
     plan, quality = filmed(plan, str(params.get("voice") or "daniel"), float(params.get("speed") or 1), work, movies, until, quiet(env))
@@ -162,7 +165,8 @@ def paperlight(job, params):
 def main():
     p = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter); p.add_argument("script", type=Path); p.add_argument("out", type=Path)
     p.add_argument("--voice", default="daniel", help="one of the cast in speaker/voices.json"); p.add_argument("--speed", type=float, default=1); p.add_argument("--shapes", nargs="+", choices=SIZES, default=list(SIZES)); q = p.parse_args()
-    q.out.mkdir(parents=True, exist_ok=True); paperlight(q.out.resolve(), {"script": q.script.read_text(), "voice": q.voice, "speed": q.speed, "aspects": q.shapes})
+    q.out.mkdir(parents=True, exist_ok=True); text = q.script.read_text()
+    paperlight(q.out.resolve(), {**({"plan": json.loads(text)} if q.script.suffix == ".json" else {"script": text}), "voice": q.voice, "speed": q.speed, "aspects": q.shapes})
 
 
 if __name__ == "__main__": main()

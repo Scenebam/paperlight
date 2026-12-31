@@ -140,7 +140,7 @@ def halves(tint, side):
 def safe(n): return quote(n, safe="")
 
 
-BEAT = {"act", "answer", "assets", "closer", "colors", "data_claims", "figure", "flow", "geo_route", "ground", "headline", "id", "money_flow", "mood", "narration", "narrative_role", "open", "points", "question", "route", "scale", "set", "settings", "shot", "transition", "trend", "visual_intent"}
+BEAT = {"act", "answer", "assets", "closer", "colors", "data_claims", "figure", "flow", "geo_route", "ground", "headline", "id", "money_flow", "mood", "narration", "narrative_role", "open", "points", "question", "read", "route", "scale", "set", "settings", "shot", "transition", "trend", "visual_intent"}
 ASSET = {"archive", "caption", "change", "change_cue", "count", "cover", "cue", "document", "doing", "geometry", "id", "kind", "library", "medium", "motion", "person", "poses", "poses_cue", "poses_play", "role", "same_as", "source", "spare", "subject", "tags", "weight", "when"}
 
 

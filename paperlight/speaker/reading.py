@@ -10,7 +10,7 @@ import sys
 import numpy as np
 
 import pocket_scenes
-from voice_performance import pause_after as performance_pause_after, smooth_reads as performance_smooth_reads, dominant_read as performance_dominant_read, turn_gap as performance_turn_gap
+from voice_performance import pause_after as performance_pause_after, smooth_reads as performance_smooth_reads, dominant_read as performance_dominant_read, turn_gap as performance_turn_gap, READ_REFERENCE as PERFORMANCE_READS
 
 RATE = 24000
 

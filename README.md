@@ -54,11 +54,13 @@ The planner picks a shot for each part of the script. There are over 50 kinds: p
 
 Whatever the model suggests, code checks it. A name, amount or date that isn't in the script gets rejected. If a scene can't be drawn, it becomes a typed page and the rest of the film carries on.
 
-The plan is plain JSON. You can edit it, or skip the planner and [write one yourself](docs/scene-plan.md):
+The plan is plain JSON. You can edit it, or skip the planner and [write one yourself](docs/scene-plan.md), then film it:
 
 ```bash
-python paperlight/film.py examples/missing-ledger.json ledger.mp4 --art pictures/ --size 1280x720
+python -m paperlight examples/stories/bread.json out/ --shapes 9x16 --voice tom
 ```
+
+There are five more stories in [`examples/stories`](examples/stories), each with its script and its plan. Claude Haiku planned them and we corrected some of the casting and staging by hand.
 
 [docs/engine.md](docs/engine.md) explains the renderer and the picture library.
 

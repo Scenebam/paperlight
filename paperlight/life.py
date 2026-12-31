@@ -78,6 +78,7 @@ class Troupe:
         """Go up to it, and turn to it."""
         to = self.beside(p, q, close); to = (to[0] + (gap if to[0] > q.spot()[0] else -gap), *to[1:])
         if q.home[1] > 1: to = (q.spot()[0] + (-1 if p.spot()[0] <= q.spot()[0] else 1) * min(q.r * .5, 1.0), 0.0)
+        if close: to = (to[0], to[1] - .22)   # a cheek lies beside the other, not through it
         if math.hypot(to[0] - p.spot()[0], to[1] - p.spot()[1]) > .25: t = self.go(t, p, to, fast)
         p.turn(t - .1, 1 if q.spot()[0] >= p.spot()[0] else -1); return t
 

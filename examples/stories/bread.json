@@ -1,0 +1,602 @@
+{
+  "schema_version": "scene-plan-v1",
+  "title": "Somebody was stealing bread from the bakery",
+  "topic_domain": "investigation",
+  "source_type": "plain_script",
+  "beats": [
+    {
+      "id": "b1",
+      "narration": "Somebody was stealing bread from the bakery.",
+      "assets": [],
+      "shot": "play",
+      "mood": "tense",
+      "visual_intent": "Mr. Bello starts to look for the thief",
+      "ground": "kitchen",
+      "settings": {
+        "light": "lamp"
+      },
+      "play": {
+        "cast": [
+          {
+            "name": "Bello",
+            "look": "man",
+            "seed": 57,
+            "wears": "chef"
+          }
+        ],
+        "things": [
+          {
+            "name": "bread",
+            "look": "bread"
+          }
+        ],
+        "acts": [
+          {
+            "who": "Bello",
+            "do": "wonder",
+            "cue": "Somebody was stealing",
+            "mood": "wonder"
+          },
+          {
+            "who": "Bello",
+            "do": "look_down",
+            "cue": "from the bakery",
+            "to": "bread",
+            "mood": "sad"
+          }
+        ]
+      },
+      "data_claims": [],
+      "narrative_role": "opening",
+      "read": "worried"
+    },
+    {
+      "id": "b2",
+      "narration": "Every morning, one loaf was gone.",
+      "assets": [],
+      "shot": "play",
+      "mood": "cold",
+      "visual_intent": "the basket is one loaf lighter and Mr. Bello is left looking at it",
+      "ground": "kitchen",
+      "settings": {
+        "light": "lamp"
+      },
+      "play": {
+        "cast": [
+          {
+            "name": "Bello",
+            "look": "man",
+            "seed": 57,
+            "wears": "chef"
+          }
+        ],
+        "things": [
+          {
+            "name": "table",
+            "look": "table"
+          },
+          {
+            "name": "bread",
+            "look": "bread"
+          }
+        ],
+        "acts": [
+          {
+            "who": "bread",
+            "do": "vanish",
+            "cue": "one loaf was gone"
+          },
+          {
+            "who": "Bello",
+            "do": "shrug",
+            "cue": "was gone",
+            "mood": "sad"
+          }
+        ]
+      },
+      "transition": "fold",
+      "data_claims": [],
+      "narrative_role": "development",
+      "read": "sad"
+    },
+    {
+      "id": "b3",
+      "narration": "So one night, Mr. Bello hid behind the counter and waited.",
+      "assets": [],
+      "shot": "play",
+      "mood": "tense",
+      "visual_intent": "Mr. Bello is hidden and watching",
+      "ground": "kitchen",
+      "settings": {
+        "hour": "night"
+      },
+      "play": {
+        "cast": [
+          {
+            "name": "Bello",
+            "look": "man",
+            "seed": 57,
+            "wears": "chef"
+          }
+        ],
+        "things": [
+          {
+            "name": "counter",
+            "look": "counter"
+          },
+          {
+            "name": "bread",
+            "look": "bread"
+          }
+        ],
+        "acts": [
+          {
+            "who": "Bello",
+            "do": "crouch",
+            "cue": "hid behind the counter",
+            "mood": "wonder"
+          },
+          {
+            "who": "Bello",
+            "do": "wait",
+            "cue": "waited",
+            "mood": "wonder"
+          }
+        ]
+      },
+      "transition": "turn",
+      "data_claims": [],
+      "narrative_role": "development",
+      "read": "worried"
+    },
+    {
+      "id": "b4",
+      "narration": "At midnight, the door creaked open. In came a dog.",
+      "assets": [],
+      "shot": "play",
+      "mood": "tense",
+      "visual_intent": "the door is open and a dog stands inside",
+      "ground": "kitchen",
+      "settings": {
+        "hour": "night"
+      },
+      "play": {
+        "cast": [
+          {
+            "name": "Bello",
+            "look": "man",
+            "seed": 57,
+            "wears": "chef"
+          },
+          {
+            "name": "dog",
+            "look": "dog",
+            "seed": 124,
+            "hidden": true,
+            "cue": "In came a dog"
+          }
+        ],
+        "things": [
+          {
+            "name": "door",
+            "look": "door"
+          }
+        ],
+        "acts": [
+          {
+            "who": "door",
+            "do": "open",
+            "cue": "creaked open"
+          },
+          {
+            "who": "dog",
+            "do": "enter",
+            "cue": "In came a dog"
+          },
+          {
+            "who": "Bello",
+            "do": "wonder",
+            "cue": "In came a dog",
+            "mood": "wonder"
+          }
+        ]
+      },
+      "transition": "fold",
+      "data_claims": [],
+      "narrative_role": "development",
+      "read": "surprised"
+    },
+    {
+      "id": "b5",
+      "narration": "An old brown dog, dripping with rain.",
+      "assets": [],
+      "shot": "play",
+      "mood": "cold",
+      "visual_intent": "the dog shakes off the rain and stands there, pitiful",
+      "ground": "street",
+      "settings": {
+        "hour": "night",
+        "weather": "rain"
+      },
+      "play": {
+        "cast": [
+          {
+            "name": "dog",
+            "look": "dog",
+            "seed": 124
+          }
+        ],
+        "things": [
+          {
+            "name": "door",
+            "look": "door"
+          }
+        ],
+        "acts": [
+          {
+            "who": "dog",
+            "do": "tremble",
+            "cue": "An old brown dog",
+            "mood": "sad"
+          },
+          {
+            "who": "dog",
+            "do": "shake",
+            "cue": "dripping with rain",
+            "mood": "sad"
+          }
+        ]
+      },
+      "transition": "turn",
+      "data_claims": [],
+      "narrative_role": "development",
+      "read": "sad"
+    },
+    {
+      "id": "b6",
+      "narration": "It took one loaf and ran.",
+      "assets": [],
+      "shot": "play",
+      "mood": "tense",
+      "visual_intent": "the dog has the bread and runs off with it",
+      "ground": "kitchen",
+      "settings": {
+        "hour": "night"
+      },
+      "play": {
+        "cast": [
+          {
+            "name": "Bello",
+            "look": "man",
+            "seed": 57,
+            "wears": "chef"
+          },
+          {
+            "name": "dog",
+            "look": "dog",
+            "seed": 124
+          }
+        ],
+        "things": [
+          {
+            "name": "bread",
+            "look": "bread"
+          }
+        ],
+        "acts": [
+          {
+            "who": "dog",
+            "do": "take",
+            "cue": "took one loaf",
+            "with": "bread"
+          },
+          {
+            "who": "dog",
+            "do": "run",
+            "cue": "and ran"
+          },
+          {
+            "who": "Bello",
+            "do": "shout",
+            "cue": "and ran",
+            "mood": "wonder"
+          }
+        ]
+      },
+      "transition": "fold",
+      "data_claims": [],
+      "narrative_role": "development",
+      "read": "surprised"
+    },
+    {
+      "id": "b7",
+      "narration": "Mr. Bello ran after it, past the market,",
+      "assets": [],
+      "shot": "play",
+      "mood": "tense",
+      "visual_intent": "Mr. Bello has run past the market after the dog",
+      "ground": "market",
+      "settings": {
+        "hour": "night",
+        "weather": "rain"
+      },
+      "transition": "turn",
+      "data_claims": [],
+      "narrative_role": "development",
+      "play": {
+        "cast": [
+          {
+            "name": "dog",
+            "look": "dog",
+            "seed": 124
+          },
+          {
+            "name": "Bello",
+            "look": "man",
+            "seed": 57,
+            "wears": "chef"
+          }
+        ],
+        "things": [],
+        "acts": [
+          {
+            "who": "Bello",
+            "do": "shout",
+            "cue": "Mr. Bello",
+            "mood": "wonder"
+          },
+          {
+            "who": "Bello",
+            "do": "chase",
+            "cue": "past the market",
+            "to": "dog"
+          }
+        ]
+      },
+      "read": "excited"
+    },
+    {
+      "id": "b8",
+      "narration": "past the church, all the way to the bridge.",
+      "assets": [],
+      "shot": "journey",
+      "mood": "tense",
+      "visual_intent": "Mr. Bello has reached the bridge",
+      "ground": "road",
+      "journey": {
+        "who": {
+          "name": "Bello",
+          "look": "man",
+          "seed": 57,
+          "wears": "chef"
+        },
+        "by": "walk",
+        "stops": [
+          {
+            "label": "The church",
+            "look": "church",
+            "cue": "past the church"
+          },
+          {
+            "label": "The bridge",
+            "look": "bridge",
+            "cue": "all the way to the"
+          }
+        ]
+      },
+      "transition": "fold",
+      "data_claims": [],
+      "narrative_role": "development",
+      "settings": {
+        "hour": "night",
+        "weather": "rain"
+      },
+      "read": "worried"
+    },
+    {
+      "id": "b9",
+      "narration": "Under the bridge were three hungry puppies.",
+      "assets": [],
+      "shot": "play",
+      "mood": "warm",
+      "visual_intent": "the puppies are fed and the baker understands",
+      "play": {
+        "cast": [
+          {
+            "name": "dog",
+            "look": "dog",
+            "seed": 124
+          },
+          {
+            "name": "puppy one",
+            "look": "dog",
+            "seed": 37,
+            "young": true
+          },
+          {
+            "name": "puppy two",
+            "look": "dog",
+            "seed": 104,
+            "young": true
+          },
+          {
+            "name": "puppy three",
+            "look": "dog",
+            "seed": 108,
+            "young": true
+          }
+        ],
+        "things": [
+          {
+            "name": "bridge",
+            "look": "bridge"
+          }
+        ],
+        "acts": [
+          {
+            "who": "dog",
+            "do": "give",
+            "cue": "three hungry puppies",
+            "to": "puppy one",
+            "with": "bread"
+          },
+          {
+            "who": "puppy two",
+            "do": "jump",
+            "cue": "hungry puppies",
+            "mood": "happy"
+          }
+        ]
+      },
+      "ground": "road",
+      "transition": "turn",
+      "data_claims": [],
+      "narrative_role": "development",
+      "settings": {
+        "hour": "night",
+        "weather": "rain"
+      },
+      "read": "tender"
+    },
+    {
+      "id": "b10",
+      "narration": "Mr. Bello sat down in the rain and laughed.",
+      "assets": [],
+      "shot": "play",
+      "mood": "warm",
+      "visual_intent": "Mr. Bello is sitting in the rain, laughing",
+      "settings": {
+        "hour": "night",
+        "weather": "rain"
+      },
+      "play": {
+        "cast": [
+          {
+            "name": "Bello",
+            "look": "man",
+            "seed": 57,
+            "wears": "chef"
+          },
+          {
+            "name": "dog",
+            "look": "dog",
+            "seed": 124
+          },
+          {
+            "name": "puppy one",
+            "look": "dog",
+            "seed": 37,
+            "young": true
+          }
+        ],
+        "things": [],
+        "acts": [
+          {
+            "who": "Bello",
+            "do": "sit",
+            "cue": "sat down in the rain",
+            "mood": "calm"
+          },
+          {
+            "who": "Bello",
+            "do": "laugh",
+            "cue": "and laughed",
+            "mood": "happy"
+          },
+          {
+            "who": "puppy one",
+            "do": "jump",
+            "cue": "and laughed",
+            "mood": "happy"
+          }
+        ]
+      },
+      "ground": "road",
+      "transition": "fold",
+      "data_claims": [],
+      "narrative_role": "development",
+      "read": "happy"
+    },
+    {
+      "id": "b11",
+      "narration": "The next night, he left the door open.",
+      "assets": [],
+      "shot": "play",
+      "mood": "warm",
+      "visual_intent": "the door stands open for the dog",
+      "ground": "kitchen",
+      "settings": {
+        "hour": "night"
+      },
+      "play": {
+        "cast": [
+          {
+            "name": "Bello",
+            "look": "man",
+            "seed": 57,
+            "wears": "chef"
+          },
+          {
+            "name": "dog",
+            "look": "dog",
+            "seed": 124
+          },
+          {
+            "name": "puppy one",
+            "look": "dog",
+            "seed": 37,
+            "young": true
+          },
+          {
+            "name": "puppy two",
+            "look": "dog",
+            "seed": 104,
+            "young": true
+          }
+        ],
+        "things": [
+          {
+            "name": "door",
+            "look": "door"
+          },
+          {
+            "name": "bread",
+            "look": "bread"
+          }
+        ],
+        "acts": [
+          {
+            "who": "door",
+            "do": "open",
+            "cue": "left the door open"
+          },
+          {
+            "who": "dog",
+            "do": "enter",
+            "cue": "the door open"
+          },
+          {
+            "who": "puppy one",
+            "do": "enter",
+            "cue": "the door open"
+          },
+          {
+            "who": "puppy two",
+            "do": "enter",
+            "cue": "door open"
+          },
+          {
+            "who": "Bello",
+            "do": "smile",
+            "cue": "the door open",
+            "mood": "happy"
+          }
+        ]
+      },
+      "transition": "later",
+      "data_claims": [],
+      "narrative_role": "ending",
+      "read": "tender"
+    }
+  ]
+}

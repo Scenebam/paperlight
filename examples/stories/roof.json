@@ -1,0 +1,329 @@
+{
+  "schema_version": "scene-plan-v1",
+  "title": "Kemi could not sleep",
+  "topic_domain": "investigation",
+  "source_type": "plain_script",
+  "beats": [
+    {
+      "id": "b1",
+      "narration": "Kemi could not sleep, so she climbed up to the roof. The whole city was dark.",
+      "assets": [],
+      "shot": "climb",
+      "mood": "tense",
+      "visual_intent": "she stands high above the sleeping city",
+      "ground": "city-night",
+      "settings": {
+        "hour": "night"
+      },
+      "climb": {
+        "who": {
+          "name": "Kemi",
+          "look": "girl",
+          "seed": 4
+        },
+        "steps": [
+          {
+            "label": "The stairs",
+            "cue": "climbed up"
+          },
+          {
+            "label": "The roof",
+            "cue": "the roof"
+          }
+        ]
+      },
+      "data_claims": [],
+      "narrative_role": "opening",
+      "read": "calm"
+    },
+    {
+      "id": "b2",
+      "narration": "Her grandfather was already there, sitting under the stars.",
+      "assets": [],
+      "shot": "play",
+      "mood": "warm",
+      "visual_intent": "Kemi sits beside her grandfather under the stars",
+      "ground": "city-night",
+      "settings": {
+        "hour": "night"
+      },
+      "play": {
+        "cast": [
+          {
+            "name": "Kemi",
+            "look": "girl",
+            "seed": 4
+          },
+          {
+            "name": "grandfather",
+            "look": "old man",
+            "seed": 1
+          }
+        ],
+        "things": [
+          {
+            "name": "bench",
+            "look": "bench"
+          }
+        ],
+        "acts": [
+          {
+            "who": "grandfather",
+            "do": "sit",
+            "cue": "sitting under the stars",
+            "to": "bench",
+            "mood": "calm"
+          },
+          {
+            "who": "Kemi",
+            "do": "sit",
+            "cue": "under the stars",
+            "to": "bench",
+            "mood": "happy"
+          }
+        ]
+      },
+      "transition": "fold",
+      "data_claims": [],
+      "narrative_role": "development",
+      "read": "calm"
+    },
+    {
+      "id": "b3",
+      "narration": "He told her that when he was a boy, he wanted to fly to the moon.",
+      "assets": [],
+      "shot": "thoughts",
+      "mood": "warm",
+      "visual_intent": "the boy's dream comes up in his mind",
+      "ground": "city-night",
+      "thoughts": {
+        "who": {
+          "name": "grandfather",
+          "look": "old man",
+          "seed": 1
+        },
+        "mind": "memory",
+        "things": [
+          {
+            "look": "boy",
+            "seed": 1,
+            "cue": "when he was a boy"
+          },
+          {
+            "look": "moon",
+            "cue": "fly to the moon"
+          }
+        ]
+      },
+      "transition": "turn",
+      "data_claims": [],
+      "narrative_role": "development",
+      "settings": {
+        "hour": "night"
+      },
+      "read": "tender"
+    },
+    {
+      "id": "b4",
+      "narration": "He built a rocket out of a water tank.",
+      "assets": [],
+      "shot": "play",
+      "mood": "calm",
+      "visual_intent": "a rocket stands ready in the garden",
+      "ground": "garden",
+      "play": {
+        "cast": [
+          {
+            "name": "boy",
+            "look": "boy",
+            "seed": 1
+          }
+        ],
+        "things": [
+          {
+            "name": "rocket",
+            "look": "rocket"
+          }
+        ],
+        "acts": [
+          {
+            "who": "boy",
+            "do": "work",
+            "cue": "built a rocket",
+            "to": "rocket",
+            "mood": "happy",
+            "with": "hammer"
+          },
+          {
+            "who": "boy",
+            "do": "cheer",
+            "cue": "a water tank",
+            "mood": "happy"
+          }
+        ]
+      },
+      "transition": "fold",
+      "data_claims": [],
+      "narrative_role": "development",
+      "read": "happy"
+    },
+    {
+      "id": "b5",
+      "narration": "It flew as high as the fence, and it landed on a chicken.",
+      "assets": [],
+      "shot": "play",
+      "mood": "warm",
+      "visual_intent": "the rocket lies on the ground beside the chicken",
+      "ground": "garden",
+      "play": {
+        "cast": [
+          {
+            "name": "boy",
+            "look": "boy",
+            "seed": 1
+          },
+          {
+            "name": "chicken",
+            "look": "chicken",
+            "seed": 263
+          }
+        ],
+        "things": [
+          {
+            "name": "rocket",
+            "look": "rocket"
+          },
+          {
+            "name": "fence",
+            "look": "fence"
+          }
+        ],
+        "acts": [
+          {
+            "who": "rocket",
+            "do": "fly",
+            "cue": "It flew"
+          },
+          {
+            "who": "rocket",
+            "do": "fall",
+            "cue": "landed on a chicken",
+            "to": "chicken"
+          },
+          {
+            "who": "chicken",
+            "do": "jump",
+            "cue": "on a chicken",
+            "mood": "wonder"
+          },
+          {
+            "who": "boy",
+            "do": "shout",
+            "cue": "on a chicken",
+            "mood": "wonder"
+          }
+        ]
+      },
+      "transition": "turn",
+      "data_claims": [],
+      "narrative_role": "development",
+      "read": "surprised"
+    },
+    {
+      "id": "b6",
+      "narration": "Kemi laughed so hard she woke the neighbours.",
+      "assets": [],
+      "shot": "play",
+      "mood": "warm",
+      "visual_intent": "the neighbours are awake and looking up at Kemi",
+      "ground": "city-night",
+      "settings": {
+        "hour": "night"
+      },
+      "play": {
+        "cast": [
+          {
+            "name": "Kemi",
+            "look": "girl",
+            "seed": 4
+          },
+          {
+            "name": "grandfather",
+            "look": "old man",
+            "seed": 1
+          },
+          {
+            "name": "neighbour",
+            "look": "woman",
+            "seed": 110
+          }
+        ],
+        "things": [],
+        "acts": [
+          {
+            "who": "Kemi",
+            "do": "laugh",
+            "cue": "laughed so hard",
+            "mood": "happy"
+          },
+          {
+            "who": "grandfather",
+            "do": "smile",
+            "cue": "so hard",
+            "mood": "happy"
+          },
+          {
+            "who": "neighbour",
+            "do": "enter",
+            "cue": "she woke"
+          },
+          {
+            "who": "neighbour",
+            "do": "shout",
+            "cue": "the neighbours",
+            "mood": "wonder"
+          }
+        ]
+      },
+      "transition": "fold",
+      "data_claims": [],
+      "narrative_role": "development",
+      "read": "happy"
+    },
+    {
+      "id": "b7",
+      "narration": "Then they sat together and watched the moon until the sun came up.",
+      "assets": [],
+      "shot": "heavens",
+      "mood": "calm",
+      "visual_intent": "the sun rises over the two of them watching the moon",
+      "ground": "city-night",
+      "heavens": {
+        "skies": [
+          {
+            "what": "moon",
+            "cue": "watched the moon"
+          },
+          {
+            "what": "sunrise",
+            "cue": "until the sun came up"
+          }
+        ],
+        "who": [
+          {
+            "look": "girl",
+            "seed": 4
+          },
+          {
+            "look": "old man",
+            "seed": 1
+          }
+        ]
+      },
+      "transition": "turn",
+      "data_claims": [],
+      "narrative_role": "ending",
+      "read": "calm"
+    }
+  ]
+}

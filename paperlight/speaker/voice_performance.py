@@ -19,6 +19,7 @@ READ_REFERENCE = {
     'question': 'neutral',
     'curious': 'neutral',
     'punchline': 'happy',
+    'happy': 'happy',
     'playful': 'happy',
     'amused': 'happy',
     'confident': 'enthused',
@@ -31,6 +32,10 @@ READ_REFERENCE = {
     'tender': 'calm',
     'sad': 'sad',
     'surprised': 'surprised',
+    'surprise': 'surprised',
+    'angry': 'angry',
+    'worried': 'worried',
+    'calm': 'calm',
 }
 
 # Shared conversational rhythm for chunk-based narration engines. Stage shows
@@ -111,7 +116,7 @@ class VoicePerformance:
 def emotional_reference(actor, emotion):
     if emotion == 'neutral':
         return None
-    path = EMOTION_ROOT / actor / (emotion + '.flac')
+    path = EMOTION_ROOT / actor / (emotion + '.ogg')
     return path if path.is_file() else None
 
 

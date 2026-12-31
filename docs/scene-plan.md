@@ -3,15 +3,17 @@
 Everything a film can be asked to show. The planner writes these plans; you can also write one by hand and film it:
 
 ```bash
-python paperlight/film.py examples/missing-ledger.json ledger.mp4 --art pictures/ --size 1280x720
+python -m paperlight examples/missing-ledger.json out/ --shapes 16x9
 ```
 
-Add `--still 3.5,12` to look at single moments. `python paperlight/moves.py` prints everything a plan can ask for. File names below are inside `paperlight/`, except `tests/`.
+To look at single moments without filming it all, run `python paperlight/film.py plan.json look.mp4 --art pictures/ --still 3.5,12`. `python paperlight/moves.py` prints everything a plan can ask for. File names below are inside `paperlight/`, except `tests/`.
 
 ## The plan (`scene-plan-v1`)
 
 Each beat has `narration`, a `shot`, a `mood` (`calm`, `tense`, `warm`, `cold`), `assets`, and an optional `headline`.
 Every `cue` is words copied from the narration; the thing arrives as they are spoken.
+
+`read` is optional and says how the line is spoken: `happy`, `sad`, `worried`, `excited`, `angry`, `calm` and so on. Without it, the words decide.
 
 | Shot | Shows | Extra field |
 | --- | --- | --- |
