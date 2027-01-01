@@ -4,7 +4,7 @@ Paperlight turns a script into a narrated paper cut-out film. It runs on a norma
 
 ![Frames from the lighthouse example](docs/example.jpg)
 
-You give it a text file. It works out what each scene should show, reads the script aloud, and films the scenes in 3D as cut paper with real light, shadow and physics. We built it for [SceneBam](https://scenebam.com), where it makes the paper documentaries.
+You give it a text file. It works out what each scene should show, reads the script aloud, and films the scenes in 3D as cut paper with real light, shadow and physics. We built it for [SceneBam](https://scenebam.online), where it makes the paper documentaries.
 
 [Here is a finished film](examples/lighthouse.mp4) and [the script it came from](examples/lighthouse.txt). That one was made without any AI model planning the scenes.
 
